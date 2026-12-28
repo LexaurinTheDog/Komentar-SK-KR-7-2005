@@ -158,6 +158,15 @@ Odsek 2 obsahuje taxatívny výpočet ďalších vylúčených nárokov: trovy �
 
 Odsek 3 rieši špecifickú otázku zodpovednosti za škodu spôsobenú omeškaním s podaním návrhu na vyhlásenie konkurzu — takéto nároky (typicky uplatňované veriteľmi voči samotnému dlžníkovi za to, že mu nesplnením povinnosti vznikla škoda) sa v prebiehajúcom konkurze dlžníka neuspokojujú, pretože by šlo o kruhové uspokojovanie dlžníkových vlastných záväzkov z jeho vlastnej podstaty. Výnimka sa uplatní tam, kde nárok smeruje nie voči dlžníkovi, ale voči osobám povinným podať návrh v jeho mene (napr. štatutárnemu orgánu) — tieto nároky totiž nie sú pohľadávkami proti podstate dlžníka, ale proti majetku tretej, zodpovednej osoby, a preto vylúčenie nedopadá.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [10Sžfk/66/2020](https://obcan.justice.sk/content/public/item/9d4b1222-d6be-484e-b956-fcba8fb8413a) — 23. 3. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Sžfk-66-2020.md)
+  > „Jednou z kategórií pohľadávok takto vylúčených z uspokojenia v konkurze sú pohľadávky na zmluvných a mimozmluvných sankciách uložených po vyhlásení konkurzu (§ 100 ods. 2 písm. c) ZKR), pričom rozhodujúcou pre toto vylúčenie je sankčná povaha pohľadávky. Fakt, že aj pokuta uložená podľa ustanovení Daňového poriadku je daňou a v konkurze sa na ňu hľadí ako na pohľadávku, nemení jej sankčný charakter, ktorý je pri aplikácii § 100 ods. 2 písm. c/ ZKR rozhodujúci.“
+  >
+  > „Kasačný súd v zhode aj so skoršou rozhodovacou praxou Najvyššieho súdu Slovenskej republiky má za to, že pre účely konkurzu je pokuta uložená v daňovom konaní „mimozmluvnou sankciou“ a nie daňou (ako tomu je pre účely Daňového poriadku).“
+- *NSS SR* [1Sžfk/70/2020](https://obcan.justice.sk/content/public/item/d45d9559-6a26-4cf9-9924-1a8336b73093) — 14. 4. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Sžfk-70-2020.md)
+  > „Pritom nie je rozhodujúce, že k porušeniu povinnosti došlo pred vyhlásením konkurzu, ak nárok vznikne až po jeho vyhlásení. Pre posúdenie, či ide o sankciu, ktorá je vylúčená z uspokojenia podľa § 100 ods. 2 písm. c) ZKR, je teda právne relevantný moment jej vzniku alebo uloženia, resp. „prírastku“ (viď ĎURICA: Zákon o konkurze a reštrukturalizácii, 3. vydanie, 2019, komentár k § 100 ZKR).“
+
 ### § 101 — Konečný rozvrh pre nezabezpečených veriteľov
 
 > **§ 101**

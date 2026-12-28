@@ -1,0 +1,23 @@
+# NS SR 1ObdoK/7/2023
+
+| | |
+|---|---|
+| Súd | Najvyšší súd Slovenskej republiky |
+| Spisová značka | 1ObdoK/7/2023 |
+| ECLI | ECLI:SK:NSSR:2024:5118206090.1 |
+| Dátum rozhodnutia | 19. 6. 2024 |
+| Forma | uznesenie |
+| Plný text | [obcan.justice.sk](https://obcan.justice.sk/content/public/item/a922609b-ab7f-44c3-b479-c58da420dbe2) |
+| Znenie predpisu ku dňu rozhodnutia | [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2005/7/20240301.html#paragraf-57) |
+
+## Citované pasáže z odôvodnenia (doslovne z miestneho zdroja)
+
+**K § 57 — Právo odporovať právnemu úkonu:**
+
+> „K naplneniu zákonnej podmienky preukázania, že dohoda je ukracujúcim právnym úkonom, nepostačujú tvrdenia strany sporu vo všeobecnej rovine o znížení hodnoty majetku.“
+>
+> „Dôvodom zamietnutia žaloby bolo nepreukázanie tvrdeniami a dôkazmi, že odporovateľný právny úkon v konkrétnom rozsahu a s konkrétnymi dôsledkami je ukracujúcim právnym úkonom podľa § 57 ods. 4 ZKR, keď žalobca nepreukázal stav majetku úpadcu pred a po nadobudnutí účinnosti dohody o započítaní.“
+
+## Citované v komentári
+
+- § 57 — Právo odporovať právnemu úkonu — [03-druha-cast-c.md](../03-druha-cast-c.md)

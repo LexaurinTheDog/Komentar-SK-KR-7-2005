@@ -10,7 +10,11 @@ Viz [INDEX.md](INDEX.md) — kompletný prehľad kapitol podľa systematiky zák
 
 ## Metóda
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** (konsolidované znenie zo Slov-Lex), bez využitia živej právnej databázy. Necituje konkrétnu súdnu judikatúru v základnej verzii — tá bude doplnená v samostatnej neskoršej fáze, analogicky k sesterským komentárom [Komentar-SK-TZ-300-2005](https://github.com/LexaurinTheDog/Komentar-SK-TZ-300-2005), [Komentar-SK-SSP-162-2015](https://github.com/LexaurinTheDog/Komentar-SK-SSP-162-2015), [Komentar-SK-ZP-311-2001](https://github.com/LexaurinTheDog/Komentar-SK-ZP-311-2001), [Komentar-SK-CSP-160-2015](https://github.com/LexaurinTheDog/Komentar-SK-CSP-160-2015), [Komentar-SK-TP-301-2005](https://github.com/LexaurinTheDog/Komentar-SK-TP-301-2005), [Komentar-SK-DP-563-2009](https://github.com/LexaurinTheDog/Komentar-SK-DP-563-2009), [Komentar-SK-ZR-36-2005](https://github.com/LexaurinTheDog/Komentar-SK-ZR-36-2005) a [Komentar-SK-EP-233-1995](https://github.com/LexaurinTheDog/Komentar-SK-EP-233-1995).
+Komentár vznikol **výhradne z miestne dostupných materiálov** (konsolidované znenie zo Slov-Lex), bez využitia živej právnej databázy. Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md), [Komentar-SK-SSP-162-2015](https://github.com/LexaurinTheDog/Komentar-SK-SSP-162-2015), [Komentar-SK-ZP-311-2001](https://github.com/LexaurinTheDog/Komentar-SK-ZP-311-2001), [Komentar-SK-CSP-160-2015](https://github.com/LexaurinTheDog/Komentar-SK-CSP-160-2015), [Komentar-SK-TP-301-2005](https://github.com/LexaurinTheDog/Komentar-SK-TP-301-2005), [Komentar-SK-DP-563-2009](https://github.com/LexaurinTheDog/Komentar-SK-DP-563-2009), [Komentar-SK-ZR-36-2005](https://github.com/LexaurinTheDog/Komentar-SK-ZR-36-2005) a [Komentar-SK-EP-233-1995](https://github.com/LexaurinTheDog/Komentar-SK-EP-233-1995).
+
+## Judikatúra
+
+Ku komentovaným ustanoveniam je doplnený výber judikatúry z miestnych zdrojov (rozhodnutia Najvyššieho súdu SR a Najvyššieho správneho súdu SR): spisová značka, dátum, odkaz na plný text a doslovná citácia z odôvodnenia. Prehľad všetkých citovaných rozhodnutí: [judikatura/README.md](judikatura/README.md). Právne zásady a judikatúrne tézy podľa ustanovení: [ZASADY.md](ZASADY.md).
 
 ## Licencia
 

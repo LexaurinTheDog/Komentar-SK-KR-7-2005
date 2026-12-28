@@ -272,6 +272,14 @@ Odsek 3 upravuje aktívnu legitimáciu veriteľa, ktorý musí odôvodnene predp
 
 Odsek 4 vyvažuje pomerne silné oprávnenie veriteľa podať návrh zodpovednostným mechanizmom – ak sa konanie začaté na návrh veriteľa zastaví z dôvodu, že dlžník osvedčil platobnú schopnosť, veriteľ zodpovedá za škodu spôsobenú účinkami začatia konkurzného konania, pokiaľ nepreukáže, že postupoval s odbornou starostlivosťou (ide teda o zodpovednosť za zavinenie s obráteným dôkazným bremenom). Táto zodpovednosť dopadá rovnako na štatutárny orgán veriteľa, ktorý o podaní návrhu rozhodol, čím zákon smeruje priamo aj na osoby fakticky rozhodujúce o podaní neopodstatneného návrhu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4ObdoK/4/2023](https://obcan.justice.sk/content/public/item/63571892-99f8-42e8-8b38-f26bae3f4150) — 31. 10. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4ObdoK-4-2023.md)
+  > „Teda v prvom rade ide o subjektívny moment kedy sa o predlžení dlžník dozvedel a v druhom prípade ide o objektívny stav, kedy sa o predlžení mohol s odbornou starostlivosťou dozvedieť (keďže je povinný sledovať vývoj svojej finančnej situácie a stav svojho majetku a záväzkov). Pre beh 30-dňovej lehoty je podstatné ktorý moment nastal skôr.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia, podľa ktorého sa povinnosť podať návrh viazala len na predlženie; aktuálne znenie § 11 ods. 2 ju viaže na úpadok.
+- *NS SR* [3ObdoK/5/2024](https://obcan.justice.sk/content/public/item/b1d95640-8cdc-4b8e-bdb3-05fa553d4c73) — 20. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3ObdoK-5-2024.md)
+  > „Najvyšší súd dáva v tejto súvislosti do pozornosti, že otázka ustálenia konkrétneho momentu začiatku plynutia tridsať dňovej lehoty na podanie návrhu na vyhlásenie konkurzu podľa § 11 ods. 2 ZKR nie je otázkou právnou, ale skutkovou.“
+
 ### § 11a — Zodpovednosť za škodu spôsobenú nepodaním návrhu na vyhlásenie konkurzu
 
 > **§ 11a**
@@ -397,6 +405,11 @@ Odsek 2 zdôrazňuje jednostrannosť (ex parte) charakteru úvodnej fázy konani
 Odsek 4 zakotvuje zásadu jedného konkurzného konania na majetok toho istého dlžníka (tzv. blokačný účinok) – ďalší návrh sa posudzuje ako návrh na pristúpenie do už prebiehajúceho konania, nie ako samostatné konanie. Najvýznamnejšou časťou ustanovenia je však odsek 5, ktorý taxatívne vymenúva účinky začatia konkurzného konania nastupujúce už pred samotným vyhlásením konkurzu: obmedzenie dlžníka na bežné právne úkony (s možnosťou odporovateľnosti prekračujúcich úkonov, avšak bez dotknutia ich platnosti), zákaz začatia a prerušenie prebiehajúcich exekúcií a výkonov rozhodnutia, zákaz začatia či pokračovania vo výkone zabezpečovacieho práva (s výnimkami pre peňažné prostriedky na bankových účtoch, štátne dlhopisy, prevoditeľné cenné papiere a dobrovoľnú dražbu), prerušenie konania o zrušení spoločnosti bez likvidácie, a zákaz premeny či cezhraničnej zmeny právnej formy dlžníka.
 
 Tieto účinky spoločne vytvárajú tzv. moratórium, ktorého účelom je zakonzervovať majetkovú podstatu dlžníka v stave existujúcom k začatiu konania a zabrániť jej rozptýleniu skôr, než sa rozhodne o vyhlásení konkurzu. Odsek 6 stanovuje, že tieto účinky trvajú až do vyhlásenia konkurzu alebo do zverejnenia uznesenia, ktorým sa konanie inak (bez vyhlásenia konkurzu) končí, čím zabezpečuje kontinuitu ochrany majetkovej podstaty počas celej prípravnej fázy konania.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžso/13/2015](https://obcan.justice.sk/content/public/item/3a6526ef-8b85-499a-a760-5fa0155ed9e9) — 24. 8. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžso-13-2015.md)
+  > „Z ustanovenia § 14 zák. č. 7/2005 Z.z. nepochybne vyplýva záver, že veritelia pohľadávok proti dlžníkovi sú v konkurznom konaní pozbavení nakladať s niektorými svojimi právami vo vzťahu k pohľadávkam a ich správa sa iba zúži na sledovanie priebehu konkurzného konania.“
 
 ### § 15 — Späťvzatie návrhu
 

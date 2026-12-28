@@ -37,6 +37,11 @@ Odsek 4 zdôrazňuje osobitný režim zabezpečovacieho práva: kým samotnú po
 
 Odsek 6 priznáva riadne podanej prihláške účinky rovnocenné uplatneniu práva na súde z hľadiska plynutia premlčacej lehoty, čo chráni veriteľa pred premlčaním jeho nároku počas trvania konkurzného konania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Sfk/31/2021](https://obcan.justice.sk/content/public/item/5592d4e2-feb9-407a-8a2f-83f59a06a652) — 30. 1. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Sfk-31-2021.md)
+  > „To znamená, že každú pohľadávku voči úpadcovi je nutné uplatniť u správcu konkurznej podstaty buď postupom podľa § 28 ods. 1 alebo podľa § 87 ods. 7 uvedeného zákona. Takýto postup má svoje opodstatnenie v dvoch rovinách. Jednak z hľadiska povinnosti správcu konkurznej podstaty každú pohľadávku preskúmať a tým zabrániť tomu, aby sa započítavali pohľadávky, ktoré sú vylúčené z uspokojovania. A jednak z hľadiska zabránenia ukracovania ostatných prihlásených veriteľov úpadcu.“
+
 ### § 29 — Náležitosti prihlášky
 
 > **§ 29**
@@ -176,6 +181,18 @@ Osobitne významný je preddavkový mechanizmus: popretie veriteľom je účinn�
 Žaloba o určenie popretej pohľadávky (odsek 8) musí smerovať proti všetkým, ktorí pohľadávku poprel, v 30-dňovej prekluzívnej lehote od zverejnenia popretia; postačuje aj podanie na nepríslušnom súde. Rozhodnutie v tomto konaní pôsobí voči všetkým účastníkom konkurzného konania (odsek 14), čo zodpovedá kolektívnej povahe konkurzu. Zákon rieši aj procesné situácie zániku popierajúceho veriteľa bez právneho nástupcu (odsek 15) a umožňuje správcovi dodatočne uznať pohľadávku popretú len ním samým alebo so súhlasom popierajúceho veriteľa, kým o nej nerozhodol súd (odsek 17).
 
 Napokon odseky 16 a 18 vymedzujú, kedy sa pohľadávka považuje za zistenú — buď márnym uplynutím lehoty na popretie v nepopretom rozsahu, alebo právoplatným rozhodnutím súdu v určenom rozsahu; zistenie pohľadávky je kľúčové pre výkon hlasovacích práv (nadväzuje naň § 35 ods. 4) a pre uspokojenie v rozvrhu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Obdo/53/2020](https://www.nsud.sk/data/att/7bf/504569.6c1227.pdf) — 24. 2. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Obdo-53-2020.md)
+  > „Obligatórnou povinnosťou správcu je zistiť, či veriteľ podal prihlášku riadne a včas, čo má relevanciu pre to, či veriteľ nadobudol postavenie účastníka konkurzného konania, postavenie prihláseného veriteľa a tomu zodpovedajúce práva (najmä hlasovacie právo a právo byť uspokojený v rámci konkurzu z výťažku získaného speňažením konkurznej podstaty).“
+  >
+  > „Úlohou incidenčného konania nie je potom opätovne preskúmavanie uplatnenej pohľadávky súdom, pretože to je úlohou správcu. Účelom incidenčného konania je v podstate len rozhodnúť o tom, či popierací prejav správcu obstojí alebo nie, teda či dôvody obsiahnuté v popieracom prejave správcu zodpovedajú skutočnosti a vylučujú pohľadávku z uspokojenia v konkurze tak, ako bola prihlásená (teda úplne alebo v určitej časti alebo v určitom poradí). Z konštrukcie § 32 ZKR je zrejmé, že „rozhodnutie“ (vyjadrenie) správcu o tom, že pohľadávka bude uspokojená v určitom rozsahu alebo v určitom poradí (teda uznanie prihlásenej pohľadávky), je v podstate konečné, keďže proti nemu v rámci konkurzného konania neexistuje žiaden prostriedok nápravy.“
+- *NS SR* [5ObdoK/2/2023](https://obcan.justice.sk/content/public/item/e121c2d0-98a5-4547-be7c-2f2dcc5c3706) — 26. 6. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5ObdoK-2-2023.md)
+  > „Predmet incidenčného konania je daný rozsahom a dôvodmi popretia správcom, tu duplicitou k už zistenej pohľadávke, a nie sporom medzi veriteľmi (postupníkmi) o vlastníctvo totožnej pohľadávky nimi nadobudnutej od rovnakého pôvodného veriteľa (postupcu) na základe dvoch rôznych právnych úkonov (zmlúv o postúpení).“
+  >
+  > „To, že pre takéto incidenčné konanie ZKR v § 32 ods. 14 stanovuje čoho, akého určenia sa veriteľ popretej pohľadávky v žalobe „môže domáhať“, neznamená, že konajúci súd žalobe musí vyhovieť, a teda popretú pohľadávku určiť. Regulárnym výsledkom konania o incidenčnej žalobe o určenie pohľadávky môže byť aj jej zamietnutie.“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho číslovania odsekov; obsah žaloby o určenie popretej pohľadávky dnes upravuje § 32 ods. 13.
 
 ### § 32a — Priznanie hlasovacích práv
 

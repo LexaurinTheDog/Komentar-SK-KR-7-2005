@@ -308,6 +308,13 @@ Odsek 6 stanovuje tri kumulatívne negatívne podmienky speňažiteľnosti majet
 
 Odsek 9 rieši kolíziu súpisov v rôznych (súbežných) konkurzných konaniach podľa princípu priority zverejnenia, resp. subsidiárne podľa času vyhlásenia konkurzu — ide o poistku proti duplicitnému speňažovaniu toho istého majetku vo viacerých konkurzoch. Odsek 10 napokon zabezpečuje verejnú publicitu zápisu voči tretím osobám prostredníctvom poznámky vo verejných evidenciách (kataster nehnuteľností a pod.), pričom vylučuje aplikáciu všeobecného doručovacieho režimu podľa § 199, čo zrýchľuje samotný úkon oznámenia.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5ObdoK/5/2025](https://obcan.justice.sk/content/public/item/1f9bdde9-c31a-4eb2-a81c-fb8cec712036) — 17. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5ObdoK-5-2025.md)
+  > „Pripustenie opačného výkladu by viedlo k neprípustnému, zákonodarcom nezamýšľanému rozšíreniu účelu excindačného konania, nad rámec zákona a k narušeniu systematiky procesných prostriedkov upravených zákonom o konkurze a reštrukturalizácii.“
+  >
+  > „Dovolací súd tak uzatvára, že osoba označená ako dlžník pohľadávky zapísanej do súpisu konkurznej podstaty, ktorá tvrdí, že táto pohľadávka zanikla započítaním ešte pred vyhlásením konkurzu, nie je nositeľom práva vylučujúceho zapísanie majetku do súpisu v zmysle § 78 ZKR a nie je aktívne legitimovaná na podanie vylučovacej žaloby. Tvrdenie o zániku pohľadávky predstavuje hmotnoprávnu obranu proti uplatnenému nároku, ktorú je potrebné uplatniť v konaní o zaplatenie alebo v inom príslušnom spore.“
+
 ### § 79 — Majetok tretích osôb zabezpečujúci záväzky úpadcu
 
 > **§ 79 — Majetok tretích osôb zabezpečujúci záväzky úpadcu**
@@ -551,6 +558,19 @@ Odsek 2 stanovuje trinásťstupňové poradie uspokojovania pohľadávok proti v
 Odsek 3 dopĺňa mechanizmus pre tú časť pracovnoprávnych nárokov, ktorá nemôže byť uspokojená v privilegovanom rozsahu podľa písm. j) (t. j. nad limit štvornásobku životného minima) — tá sa musí uplatniť štandardnou prihláškou ako ktorákoľvek iná pohľadávka, so zodpovedajúcou informačnou povinnosťou správcu voči zamestnancovi o uznanej a spornej výške. Odseky 4 a 6 zavádzajú princíp priebežného (nie hromadného, rozvrhového) uspokojovania pohľadávok proti podstate, s pomerným krátením v rámci toho istého stupňa poradia pri nedostatku prostriedkov — ide o klasickú konkurzoprávnu techniku poradia a pomernosti aplikovanú v menšom meradle na túto osobitnú kategóriu.
 
 Odsek 5 prenáša rovnaké poradie aj na pohľadávky proti oddelenej podstate, s dôležitým alokačným pravidlom pre náklady súvisiace s viacerými podstatami naraz — rozpočítavajú sa pomerne podľa súpisovej hodnoty, resp. po speňažení podľa výťažku, čo zabezpečuje spravodlivé rozdelenie spoločných nákladov medzi podstaty, ktoré z nich profitovali. Odseky 7 a 8 upravujú sporové konanie o pohľadávkach proti podstate — uplatňujú sa priamo u správcu (nie prihláškou u súdu), a ak ich správca neuzná, musí veriteľ v krátkej 15-dňovej lehote podať žalobu proti správcovi, inak sa na spornú časť v konkurze neprihliada — analogicky k mechanizmu popretia bežných pohľadávok, avšak s kratšou lehotou a priamou žalobou namiesto formálneho popretia. Odseky 9 a 10 uzatvárajú okruh zodpovednosťou správcu za škodu spôsobenú neúčelným alebo nehospodárnym vynakladaním nákladov (s možnosťou liberácie preukázaním odbornej starostlivosti) a povinnosťou viesť priebežne aktualizovanú evidenciu pohľadávok proti podstate v insolvenčnom registri.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Sfk/31/2021](https://obcan.justice.sk/content/public/item/5592d4e2-feb9-407a-8a2f-83f59a06a652) — 30. 1. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Sfk-31-2021.md)
+  > „To znamená, že každú pohľadávku voči úpadcovi je nutné uplatniť u správcu konkurznej podstaty buď postupom podľa § 28 ods. 1 alebo podľa § 87 ods. 7 uvedeného zákona.“
+  >
+  > „Doručenie rozhodnutia správcovi konkurznej podstaty, rovnako tak doručenie oznámenia o započítaní pohľadávky, nemožno interpretovať ako uplatnenie pohľadávky proti podstate (§ 87 ods. 7 zákona č. 7/2005 Z. z.) a ani ako prihlásenie pohľadávky, ktorá nie je pohľadávkou proti podstate (§ 28 ods. 1 zákona č. 7/2005 Z. z.).“
+  >
+  > „Kasačný súd si je vedomý skutočnosti, že pri pohľadávkach proti podstate sa neuplatňuje formálny postup podávania prihlášok, avšak uvedené neznamená, že pohľadávka proti podstate sa považuje za uplatnenú len vlastným doručením listiny preukazujúcej právny dôvod, príp. výšku predmetnej pohľadávky správcovi (ako v tomto prípade oznámenie žalovaného).“
+- *NS SR* [4Obdo/70/2020](https://www.nsud.sk/data/att/139/503294.85a957.pdf) — 27. 4. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-70-2020.md)
+  > „Z ustanovenia § 87 ods. 2 písm. i/ a k/ ZKR vyplýva, že pohľadávkami proti všeobecnej podstate sú aj pohľadávky na daniach a uplatňujú sa v poradí v uvedenom v zákone pod písmenom i/ ak vznikli po vyhlásení konkurzu, ak súvisia s prevádzkovaním podniku počas konkurzu, a pod písmenom k/ ak vznikli po vyhlásení konkurzu a súvisia so správou a speňažovaním majetku.“
+  >
+  > „V danom prípade bolo irelevantné, že zamestnanci úpadcu vykonávali závislú činnosť v roku 2017, t. j. pred vyhlásením konkurzu, nakoľko z vyššie uvedených zákonných ustanovení jasne vyplýva, že daňovou pohľadávkou pre účely § 87 ods. 2 ZKR bola pohľadávka správcu dane po lehote splatnosti.“
 
 ### § 88 — Prevádzkovanie podniku po vyhlásení konkurzu
 

@@ -30,6 +30,13 @@ Odsek 3 rieši otázku, komu majú dlžníci úpadcu po vyhlásení konkurzu pln
 
 Osobitosťou je úprava odmietnutia daru alebo dedičstva (odsek 5) — úpadca môže dedičstvo alebo dar odmietnuť len so súhlasom správcu, keďže odmietnutie by znamenalo zmarenie potenciálneho prírastku do podstaty; bez súhlasu správcu je také odmietnutie voči veriteľom neúčinné, teda majetok sa napriek odmietnutiu (voči veriteľom) považuje za súčasť podstaty. Odsek 6 rieši súbeh konkurzu a prebiehajúcej likvidácie právnickej osoby — likvidácia sa počas konkurzu prerušuje a pôsobnosť likvidátora sa zužuje na to, čo neprešlo na správcu, pričom sa výslovne predpokladá súčinnosť likvidátora so správcom, za ktorú mu patrí odmena ako pohľadávka proti podstate.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obo/1/2018](https://www.nsud.sk/data/att/d16/541634.839ce2.pdf) — 26. 7. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obo-1-2018.md)
+  > „Zákon o konkurze a reštrukturalizácii nesankcionuje právne úkony uskutočnené úpadcom, ktorými nakladá s jeho majetkom podliehajúcim konkurzu, ich neplatnosťou, ale výlučne neúčinnosťou vo vzťahu ku konkurzným veriteľom za predpokladu, ak takéto právne úkony ukracujú majetok úpadcu a zároveň, ak sa zákonom oprávnená osoba ich odporovateľnosti domáhala v súdnom konaní.“
+- *NSS SR* [4Sžfk/28/2020](https://obcan.justice.sk/content/public/item/56d7a366-7ffe-492d-be24-4da9ae3ea803) — 31. 5. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Sžfk-28-2020.md)
+  > „Kasačný súd sa však stotožňuje so správnym súdom v tom, že doručenie týchto rozhodnutí správcovi ako subjektu oprávnenému podľa zákona o konkurze konať za úpadcu (§ 44 ods. 1 ZKR) je len procesným úkonom, ktorým sa plní povinnosť orgánu správy daní podľa § 63 ods. 1 daňového poriadku oboznámiť daňový subjekt s rozhodnutím, ktorým sa mu ukladá povinnosť.“
+
 ### § 45 — Vypovedanie alebo odstúpenie od zmluvy
 
 > **§ 45**
@@ -117,6 +124,16 @@ Odsek 2 taxatívne vymenúva konania, ktoré sa neprerušujú, pretože sledujú
 Odsek 3 zavádza osobitné predkupné právo vyvlastniteľa k vyvlastňovanému pozemku alebo stavbe patriacej do podstaty — vzniká priamo zo zákona začatím vyvlastňovacieho konania a zapisuje sa do katastra na návrh vyvlastniteľa, čo mu poskytuje istotu, že podstata nebude nehnuteľnosť speňažovať tretej osobe popri prebiehajúcom vyvlastňovacom konaní.
 
 Odseky 4 a 5 upravujú procesnú dynamiku po vyhlásení konkurzu — v prerušených konaniach môže pokračovať iba správca (vstupujúci do procesného postavenia úpadcu), pričom ak návrh na pokračovanie nepodá ani po výzve súdu v dodatočnej lehote a nenavrhne to ani dlžník, nastávajú účinky späťvzatia žaloby; nové konania týkajúce sa majetku podstaty možno začať výlučne voči správcovi alebo na jeho návrh, čím sa dôsledne realizuje koncentrácia procesnej legitimácie v osobe správcu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžr/5/2017](https://obcan.justice.sk/content/public/item/ecf3f541-16b8-47b0-a042-7cf7af836ebd) — 6. 2. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžr-5-2017.md)
+  > „Najvyšší súd SR na základe uvedených skutočností uvádza, že procesnoprávnym dôsledkom vyhlásenia konkurzu je skutočnosť, že súdne a iné konania, týkajúce sa majetku podliehajúceho konkurzu sa podľa § 47 ods. 1 ZKR prerušujú. Konaním, ktoré sa týka konkurznej podstaty, rozumieme akékoľvek konanie, ktoré môže mať vplyv na rozsah konkurznej podstaty, vrátane konaní, v ktorých sa rozhoduje o nárokoch, ktoré majú byť uspokojené z konkurznej podstaty.“
+  >
+  > „Prerušenie konania nastáva zo zákona (ex lege), o prerušení konania sa nevydáva rozhodnutie. V prerušených konaniach možno podľa ZKR pokračovať len na návrh správcu (§ 47 ods. 3 ZKR).“
+  *Poznámka:* Rozhodnutie odkazuje na staršie číslovanie; pokračovanie v prerušenom konaní na návrh správcu dnes upravuje § 47 ods. 4.
+- *NS SR* [8Sžfk/58/2018](https://obcan.justice.sk/content/public/item/9e00bccd-3fd3-42b6-85e3-63537053c359) — 28. 11. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžfk-58-2018.md)
+  > „Kasačný súd konštatuje v súvislosti s prerušením správneho súdneho konania v zmysle § 47 ods. 1 zákona č. 7/2005 Z.z., že pod súdne a iné konania, ktoré sa týkajú majetku podliehajúceho konkurzu patriaceho úpadcovi (§ 47 ods. 1 č. 7/2005 Z.z. zákona o konkurze a reštrukturalizácii) nemožno podradiť správne súdne konanie podľa zákona č. 162/2015 Z.z.. Predmetom súdneho prieskumu totiž nie je rozhodovanie majetkových vecí, ale preskúmavanie zákonnosti správnych aktov a iných konaní orgánov verejnej správy.“
 
 ### § 48 — Výkon rozhodnutia a exekúcia
 
@@ -301,6 +318,21 @@ Toto ustanovenie otvára druhý oddiel hlavy a zakotvuje všeobecný základ in�
 Právo odporovať je časovo obmedzené prekluzívnou jednoročnou lehotou od vyhlásenia konkurzu, ktorú treba uplatniť buď priamo u povinnej osoby (pričom uplatnenie sa uznáva len pri jej písomnom uznaní, čo bráni obchádzaniu prekluzie neformálnym tvrdením o uplatnení), alebo žalobou na súde. Odsek 3 zdôrazňuje, že odporovateľnosť sa neobmedzuje na úkony, ktorých nároky ešte neboli splnené — možno odporovať aj úkonom, z ktorých bolo už vykonateľné alebo dokonca uspokojené plnenie, čo je dôležité najmä pre nárok na vrátenie už poskytnutého plnenia (§ 63 a nasl.).
 
 Kľúčovou hmotnoprávnou podmienkou (odsek 4) je, že odporovaný úkon musí ukracovať uspokojenie niektorej z prihlásených pohľadávok — ak by úkon síce formálne napĺňal niektorú zo skutkových podstát odporovateľnosti (§ 58 – § 61), ale fakticky by neviedol k zhoršeniu postavenia veriteľov (napríklad pre nedostatok majetku, ktorý by aj tak nebolo možné použiť na uspokojenie), odporovanie by nemohlo uspieť. Osobitná veta rieši konkurz podľa § 107a ods. 1 (súvisiaci s prepadnutím majetku v trestnom konaní), kde sa ukrátenie posudzuje aj vo vzťahu k nárokom štátu z prepadnutia majetku. Odsek 5 napokon rieši procesný sled konkurzu nadväzujúceho na predchádzajúce reštrukturalizačné konanie — pre výpočet rozhodných lehôt uvedených v nasledujúcich ustanoveniach (§ 58 – § 61) sa vychádza zo začiatku reštrukturalizačného konania, nie z neskoršieho vyhlásenia konkurzu, čím sa zabraňuje účelovému skracovaniu rozhodného obdobia prechodom z reštrukturalizácie do konkurzu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5ObdoK/2/2024](https://obcan.justice.sk/content/public/item/7b2ad50f-cb4e-40cb-bbdf-53337aac1a5b) — 26. 2. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5ObdoK-2-2024.md)
+  > „Z uvedeného vyplýva, že k ukráteniu uspokojenia pohľadávok veriteľa dôjde najmä vtedy, keď sa právnym úkonom dlžníka zmenší jeho majetok.“
+  >
+  > „Odporovateľnosť právnych úkonov je osobitný inštitút, slúžiaci na ochranu veriteľov a jeho základným predpokladom je ukrátenie uspokojenia pohľadávok dlžníkových veriteľov. Povinnosťou strany odporujúcej právnemu úkonu je preukázať v konaní, že došlo k ukráteniu pohľadávky čo i len jedného veriteľa, a teda preukázanie toho, že sa majetok dlžníka jeho právnym úkonom zmenšil. Vymedzenie ukrátenia veriteľa je v právnej teórii viazané predovšetkým na zmenšenie majetku dlžníka, z ktorého by sa mala uspokojiť veriteľova pohľadávka. Podstatným je, že majetok dlžníka v rozhodnej dobe bol odporovateľným úkonom zmenšený (prípadne bude v budúcnosti zmenšený).“
+- *NS SR* [4Obdo/75/2022](https://obcan.justice.sk/content/public/item/d09f589b-0b2c-42ad-b405-e0edddee597b) — 25. 4. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-75-2022.md)
+  > „O tzv. ekvivalentný právny úkon ide len vtedy, ak za predmet prevodu (vec, právo alebo inú majetkovú hodnotu) sa dlžníkovi reálne dostala minimálne jeho obvyklá cena alebo iná skutočne primeraná (rovnocenná) hodnota.“
+  >
+  > „Dovolací súd má za to, že ak sa bez ďalšieho uplatní právo odporovať právnemu úkonu uplatňuje sa voči právnemu úkonu ako celku, teda voči hlavnému (základnému) právnemu úkonu a ďalším úkonom, ktoré ho nejakým spôsobom dopĺňajú, špecifikujú, resp. konkretizujú náležitosti základného právneho úkonu, a teda bezpochyby tvoria jeho neoddeliteľnú súčasť pre uzavretie základnej zmluvy.“
+- *NS SR* [1ObdoK/7/2023](https://obcan.justice.sk/content/public/item/a922609b-ab7f-44c3-b479-c58da420dbe2) — 19. 6. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1ObdoK-7-2023.md)
+  > „K naplneniu zákonnej podmienky preukázania, že dohoda je ukracujúcim právnym úkonom, nepostačujú tvrdenia strany sporu vo všeobecnej rovine o znížení hodnoty majetku.“
+  >
+  > „Dôvodom zamietnutia žaloby bolo nepreukázanie tvrdeniami a dôkazmi, že odporovateľný právny úkon v konkrétnom rozsahu a s konkrétnymi dôsledkami je ukracujúcim právnym úkonom podľa § 57 ods. 4 ZKR, keď žalobca nepreukázal stav majetku úpadcu pred a po nadobudnutí účinnosti dohody o započítaní.“
 
 ### § 58 — Odporovanie právnym úkonom bez primeraného protiplnenia
 

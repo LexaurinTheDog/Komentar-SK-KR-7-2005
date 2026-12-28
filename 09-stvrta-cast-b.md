@@ -142,6 +142,14 @@ Odsek 3 rieši procesné dôsledky následného zrušenia konkurzu pre neexisten
 
 Odsek 4 upravuje procesné postavenie veriteľa, ktorý poprel oddlžením nedotknutú pohľadávku podľa § 166c — má právo vstúpiť ako intervenient do konania týkajúceho sa tejto pohľadávky, a ak je rozhodnutie o popretí závislé od výsledku takého konania, konanie o určenie popretej pohľadávky sa preruší. Ide o typický prejav procesnej hospodárnosti a predchádzania rozporným rozhodnutiam v prepojených veciach.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/219/2019](https://www.nsud.sk/data/att/82a/507954.b4b18e.pdf) — 28. 10. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Cdo-219-2019.md)
+  > „Dovolací súd záverom poznamenáva, že ani následné zrušenie konkurzu … nemá vplyv na rozhodnutie konkurzného súdu o oddlžení žalovanej (bod 4), a teda ani na rozhodnutie dovolacieho súdu o zastavení konania. Takýto vplyv by mohlo mať napr. uznesenie konkurzného súdu o zastavení konania z dôvodu, že tu nie sú predpoklady pre vedenie konkurzu, súčasťou ktorého uznesenia je ex lege aj rozhodnutie o zrušení oddlženia (§ 167v ods. 3 ZKR); o takéto rozhodnutie konkurzného súdu v okolnostiach danej veci nešlo.“
+- *NS SR* [3Obdo/35/2022](https://obcan.justice.sk/content/public/item/7e841d2f-8bf7-42f6-837b-894422af21e7) — 12. 12. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-35-2022.md)
+  > „Vzhľadom na to, že zverejnením rozhodnutia o vyhlásení konkurzu v Obchodnom vestníku na majetok žalovanej nastali účinky vyhláseného konkurzu a súčasne účinky rozhodnutia o oddlžení žalovanej, ako aj skutočnosť, že žalobca si v tomto konaní uplatňuje pohľadávku, ktorá môže byť uspokojená iba v konkurze na majetok žalovanej, boli dané zákonné predpoklady na zastavenie predmetného konania ešte pred vydaním napadnutého rozhodnutia odvolacieho súdu s poukazom na ustanovenie § 167e ods. 1 zákona č. 7/2005 Z. z.“
+  *Poznámka:* Rozhodnutie vychádza zo zverejňovania v Obchodnom vestníku; podľa aktuálneho znenia sa rozhodnutia v konaní o oddlžení zverejňujú v insolvenčnom registri.
+
 ### § 167f — Exekučné konania a obdobné vykonávacie konania
 
 > **§ 167f**

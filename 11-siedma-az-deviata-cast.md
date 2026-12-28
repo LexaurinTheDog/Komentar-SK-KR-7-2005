@@ -132,6 +132,13 @@ Odsek 2 stanovuje štandardné obsahové náležitosti uznesenia (analogické k 
 
 Odsek 4 rieši osobitnú situáciu rozhodnutí o hlasovacích a ďalších právach viazaných na spornú (popretú) pohľadávku – také rozhodnutie je predbežne vykonateľné, teda vyvoláva účinky (napríklad umožňuje veriteľovi hlasovať na schôdzi) ešte pred nadobudnutím právoplatnosti, čo zabraňuje blokovaniu priebehu konania čakaním na výsledok prípadného odvolacieho konania o samotnom popretí.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/55/2017](https://www.nsud.sk/data/att/57c/683505.100e6d.pdf) — 27. 9. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-55-2017.md)
+  > „Nakoľko zákon o konkurze a reštrukturalizácii ako osobitný predpis vylučuje prípustnosť dovolania proti rozhodnutiu vydanému v konkurznom konaní, nemôže sa účastník konkurzného konania, domáhať prípustnosti dovolania podľa ustanovení § 419 a nasl. Civilného sporového poriadku upravujúcich dovolanie (rovnako viď aj uznesenie najvyššieho súdu z 29. marca 2017, sp. zn. 3Obdo/76/2016).“
+  >
+  > „Pre úplnosť dovolací súd dodáva, že podľa Ústavného súdu SR, je dovolanie prípustné za okolnosti, kedy nebolo konkurzné konanie vyhlásené, čo však nie je tento prejednávaný prípad, kedy k vyhláseniu konkurzu došlo.“
+
 ### § 199 — Doručovanie a zverejňovanie súdnych rozhodnutí a iných písomností
 
 > **§ 199**
@@ -159,6 +166,12 @@ Zákon však z tejto zásady pripúšťa dôležité výnimky tam, kde ide o roz
 Odsek 4 chráni adresáta pred nejasnosťou plynutia procesných lehôt tam, kde je ich začiatok naviazaný na zverejnenie v registri, hoci sa mu zároveň doručuje aj individuálne – súd ho musí výslovne poučiť o rozhodujúcom momente. Odsek 5 umožňuje súdu v odôvodnených prípadoch (veľký počet účastníkov, mediálne exponovaná vec) doplniť zverejnenie v registri o informovanie prostredníctvom hromadných médií, čo má skôr informačný než právne záväzný charakter. Odsek 6 pripúšťa aj doručovanie prostredníctvom správcu ako alternatívny distribučný kanál.
 
 Odsek 7 stanovuje jednotné pravidlo určenia dňa doručenia – nie je ním samotný deň zverejnenia, ale až deň nasledujúci, čo dáva adresátom aspoň symbolický časový priestor na zoznámenie sa s obsahom písomnosti predtým, než sa považuje za doručenú, a zjednocuje počítanie lehôt naviazaných na zverejnenie v celom systéme insolvenčného registra.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5ECdo/252/2014](https://www.nsud.sk/data/att/424/686355.13271e.pdf) — 9. 8. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5ECdo-252-2014.md)
+  > „Účinky vyhlásenia konkurzu nastávajú zverejnením uznesenia súdu v Obchodnom vestníku, pričom sa za zverejnenie v právnom zmysle považuje až deň nasledujúci po faktickom zverejnení (§ 199 ods. 9 zákona č. 7/2005 Z.z.). Zastavenie exekučného konania teda nastáva deň nasledujúci po zverejnení uznesenia konkurzného súdu o vyhlásení konkurzu v Obchodnom vestníku.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia so zverejňovaním v Obchodnom vestníku (vtedy § 199 ods. 9); dnes rovnaké pravidlo upravuje § 199 ods. 7 pre zverejnenie v insolvenčnom registri.
 
 ### § 200 — Vypočutie
 

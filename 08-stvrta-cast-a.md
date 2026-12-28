@@ -56,6 +56,12 @@ Odsek 2 stanovuje procesný spôsob uplatnenia týchto pohľadávok v konkurze �
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Sžfk/70/2020](https://obcan.justice.sk/content/public/item/d45d9559-6a26-4cf9-9924-1a8336b73093) — 14. 4. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Sžfk-70-2020.md)
+  > „Takáto pohľadávka nemôže konštituovať ani novú pohľadávku v zmysle § 166a ZKR (t. j. pohľadávku, ktorú by bolo možné prihlásiť a uspokojiť v konkurze), pretože takýmto postupom by sa správca dane zvýhodnil oproti iným veriteľom v konkurze. Iní, najmä súkromnoprávni veritelia totiž nemajú zákonom zverenú právomoc konštituovať si novú pohľadávku na zmluvnú pokutu či inú sankciu, ale vždy bude takáto ich pohľadávka akcesorickej povahy, teda viažuca sa k primárnej právnej povinnosti, a vylúčená z uspokojenia podľa § 166b ods. 1 písm. d) ZKR.“
+  *Poznámka:* Rozhodnutie cituje § 166b ods. 1 písm. d) podľa staršieho znenia; sankcie dnes upravuje § 166b ods. 1 písm. c).
+
 ### § 166b — Pohľadávky vylúčené z uspokojenia
 
 > **§ 166b**
@@ -85,6 +91,17 @@ Písmeno c) postihuje zmluvné pokuty a iné peňažné sankcie za porušenia pr
 Odsek 2 vylučuje aplikáciu tejto nevymáhateľnosti na pohľadávky, ktoré sú podľa § 166c oddlžením nedotknuté – tie totiž zostávajú vymáhateľné v plnom rozsahu bez ohľadu na obmedzenia podľa odseku 1.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Sžfk/49/2021](https://obcan.justice.sk/content/public/item/f7007a87-4fc0-4dc1-8ab6-d81fb395f863) — 21. 7. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Sžfk-49-2021.md)
+  > „Podstatné je, kedy daňový dlžník porušil svoju primárnu právnu povinnosť uhradiť splatnú daň, ktorá zakladá sekundárnu právomoc správcu dane vyrubiť za toto porušenie sankciu v podobe úroku z omeškania.“
+  >
+  > „Následne platí, že ak daňový dlžník porušil povinnosť uhradiť daň ešte pred rozhodujúcim dňom a konkurzný súd právoplatne rozhodol o oddlžení daňového dlžníka, potom je na túto pohľadávku z titulu jej sankčnej povahy potrebné hľadieť ako na pohľadávku vylúčenú z uspokojenia podľa § 166b ods. 1 písm. d) ZKR. Takáto pohľadávka je ex lege nevymáhateľná, ktorá sa v konkurze neuplatňuje prihláškou a nie je možné ju zaradiť do rozvrhu, pričom správca dane je podľa § 166e ods. 4 ZKR povinný hľadieť na dlžníka vo vzťahu k tejto pohľadávke, ako by rozhodol o trvalom upustení od vymáhania pohľadávky.“
+  *Poznámka:* Rozhodnutie cituje § 166b ods. 1 písm. d) podľa staršieho znenia; zmluvné pokuty a iné peňažné sankcie dnes upravuje § 166b ods. 1 písm. c).
+- *NSS SR* [6Sžfk/20/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 31. 1. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sžfk-20-2021.md)
+  > „Nevymáhateľnosť pohľadávky podľa § 166b ods. 1 písm. d/ zákona č. 7/2005 Z.z. sa podľa názoru kasačného súdu (rozhodnutie Najvyššieho súdu Slovenskej republiky sp.zn. 1Sžfk/17/2020 zo dňa 25. mája 2021, bod 28) „týka všetkých sankcií (teda aj v budúcnosti uložených), pretože rozhodujúce je len to, kedy došlo k porušeniu právnej povinnosti zakladajúcemu právo(moc) uplatniť či uložiť pokutu alebo inú sankciu. Ak k porušeniu, teda deliktu v širokom zmysle slova, došlo pred rozhodujúcim dňom, takáto pokuta alebo sankcia je nevymáhateľná. Tým sa zabezpečuje jeden z cieľov oddlženia, teda robí sa za minulosťou dlžníka „hrubá čiara“ a umožňuje sa mu začať odznova bez toho, aby bolo možné od neho vymáhať „staré dlhy“ pochádzajúce z obdobia spred oddlženia.“
+  *Poznámka:* Rozhodnutie cituje § 166b ods. 1 písm. d) podľa staršieho znenia; sankcie dnes upravuje § 166b ods. 1 písm. c).
 
 ### § 166c — Nedotknuté pohľadávky
 
@@ -123,6 +140,13 @@ Písmená d) až g) chránia osobitne citlivé kategórie pohľadávok – náhr
 Odsek 2 upravuje osobitný režim pre neprihlásenú zabezpečenú pohľadávku – zabezpečený veriteľ sa aj tak môže domáhať uspokojenia, avšak iba z predmetu zabezpečenia, s výnimkou prípadu, keď bolo oddlženie zrušené pre nepoctivý zámer dlžníka (vtedy sa už oddlženie ako celok neuplatní). Odsek 3 pripúšťa, že aj nedotknuté pohľadávky možno v konkurze uplatniť prihláškou, hoci to nie je podmienkou ich vymáhateľnosti.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Sžfk/49/2021](https://obcan.justice.sk/content/public/item/f7007a87-4fc0-4dc1-8ab6-d81fb395f863) — 21. 7. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Sžfk-49-2021.md)
+  > „V tomto kontexte kasačný súd považuje za potrebné poukázať na to, že v konaní o oddlžení na účely konkurzu zákon (§ 166a - § 166c ZKR) ako aj právna veda rozlišujú tri základné skupiny pohľadávok: a) pohľadávky uspokojované v konkurze (§ 166a ZKR), b) pohľadávky, ktoré sú vylúčené z uspokojenia (§ 166b ZKR) a c) nedotknuté pohľadávky (§ 166c ZKR). Kým pohľadávky uspokojované v konkurze a nedotknuté pohľadávky sa v zmysle ustanovení § 166a ZKR a § 166c ZKR uplatňujú v konkurze prihláškou, pohľadávky, ktoré sú vylúčené z uspokojenia sa v konkurze zásadne neprihlasujú ani neuspokojujú.“
+- *NS SR* [1Obdo/15/2020](https://obcan.justice.sk/content/public/item/3de4737a-9ad1-4e50-b6cd-5100241ec239) — 24. 3. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Obdo-15-2020.md)
+  > „Z vyjadrenia správkyne a z pripojených dokladov mal dovolací súd osvedčené, že dôvodom, pre ktorý si žalobkyňa svoju pohľadávku doposiaľ neprihlásila, nie je tá skutočnosť, že nebola správkyňou písomne upovedomená o vyhlásení konkurzu na majetok žalovanej podľa § 167l ods. 4 ZKR. Pohľadávka žalobkyne voči žalovanej preto nie je pohľadávkou nedotknutou oddlžením v zmysle ustanovenia § 166c ods. 1 písm. a/ ZKR.“
 
 ### § 166d — Nepostihnuteľná hodnota obydlia dlžníka
 
@@ -169,6 +193,17 @@ Odsek 2 zdôrazňuje, že účinky oddlženia nastávajú bez ohľadu na to, či
 Odsek 4 ukladá súdu prihliadať na nevymáhateľnosť pohľadávky aj bez námietky dlžníka (ide teda o skutočnosť, ku ktorej sa prihliada ex offo) a orgánom verejnej moci ukladá povinnosť nazerať na dlžníka rovnako, ako keby bolo rozhodnuté o trvalom upustení od vymáhania pohľadávky – týka sa to najmä daňových a iných verejnoprávnych pohľadávok. Odsek 5 napokon odstraňuje prekážku podnikania spočívajúcu vo vyhlásenom konkurze pre účely prevádzkovania živnosti, ak došlo k oddlženiu – dlžník tak nie je po oddlžení diskriminovaný pri obnovení podnikateľskej činnosti.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Sfk/74/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 6. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Sfk-74-2022.md)
+  > „V tejto súvislosti kasačný súd pripomína, že Najvyšším správnym súdom SR je už stabilne judikované, že účelom inštitútu oddlženia je urobiť za minulosťou dlžníka „hrubú čiaru“ a umožniť mu začať odznova bez toho, aby bolo možné od neho vymáhať „staré dlhy“ pochádzajúce z obdobia spred oddlženia“
+  >
+  > „Ďalším účelom inštitútu oddlženia je tiež zaručiť kolektívne uspokojenie veriteľov dlžníka uplatnením princípu pari passu (každému veriteľovi s porovnateľným postavením pomerne).“
+- *NSS SR* [10Sžfk/43/2020](https://obcan.justice.sk/content/public/item/09bc75f5-6358-407b-8667-57b50d198ee8) — 29. 11. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Sžfk-43-2020.md)
+  > „Napriek absencii výslovného zákonného zákazu vyrubiť úrok je možné pri zisťovaní zákonodarcom želaného vzťahu nevymáhateľnosti a nevyrubiteľnosti po oddlžení vychádzať z ustanovenia § 166e ods. 4 ZKR“
+  >
+  > „Okrem toho, ak na nevymáhateľnosť pohľadávky voči dlžníkovi súd prihliadne aj bez námietky dlžníka (prvá veta § 166e ods. 4 ZKR), o to viac by na ňu mal prihliadať správca dane (so žalovaným), ktorého poveruje rozhodovacou právomocou Daňový poriadok na úseku správy, evidencie a vymáhania daní. V tomto zmysle je jeho postavenie pri konštatovaní daňovej pohľadávky a určovaní jej splatnosti obdobné k postaveniu súdu.“
 
 ### § 166f — Zrušenie oddlženia pre nepoctivý zámer
 

@@ -186,6 +186,15 @@ Kľúčové sú účinky bránenia individuálnemu vymáhaniu: nemožno začať 
 
 Odsek 2 vymedzuje kritériá, podľa ktorých môže správca schváliť právny úkon dlžníka – musí ísť buď o zhodnotenie majetku, alebo o úkon potrebný na dosiahnutie účelu reštrukturalizácie. Sankciou za obídenie súhlasu správcu nie je neplatnosť úkonu (ktorá by ohrozila právnu istotu tretích osôb), ale jeho odporovateľnosť v prípadnom nadväzujúcom konkurze vyhlásenom do dvoch rokov od začatia reštrukturalizačného konania. Odsek 3 chráni zmluvného partnera dlžníka právom zadržania vlastného plnenia, ak by inak musel plniť vopred bez istoty protiplnenia. Účinky začatia konania napokon trvajú až do právoplatného zastavenia reštrukturalizačného konania, ak zákon neustanovuje inak (napr. pri povolení reštrukturalizácie tieto účinky nahrádzajú účinky opísané v § 118).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/22/2024](https://obcan.justice.sk/content/public/item/ee39d30c-6095-4a9e-a0e6-1a9f476ae6ed) — 29. 11. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-22-2024.md)
+  > „Zároveň ustanovenie § 114 ods. 1 písm. b) zákona č. 7/2005 Z. z. vylučuje, aby sa počas reštrukturalizačného konania pre takúto pohľadávku začalo konanie o výkon rozhodnutia na majetok patriaci dlžníkovi, a to vrátane konania o vymáhanie pohľadávky.“
+- *NS SR* [10Sžfk/61/2018](https://obcan.justice.sk/content/public/item/2236b37e-ff04-4d59-8165-6bca0ab8b44b) — 25. 8. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Sžfk-61-2018.md)
+  > „Na dôvažok kasačný súd uvádza, že nakoľko daňová pohľadávka, z ktorej bol vyrubený sankčný úrok vznikla až po začatí reštrukturalizačného konania, správca dane nemal povinnosť prihlásiť daňovú pohľadávku a mohol využiť možnosť započítania daňovej pohľadávky voči sťažovateľovi.“
+  >
+  > „Vzhľadom na to nejde o pohľadávku, ktorá sa uplatňuje v reštrukturalizácii prihláškou a nevzťahuje sa na ňu ani účinok začatia reštrukturalizačného konania vyplývajúci z § 114 ods. 1 písm. f/ zákona č. 7/2005 Z. z.“
+
 ### § 115 — Späťvzatie návrhu
 
 > **§ 115**
@@ -267,6 +276,13 @@ Odseky 3 a 4 riešia osud konaní, ktoré boli prerušené už začatím reštru
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/27/2024](https://obcan.justice.sk/content/public/item/5603cd6a-cc53-4135-ac52-6ca075c1d7ba) — 29. 5. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-27-2024.md)
+  > „Samotná skutočnosť, že bolo v prípade solidárne zaviazaného spoludlžníka povolená reštrukturalizácia nespôsobuje ex lege prerušenie konania o dotknutej pohľadávke podľa § 118 ods. 4 ZKR voči ostatným solidárne zaviazaným dlžníkom. Pohľadávka veriteľa proti solidárne zaviazaným dlžníkom preto môže byť súčasne prihlásená v reštrukturalizačnom konaní vo vzťahu k spoludlžníkovi v úpadku, ako aj uplatnená žalobou v sporovom konaní voči ostatným spoločne a nerozdielne zaviazaným spoludlžníkom.“
+- *NS SR* [5MCdo/1/2012](https://obcan.justice.sk/content/public/item/0917a4ca-ab61-451b-88b2-55071778190c) — 21. 8. 2013, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5MCdo-1-2012.md)
+  > „V dôsledku povolenia reštrukturalizácie pristupuje k účinkom spojeným so začatím reštrukturalizačného konania ďalší účinok spočívajúci v tom, že exekučné konania prerušené v dôsledku začatia reštrukturalizačného konania (§ 114 ods. 1 písm. b/ zákona č. 7/2005 Z.z.) sa zo zákona zastavujú (§ 118 ods. 3 zákona č. 7/2005 Z.z.). Povolením reštrukturalizácie na majetok dlžníka (povinného) podľa zákona č. 7/2005 Z.z. sa zastavujú tie exekučné konania na majetok povinného, v ktorých sa vymáha pohľadávka, ktorú je potrebné v reštrukturalizácii uplatniť prihláškou.“
+
 ## Tretia hlava — Účastníci reštrukturalizačného konania a uplatňovanie pohľadávok veriteľov v reštrukturalizácii
 
 ### § 119 — Účastníci reštrukturalizačného konania
@@ -311,6 +327,13 @@ Kľúčovou výnimkou z prihlasovacej povinnosti je kategória tzv. prednostnýc
 
 Odsek 3 vylučuje z kategórie prednostných pohľadávok regresné nároky ručiteľov, spoludlžníkov a podobných osôb vznikajúce plnením za dlžníka po začatí konania, ak sa viažu na záväzok vzniknutý pred jeho začatím – tieto musia byť prihlásené ako podmienené pohľadávky, čím sa zamedzuje obchádzaniu prihlasovacieho režimu prostredníctvom tretích osôb. Odsek 4 chráni veriteľov prednostných pohľadávok súvisiacich s prevádzkovaním podniku aj pre prípad, že reštrukturalizácia napokon skončí konkurzom – ich nezabezpečené nároky sa v takom konkurze uspokojujú prednostne pred ostatnými nezabezpečenými pohľadávkami. Odsek 5 napokon poskytuje osobitnú ochranu veriteľom z leasingových a obdobných zmlúv s výhradou vlastníctva, ktorí pre účinky začatia konania nemôžu zmluvu vypovedať – ich postavenie sa v reštrukturalizácii posudzuje ako postavenie zabezpečeného veriteľa.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/122/2023](https://obcan.justice.sk/content/public/item/e3f4bcc0-263e-49a8-aabc-5e042c5edc6e) — 29. 10. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-122-2023.md)
+  > „Podľa výkladu podaného vyššie to znamená, že pohľadávka žalovaného na toto poistné podľa § 120 ods. 2 poslednej vety zákona č. 7/2005 Z. z. vznikla pred začatím reštrukturalizačného konania a žalovaný si ju podľa § 120 ods. 1 zákona č. 7/2005 Z. z. mal prihlásiť do reštrukturalizácie žalobcu.“
+  >
+  > „Vychádzajúc z vyššie uvedeného potom považoval najvyšší správny súd za správny záver krajského súdu, ktorý konštatoval, že „Žalovaný teda vec nesprávne právne posúdil, na základe čoho potom nerešpektoval ustanovenie § 120 ods. 1, prvá veta ZKR a napriek tomu, že toto ustanovenie mu bránilo uplatňovať pohľadávku, ktorá vznikla pred začatím reštrukturalizácie a nebola v reštrukturalizačnom konaní uplatnená prihláškou, tak urobil až napadnutým rozhodnutím.“.“
+
 ### § 121 — Prihlasovanie pohľadávok
 
 > **§ 121**
@@ -324,6 +347,11 @@ Lehota na prihlásenie pohľadávok je prekluzívna a plynie od povolenia reštr
 Spôsob podávania prihlášky sa neupravuje samostatne, ale odkazuje sa na § 28 ods. 2, teda na procesnú formu známu z konkurznej úpravy prihlasovania pohľadávok – legislatívna technika zjednotenia formálnych požiadaviek naprieč oboma druhmi konania sa v tejto časti zákona opakuje (porov. už § 119 ods. 4).
 
 Následok nedodržania lehoty alebo predpísanej formy je rovnako prísny ako pri iných formálnych podmienkach reštrukturalizácie – na takúto prihlášku sa neprihliada, čo v spojení s § 120 ods. 1 znamená, že pohľadávka, ktorá nebola riadne a včas prihlásená, v prípade potvrdenia plánu súdom voči dlžníkovi zanikne.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžfk/23/2018](https://obcan.justice.sk/content/public/item/58e9f9ff-1693-43cb-a08e-7551ad6f4d63) — 21. 1. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžfk-23-2018.md)
+  > „Vyššie uvedená publicita právne relevantných úkonov počas procesu reštrukturalizácie, resp. reštrukturalizačného konania má aktivizovať veriteľov dlžníka, aby sa zapojili do procesu inventarizácie majetku dlžníka s tým, že v zmysle § 121 zák. č. 7/2005 Z.z. prihlasujú svoje pohľadávky v stanovenej lehote pod hrozbou, že po uplynutí lehoty sa na nich neprihliada.“
 
 ### § 122 — Náležitosti prihlášky
 
@@ -573,6 +601,15 @@ Reštrukturalizačný plán je centrálnou listinou celej reštrukturalizácie a
 
 Formálne sa plán delí na dve zložky – opisnú časť (obsahujúcu najmä vysvetlenia, kritériá a porovnania, pozri § 135) a záväznú časť (obsahujúcu samotné právne účinky, teda konkrétne určenie zmien práv a záväzkov, pozri § 136) – toto členenie zodpovedá potrebe oddeliť informačnú funkciu plánu (aby účastníci mohli kvalifikovane hlasovať) od jeho normatívnej funkcie (aby po potvrdení bolo jednoznačne vykonateľné, čo presne sa mení, zaniká alebo vzniká).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Sžsk/69/2019](https://obcan.justice.sk/content/public/item/a0c3be82-5479-4cd5-83ad-72fcdf802677) — 30. 9. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9Sžsk-69-2019.md)
+  > „Reštrukturalizácia je zákonom riadený proces ozdravenia podniku, ktorého cieľom je uspokojenie veriteľov vo väčšom rozsahu ako pri konkurze a zachovanie prevádzky podniku. Na ten účel zákon pripúšťa, aby prostredníctvom reštrukturalizačného plánu dochádzalo k rôznym zmenám v právach a povinnostiach dlžníka v reštrukturalizácii a jeho veriteľov.“
+  >
+  > „Záväzná časť plánu obsahuje určenie všetkých práv a záväzkov, ktoré majú účastníkom plánu podľa plánu vzniknúť, zmeniť sa alebo zaniknúť, pričom ako vyplýva z § 132 ods. 1 zákona č. 7/2005 Z. z., po potvrdení plánu súdom je plán záväzný pre všetkých účastníkov plánu.“
+  >
+  > „Po dni schválenia reštrukturalizačného plánu preto mala žalovaná právo predpísať žalobcovi penále len vtedy, ak sa dostal do omeškania s platením takto zmenenej pohľadávky, t. j. ak žalobca neodviedol niektorú splátku včas alebo ju odviedol v nižšej sume.“
+
 ### § 133 — Predloženie plánu
 
 > **§ 133**
@@ -684,6 +721,11 @@ Zaraďovanie konkrétnych pohľadávok do vytvorených skupín (§ 137) sa riadi
 Osobitne sa upravuje prípad, keď hodnota majetku zabezpečujúceho zabezpečenú pohľadávku nepostačuje na jej plné krytie – v takom rozsahu (teda len v nekrytej časti) môže dlžník zabezpečenú pohľadávku zaradiť do skupiny nezabezpečených pohľadávok, čím sa v podstate umožňuje rozdelenie jednej pohľadávky medzi dve skupiny podľa toho, do akej miery je reálne kryta hodnotou zabezpečenia (tzv. bifurkácia pohľadávky) – táto úprava logicky nadväzuje na povinnosť poskytnutia súčinnosti pri znaleckom ocenení zabezpečujúceho majetku podľa § 134 ods. 4.
 
 Odsek 2 vylučuje z plánu dve kategórie nárokov – pohľadávky z bezodplatných právnych úkonov a príslušenstvo pohľadávok vzniknuté až po začatí reštrukturalizačného konania – tieto sa do plánu vôbec nezahŕňajú a v prípade potvrdenia plánu súdom zanikajú v celom rozsahu ako odpustené. Ide o pomerne prísny následok, ktorý pravdepodobne reflektuje snahu zákonodarcu nezaťažovať reštrukturalizáciu nárokmi vznikajúcimi bezodplatne alebo len ako sekundárne (akcesorické) príslušenstvo hlavnej pohľadávky po už prebiehajúcom konaní.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Sžfk/44/2020](https://obcan.justice.sk/content/public/item/30a0b489-0913-43f4-8f71-10e9087fc1f8) — 30. 3. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Sžfk-44-2020.md)
+  > „K otázke zákonnosti vyrubenia úroku z omeškania za trvanie omeškania po dni začatia reštrukturalizačného konania voči žalobcovi môže veľký senát len poukázať na ustanovenie § 156 ods. 2 piata až siedma veta daňového poriadku, ktoré umožňuje správcovi dane vyrubiť úrok z omeškania voči daňovému dlžníkovi v reštrukturalizácii len za dobu do začatia reštrukturalizačného konania. Za obdobie trvania omeškania so zaplatením predreštrukturalizačných pohľadávok po rozhodujúcom dni už správcovi dane úroky z omeškania nepatria. Tie sa v zmysle § 138 ods. 2 ZKR do reštrukturalizačného plánu nezahŕňajú a po potvrdení plánu súdom sa považujú v celom rozsahu za odpustené.“
 
 ### § 139 — Zmeny pohľadávok v záväznej časti plánu
 
