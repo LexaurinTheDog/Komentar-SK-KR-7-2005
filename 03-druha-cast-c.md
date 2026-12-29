@@ -147,6 +147,14 @@ Ide o jadro tzv. generálneho inhibitória — zákazu individuálneho vymáhani
 
 Prechodné ustanovenie rieši prípad, keď k speňaženiu majetku v exekúcii došlo ešte pred vyhlásením konkurzu, no výťažok ešte nebol vyplatený oprávnenému — takýto výťažok sa v celosti stáva súčasťou podstaty (nejde teda o dokončenie exekúcie v prospech oprávneného), pričom vzniknuté trovy konania sa uspokoja ako privilegovaná pohľadávka proti podstate. Výnimka je stanovená v prospech zabezpečeného veriteľa (veriteľa so záložným alebo iným zabezpečovacím právom k speňaženej veci) — jemu sa výťažok vyplatí priamo exekútorom alebo vymáhajúcim orgánom do výšky jeho zabezpečenej pohľadávky, presne tak, ako keby konkurz vôbec nebol vyhlásený, čo odráža prednostné hmotnoprávne postavenie zabezpečenej pohľadávky aj v konkurznom režime.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5ECdo/252/2014](https://www.nsud.sk/data/att/424/686355.13271e.pdf) — 9. 8. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5ECdo-252-2014.md)
+  > „Z vyššie uvedeného je zrejmé, že dňom vyhlásenia konkurzu na majetok povinného … došlo ex lege k zastaveniu exekučného konania a tým aj k vzniku neodstrániteľnej prekážky pre ďalšie pokračovanie v tomto exekučnom konaní.“
+  >
+  > „Pokiaľ odvolací súd v rozpore s ustanovením § 48 zákona č. 7/2005 Z.z. napriek zastavenému exekučnému konaniu odvolanie súdneho exekútora prejednal a vo veci rozhodol, odňal tým účastníkom možnosť konať pred súdom a zaťažil konanie vadou v zmysle § 237 písm. f/ O.s.p. Odvolací súd týmto spôsobom poskytol súdnu ochranu účastníkovi konania, ktorému v danom čase už ochranu poskytnúť nemohol, pretože súdny exekútor už nemal oprávnenie vystupovať v odvolacom konaní ako účastník a realizovať akékoľvek procesné oprávnenia.“
+  *Poznámka:* Procesné dôsledky rozhodnutie posudzuje podľa vtedy účinného Občianskeho súdneho poriadku.
+
 ### § 49 — Exekúcia predajom nehnuteľností
 
 > **§ 49**
@@ -211,6 +219,11 @@ Keďže dispozičné oprávnenie k majetku podstaty prechádza vyhlásením konk
 
 Odsek 2 rieši osud neprijatých návrhov na uzavretie zmluvy, ktoré úpadca urobil pred vyhlásením konkurzu — tieto zanikajú, ak sa týkajú majetku podstaty, aby nemohli byť po vyhlásení konkurzu prijaté druhou stranou bez vedomia či kontroly správcu. Súčasne platí, že návrhy adresované úpadcovi, ktoré on sám do vyhlásenia konkurzu neprijal, môže po vyhlásení konkurzu prijať už len správca — logicky nadväzuje na všeobecný princíp koncentrácie dispozičného oprávnenia v jeho osobe.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Sžfk/43/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 28. 9. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Sžfk-43-2021.md)
+  > „Pretože preskúmavané rozhodnutie sa netýkalo majetku podliehajúcemu konkurzu, ale v podstate účasti sťažovateľa vo verejnom obstarávaní, na konanie o preskúmanie tohto rozhodnutia nedopadli účinky vyhlásenia konkurzu podľa § 47 ods. 1 zákona č. 7/2005 Z. z. o konkurze a reštrukturalizácii a o zmene a doplnení niektorých zákonov (ďalej „ZKR“) a súdne konanie sa neprerušilo. Z rovnakého dôvodu nedošlo k takému zániku plnomocenstva … udeleného tu konajúcemu zástupcovi (v zmysle § 52 ods. 1 ZKR), ktorý by vyžadoval odstraňovanie prekážky konania.“
+
 ### § 53 — Zánik bezpodielového spoluvlastníctva manželov
 
 > **§ 53**
@@ -262,6 +275,17 @@ Ustanovenie obmedzuje inak všeobecne prípustný inštitút započítania tam, 
 Odsek 2 blokuje započítanie pohľadávok, ktoré neboli riadne prihlásené, ktoré veriteľ nadobudol prevodom či prechodom až po vyhlásení konkurzu (typicky odkúpením od pôvodného veriteľa so spekulatívnym zámerom), alebo ktoré vznikli na základe odporovateľného právneho úkonu — vo všetkých troch prípadoch ide o zamedzenie obchádzania konkurzného poradia uspokojovania prostredníctvom účelového nadobúdania či neprihlásenia pohľadávok určených na kompenzáciu. Odsek 3 rovnako úplne vylučuje započítanie proti nároku zo zodpovednosti za nepodanie návrhu na vyhlásenie konkurzu — ide o sankčný nárok podstaty voči osobám zodpovedným za oneskorené podanie návrhu, ktorý má zostať plne vymožiteľný bez oslabenia kompenzáciou.
 
 Odsek 4 rieši špecifickú situáciu spriaznených osôb — zakazuje započítanie medzi dvoma pohľadávkami, ktoré vznikli pred vyhlásením konkurzu, ak jedna z nich (pohľadávka úpadcu) je spriaznená; motívom je zabránenie tomu, aby si spriaznené osoby vzájomným započítaním predkonkurzných pohľadávok fakticky vymohli plné uspokojenie mimo réžimu rovnakého zaobchádzania s (často podradenými) pohľadávkami spriaznených osôb. Napokon odsek 5 potvrdzuje, že mimo vymenovaných obmedzení zostáva započítanie štandardne prípustné — ide teda o taxatívny výpočet výnimiek z inak zachovanej možnosti kompenzácie.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Sfk/31/2021](https://obcan.justice.sk/content/public/item/5592d4e2-feb9-407a-8a2f-83f59a06a652) — 30. 1. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Sfk-31-2021.md)
+  > „Pohľadávku orgánu verejnej moci (správcu dane nevynímajúc) vyplývajúcu z rozhodnutia ako individuálneho správneho aktu vydaného v správnom konaní nemožno považovať za existujúcu, pokiaľ má účastník konania právo sa proti takému rozhodnutiu brániť podaním riadneho opravného prostriedku s odkladným účinkom. Preto z pohľadu vzniku pohľadávky vyplývajúcej z takého rozhodnutia je rozhodujúci dátum jeho právoplatnosti, ktorý vyjadruje jeho záväznosť.“
+  >
+  > „Z ustanovenia § 54 ods. 2 zákona č. 7/2005 Z. z. vyplýva, že pohľadávku neprihlásenú spôsobom ustanoveným zákonom nie je možné započítať voči žiadnej pohľadávke úpadcu. To znamená, že každú pohľadávku voči úpadcovi je nutné uplatniť u správcu konkurznej podstaty buď postupom podľa § 28 ods. 1 alebo podľa § 87 ods. 7 uvedeného zákona. Takýto postup má svoje opodstatnenie v dvoch rovinách. Jednak z hľadiska povinnosti správcu konkurznej podstaty každú pohľadávku preskúmať a tým zabrániť tomu, aby sa započítavali pohľadávky, ktoré sú vylúčené z uspokojovania. A jednak z hľadiska zabránenia ukracovania ostatných prihlásených veriteľov úpadcu.“
+- *NS SR* [5Sžf/10/2012](https://www.nsud.sk/data/att/c97/664247.aafae2.pdf) — 31. 1. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžf-10-2012.md)
+  > „Započítanie pohľadávok vzniknutých po vyhlásení konkurzu nevylučuje ani ustanovenie § 54 zákona č. 7/2005 Z. z.“
+  >
+  > „Z týchto dôvodov sú nesprávne úvahy žalobcu, že pohľadávky žalovaného sú z uspokojenia v konkurze vylúčené a že nebolo možné vykonať ich kompenzáciu oproti pohľadávke žalobcu na vrátenie nadmerného odpočtu na dani z pridanej hodnoty.“
 
 ### § 55 — Postúpenie pohľadávok
 
@@ -354,6 +378,13 @@ Podmienkou úspešného odporovania je príčinná súvislosť medzi úkonom a �
 
 Rozhodné obdobie, počas ktorého musel byť sporný úkon urobený, aby bol vôbec odporovateľný, je štandardne jeden rok pred začatím konkurzného konania; pri úkonoch v prospech spriaznených osôb sa toto obdobie predlžuje na tri roky, čo odzrkadľuje zvýšené riziko zneužitia blízkeho vzťahu na úkor veriteľov. Pri konkurze podľa § 107a ods. 1 sa rozhodné obdobie viaže na okamih spáchania trestného činu, najdlhšie však päť rokov pred vyhlásením konkurzu — táto konštrukcia umožňuje siahnuť po majetku vyvedenom v širšom časovom rozpätí súvisiacom s trestnou činnosťou.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Obdo/29/2022](https://obcan.justice.sk/content/public/item/6d41b139-25b1-494a-a735-7c6274c57eb5) — 19. 12. 2023, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Obdo-29-2022.md)
+  > „Podľa názoru dovolacieho súdu, pre správne právne posúdenie veci odvolacím súdom bolo potrebné primárne vyriešiť otázku splnenia základnej hmotnoprávnej podmienky odporovateľnosti právneho úkonu podľa § 57 ods. 4 ZKR a až následne pristúpiť k posúdeniu dôvodnosti žaloby podanej z hľadiska osobitnej úpravy (§ 58 až § 61 ZKR), pričom v tomto prípade ide o úpravu odporovateľnosti právnych úkonov bez dovolateľom tvrdeného primeraného protiplnenia podľa § 58 ZKR.“
+- *NS SR* [4ObdoK/6/2023](https://obcan.justice.sk/content/public/item/3f16b124-da07-4ef3-900d-9ba3e98bfdb9) — 31. 1. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4ObdoK-6-2023.md)
+  > „Dovolací súd v tejto súvislosti zdôrazňuje, že zákonným predpokladom úspešnosti žaloby o určenie neúčinnosti právneho úkonu je naplnenie všetkých znakov skutkovej podstaty v zmysle § 57 ZKR, ako aj podmienok uvedených v ustanovení § 58 ZKR a teda, či ide o právny úkon urobený bez primeraného protiplnenia, či bol právny úkon vykonaný počas úpadku dlžníka, či už vo forme platobnej neschopnosti, alebo predĺženia … V prípade, že niektorý z týchto predpokladov naplnený nie, hoci iné by aj prípadne naplnené boli, žaloba nemôže byť úspešná.“
+
 ### § 59 — Odporovanie zvýhodňujúcemu právnemu úkonu
 
 > **§ 59**
@@ -378,6 +409,13 @@ Podmienky príčinnej súvislosti s úpadkom (spôsobenie alebo trvanie úpadku 
 
 Osobitosťou tohto ustanovenia (odsek 6) je rozšírenie pojmu „právny úkon" aj na dlžníkovo opomenutie — teda na pasivitu, v dôsledku ktorej dlžník stratil svoje právo (napríklad nechal premlčať vlastnú pohľadávku) alebo naopak dopustil, aby sa voči nemu založili, zachovali či zabezpečili majetkové nároky (napríklad nenamietal premlčanie záväzku voči veriteľovi). Toto rozšírenie je významné, pretože bez neho by účelová nečinnosť dlžníka mohla slúžiť ako obchádzajúca alternatíva k aktívnemu zvýhodňujúcemu úkonu, ktorá by inak odporovateľnosti unikla.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3ObdoK/3/2025](https://obcan.justice.sk/content/public/item/5f2165a5-e764-42de-86a4-528501672cf6) — 29. 4. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3ObdoK-3-2025.md)
+  > „Rozsudok najvyššieho súdu z 25. novembra sp. zn. 3Obdo/31/2020 bol publikovaný v Zbierke stanovísk najvyššieho súdu a rozhodnutí súdov Slovenskej republiky pod R 75/2021 s právnou vetou, podľa ktorej „zvýhodňujúcim právnym úkonom podľa ustanovení § 59 zákona č. 7/2005 Z. z. o konkurze a reštrukturalizácii je aj dohoda o vzájomnom započítaní pohľadávok uzatvorená medzi úpadcom a ním spriazneným veriteľom, keďže ňou v rozpore so zásadou pomerného uspokojovania veriteľov dochádza k zániku pohľadávky spriazneného veriteľa započítaním protipohľadávky úpadcu, z hodnoty ktorej by inak prichádzalo do úvahy pomerné uspokojenie nezabezpečených pohľadávok veriteľov úpadcu.“ Dovolací súd v odôvodnení predmetného rozhodnutia poukázal na skutočnosť, že ak dlžník, ktorý nie je schopný plniť svoje splatné záväzky, nedisponuje dostatočným majetkom na ich úplné uspokojenie, je povinný uspokojovať svojich veriteľov pomerne. Je neprípustné, aby dlžník uprednostnil úplné uspokojenie jedného veriteľa a ostatných veriteľov neuspokojil vôbec. Pokiaľ tak dlžník postupuje, zvýhodní tým jedného veriteľa na úkor ostatných veriteľov, ktorí ostanú takýmto konaním dlžníka ukrátení.“
+- *NS SR* [5ObdoK/2/2024](https://obcan.justice.sk/content/public/item/7b2ad50f-cb4e-40cb-bbdf-53337aac1a5b) — 26. 2. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5ObdoK-2-2024.md)
+  > „Dovolací súd zároveň uvádza, že nie každý právny úkon uskutočnený dlžníkom v čase, kedy je v úpadku alebo sa jeho úpadok predpokladá, má nevyhnutne za následok ukrátenie niektorej z pohľadávok veriteľa, pričom práve procesnou zodpovednosťou správcu je, aby ukrátenie niektorej z pohľadávok prihlásených do konkurzu preukázal.“
+
 ### § 60 — Odporovanie ukracujúcemu právnemu úkonu
 
 > **§ 60**
@@ -397,6 +435,13 @@ Táto tretia, najširšia skutková podstata (tzv. paulianska odporovateľnosť 
 Dôkazné bremeno sa opäť uľahčuje pri úkonoch v prospech spriaznených osôb, a navyše aj pri tzv. mrhaní majetkom (teda plytvaní, ničivom nakladaní s majetkom bez racionálneho ekonomického dôvodu) — v oboch prípadoch sa úmysel dlžníka aj vedomosť druhej strany vyvrátiteľne predpokladajú, čo výrazne posilňuje postavenie odporujúcej osoby práve v situáciách s najvyšším rizikom zneužitia.
 
 Rozhodné obdobie je pri tejto skutkovej podstate najdlhšie zo všetkých troch — päť rokov pred začatím konkurzného konania, čo zodpovedá závažnosti podvodného konania oproti „iba" objektívne nevýhodným alebo zvýhodňujúcim úkonom. Pri konkurze nadväzujúcom na prepadnutie majetku v trestnom konaní (§ 107a ods. 1) sa toto obdobie ešte predlžuje až na desať rokov od spáchania trestného činu, čo odráža osobitný verejný záujem na vysporiadaní majetkových dôsledkov závažnej trestnej činnosti.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2ObdoK/5/2024](https://obcan.justice.sk/content/public/item/d4a6750e-20d0-420c-8f9f-2914a1f631c7) — 25. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2ObdoK-5-2024.md)
+  > „Pre úplnosť vo vzťahu k dovolateľom formulovanej otázke najvyšší súd v súlade so závermi súdov nižších inštancií uvádza, že súd v konaní o žalobe o určenie neúčinnosti právneho úkonu podanej s poukazom na § 57 a § 60 ZKR nemôže rozhodnúť o neúčinnosti odporovaného právneho úkonu v súlade s § 57 ods. 4 ZKR bez toho, aby mal preukázané, že týmto právnym úkonom došlo k ukráteniu pohľadávky niektorého z veriteľov dlžníka. Úspešnosť odporovacej žaloby vždy závisí od toho, či sa majetok dlžníka zmenšil, v akom rozsahu a aký majetok ostane dlžníkovi na uspokojenie pohľadávky“
+- *NS SR* [1ObdoK/7/2023](https://obcan.justice.sk/content/public/item/a922609b-ab7f-44c3-b479-c58da420dbe2) — 19. 6. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1ObdoK-7-2023.md)
+  > „Z tohto záveru vychádzalo aj rozhodnutie dovolacieho súdu z 23. augusta 2023 vo veci 4Obdo/30/2022 … a jeho právna veta prijatá dňa 23. mája 2024 na zasadnutí obchodnoprávneho kolégia Najvyššieho súdu Slovenskej republiky, ktorá znie: „Dohoda o započítaní vzájomných pohľadávok môže byť ukracujúcim právnym úkonom v zmysle § 60 ZKR, za splnenia predpokladov vymedzených v § 60 ods. 1 ZKR.“ Uvedené rozhodnutie dovolacieho súdu riešilo otázku dôkazného bremena pri preukazovaní úmyslu dlžníka ukrátiť prihlásené pohľadávky niektorého z veriteľov dlžníka.“
 
 ### § 61 — Odporovanie právnemu úkonu urobenému po zrušení konkurzu
 

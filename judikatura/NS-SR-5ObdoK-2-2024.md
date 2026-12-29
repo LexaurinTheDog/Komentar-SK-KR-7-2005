@@ -18,6 +18,11 @@
 >
 > „Odporovateľnosť právnych úkonov je osobitný inštitút, slúžiaci na ochranu veriteľov a jeho základným predpokladom je ukrátenie uspokojenia pohľadávok dlžníkových veriteľov. Povinnosťou strany odporujúcej právnemu úkonu je preukázať v konaní, že došlo k ukráteniu pohľadávky čo i len jedného veriteľa, a teda preukázanie toho, že sa majetok dlžníka jeho právnym úkonom zmenšil. Vymedzenie ukrátenia veriteľa je v právnej teórii viazané predovšetkým na zmenšenie majetku dlžníka, z ktorého by sa mala uspokojiť veriteľova pohľadávka. Podstatným je, že majetok dlžníka v rozhodnej dobe bol odporovateľným úkonom zmenšený (prípadne bude v budúcnosti zmenšený).“
 
+**K § 59 — Odporovanie zvýhodňujúcemu právnemu úkonu:**
+
+> „Dovolací súd zároveň uvádza, že nie každý právny úkon uskutočnený dlžníkom v čase, kedy je v úpadku alebo sa jeho úpadok predpokladá, má nevyhnutne za následok ukrátenie niektorej z pohľadávok veriteľa, pričom práve procesnou zodpovednosťou správcu je, aby ukrátenie niektorej z pohľadávok prihlásených do konkurzu preukázal.“
+
 ## Citované v komentári
 
 - § 57 — Právo odporovať právnemu úkonu — [03-druha-cast-c.md](../03-druha-cast-c.md)
+- § 59 — Odporovanie zvýhodňujúcemu právnemu úkonu — [03-druha-cast-c.md](../03-druha-cast-c.md)

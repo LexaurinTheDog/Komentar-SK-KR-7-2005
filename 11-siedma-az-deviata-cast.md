@@ -20,6 +20,11 @@ Slovo „primerane“ je kľúčové: znamená, že ustanovenia CSP sa neaplikuj
 
 Subsidiarita CSP sa uplatňuje na všetky fázy – od podania návrhu na začatie konania až po jeho skončenie – a rovnako aj na konanie o oddlžení fyzických osôb, ktoré má napriek osobitostiam (jediný sudca, absencia niektorých opravných prostriedkov) v základe rovnaký procesný rámec.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4ObdoK/2/2024](https://obcan.justice.sk/content/public/item/60279656-ac1f-48e3-a490-b65405d2704b) — 20. 2. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4ObdoK-2-2024.md)
+  > „Konkurzné konanie, reštrukturalizačné konanie, ako aj konanie o oddlžení sú riadnymi súdnymi konaniami, v ktorých sa postupuje podľa pravidiel Civilného sporového poriadku alebo Civilného mimosporového poriadku. Použitie týchto pravidiel nie je však bezvýhradné a mechanické. Pri riešení úpadku dlžníka je základným právnym predpisom upravujúcim postup (vrátane procesného postupu súdov) zákon č. 7/2005 Z. z. o konkurze a reštrukturalizácii“
+
 ### § 196a — Príslušnosť
 
 > **§ 196a**

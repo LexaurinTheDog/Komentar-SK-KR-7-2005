@@ -417,6 +417,11 @@ Lehota na popretie je tridsať dní od uplynutia prihlasovacej lehoty; márnym u
 
 Systém ochrany veriteľa popretej pohľadávky spočíva v žalobe o určenie pohľadávky podanej voči dlžníkovi (nie voči správcovi) v tridsaťdňovej lehote; ak veriteľ žalobu nepodá alebo ju vezme späť, k pohľadávke v popretom rozsahu sa ďalej neprihliada a jej vymáhateľnosť po potvrdení plánu zaniká. Rozhodnutie súdu o určení pohľadávky pôsobí erga omnes (voči každému), čím sa zabezpečuje jednotnosť posúdenia sporných pohľadávok pre všetkých účastníkov konania. Dlžník má navyše možnosť popretú pohľadávku dodatočne uznať (so súhlasom veriteľa, ktorý dal podnet na popretie, ak k popretiu došlo na jeho podnet), čím sa spor môže vyriešiť mimosúdne. Napokon, ak počas prebiehajúceho určovacieho konania dôjde k transformácii reštrukturalizácie na konkurz, toto konanie sa zastavuje – veriteľ musí svoj nárok uplatniť už v rámci konkurzného konania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/19/2020](https://www.nsud.sk/data/att/9a9/512729.acf993.pdf) — 27. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-19-2020.md)
+  > „Uvedené tak znamená, že súd v incidenčnom spore nepreskúmava prihlášku v celom rozsahu tak, ako bola prihlásená, ale pre rozsah preskúmavania súdu je určujúci popierací prejav správcu, a len v tomto rozsahu je popretý veriteľ oprávnený domáhať sa určenia popretej pohľadávky. Tomuto konštatovaniu zodpovedá aj znenie ustanovenia § 124 ods. 4 ZKR, a ani záver predmetného ustanovenia v časti za bodkočiarkou - „v žalobe sa veriteľ môže domáhať najviac toho, čo uviedol v prihláške“ - nemožno vykladať tak, že veriteľ sa môže domáhať žalobou určenia pohľadávky v celom rozsahu, ako uviedol v prihláške. Z predmetného ustanovenia vyplýva len to, že sa nemôže domáhať napr. určenia vyššej sumy, ako uviedol v prihláške, prípadne určenia zabezpečovacieho práva, ktoré nebolo v prihláške uplatnené vôbec.“
+
 ### § 125 — Priznanie hlasovacích práv
 
 > **§ 125**
@@ -669,6 +674,13 @@ Opisná časť plánu čiastočne preberá náležitosti už známe z posudku (i
 Odsek 2 vymenúva demonštratívny (nie taxatívny, ako naznačuje slovo „najmä“) katalóg typových ozdravných opatrení, ktoré plán môže obsahovať – od klasických úprav pohľadávok (odklad splatnosti, čiastočné odpustenie, vyhlásenie za nevymáhateľné), cez prevod podniku alebo jeho časti na tretiu (existujúcu alebo novozaloženú) preberajúcu osobu, konverziu pohľadávok na majetkovú účasť (tzv. debt-to-equity swap), pokračovanie prevádzky s výhľadom výhodnejšieho budúceho predaja, korporátne premeny a zmeny právnej formy, až po prevod zaťaženého majetku bez zaťaženia (tzv. clean transfer, ktorý však musí byť vyvážený primeraným uspokojením dotknutého zabezpečeného veriteľa) a zásahy do majetkových práv akcionárov. Táto otvorená paleta nástrojov dáva dlžníkovi širokú flexibilitu pri navrhovaní konkrétneho ozdravného riešenia prispôsobeného jeho situácii.
 
 Odsek 3 dopĺňa generálnu klauzulu, podľa ktorej opisná časť musí obsahovať aj všetky ďalšie údaje potrebné na kvalifikované hlasovanie – táto otvorená formulácia funguje ako poistka proti formalistickému výkladu predchádzajúcich taxatívnych výpočtov a zdôrazňuje, že účelom celej opisnej časti je predovšetkým informovanosť účastníkov plánu, nie mechanické naplnenie zoznamu položiek.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Sžsk/69/2019](https://obcan.justice.sk/content/public/item/a0c3be82-5479-4cd5-83ad-72fcdf802677) — 30. 9. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9Sžsk-69-2019.md)
+  > „Reštrukturalizácia je zákonom riadený proces ozdravenia podniku, ktorého cieľom je uspokojenie veriteľov vo väčšom rozsahu ako pri konkurze a zachovanie prevádzky podniku. Na ten účel zákon pripúšťa, aby prostredníctvom reštrukturalizačného plánu dochádzalo k rôznym zmenám v právach a povinnostiach dlžníka v reštrukturalizácii a jeho veriteľov.“
+  >
+  > „Medzi opatrenia potrebné na dosiahnutie cieľa reštrukturalizácie, patrí aj predĺženie lehoty splatnosti pohľadávok veriteľov, resp. aj ich čiastočné odpustenie, čo vyplýva z § 135 ods. 2 zákona č. 7/2005 Z. z.“
 
 ### § 136 — Záväzná časť plánu
 

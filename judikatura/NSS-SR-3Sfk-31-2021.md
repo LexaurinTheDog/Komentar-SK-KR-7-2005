@@ -24,7 +24,14 @@
 
 > „To znamená, že každú pohľadávku voči úpadcovi je nutné uplatniť u správcu konkurznej podstaty buď postupom podľa § 28 ods. 1 alebo podľa § 87 ods. 7 uvedeného zákona. Takýto postup má svoje opodstatnenie v dvoch rovinách. Jednak z hľadiska povinnosti správcu konkurznej podstaty každú pohľadávku preskúmať a tým zabrániť tomu, aby sa započítavali pohľadávky, ktoré sú vylúčené z uspokojovania. A jednak z hľadiska zabránenia ukracovania ostatných prihlásených veriteľov úpadcu.“
 
+**K § 54 — Započítanie pohľadávok:**
+
+> „Pohľadávku orgánu verejnej moci (správcu dane nevynímajúc) vyplývajúcu z rozhodnutia ako individuálneho správneho aktu vydaného v správnom konaní nemožno považovať za existujúcu, pokiaľ má účastník konania právo sa proti takému rozhodnutiu brániť podaním riadneho opravného prostriedku s odkladným účinkom. Preto z pohľadu vzniku pohľadávky vyplývajúcej z takého rozhodnutia je rozhodujúci dátum jeho právoplatnosti, ktorý vyjadruje jeho záväznosť.“
+>
+> „Z ustanovenia § 54 ods. 2 zákona č. 7/2005 Z. z. vyplýva, že pohľadávku neprihlásenú spôsobom ustanoveným zákonom nie je možné započítať voči žiadnej pohľadávke úpadcu. To znamená, že každú pohľadávku voči úpadcovi je nutné uplatniť u správcu konkurznej podstaty buď postupom podľa § 28 ods. 1 alebo podľa § 87 ods. 7 uvedeného zákona. Takýto postup má svoje opodstatnenie v dvoch rovinách. Jednak z hľadiska povinnosti správcu konkurznej podstaty každú pohľadávku preskúmať a tým zabrániť tomu, aby sa započítavali pohľadávky, ktoré sú vylúčené z uspokojovania. A jednak z hľadiska zabránenia ukracovania ostatných prihlásených veriteľov úpadcu.“
+
 ## Citované v komentári
 
 - § 87 — Pohľadávky proti podstate — [04-druha-cast-d.md](../04-druha-cast-d.md)
 - § 28 — Prihlasovanie pohľadávok — [02-druha-cast-b.md](../02-druha-cast-b.md)
+- § 54 — Započítanie pohľadávok — [03-druha-cast-c.md](../03-druha-cast-c.md)

@@ -30,6 +30,12 @@ Odsek 4 ukladá dlžníkovi povinnosť súčasne s návrhom vyhlásiť svoju pla
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1ObdoK/3/2025](https://obcan.justice.sk/content/public/item/2ef66e26-aeb9-4682-ba63-496a19db1fc0) — 23. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1ObdoK-3-2025.md)
+  > „Základnou otázkou v konaní bolo posúdenie platobnej neschopnosti žalovaného ako elementárnej podmienky zakladajúcej právo domáhať sa oddlženia podľa § 166 ZKR vo väzbe na posúdenie poctivého zámeru dlžníka. Podľa záverov dovolacieho súdu (odseky 27 a 28 odôvodnenia rozhodnutia) sa odvolací súd nedopustil nesprávneho právneho posúdenia veci v tejto právnej otázke, keďže len samotná skutočnosť, že jeden zo záväzkov žalovaného bolo možné postupne vymôcť v exekúcii, neznamená, že žalovaný v čase podania návrhu na vyhlásenie konkurzu nebol platobne neschopný.“
+  *Poznámka:* Pasáž rekapituluje závery rozsudku NS SR sp. zn. 4Obdo/37/2022.
+
 ### § 166a — Pohľadávky uspokojované v konkurze alebo splátkovým kalendárom
 
 > **§ 166a**

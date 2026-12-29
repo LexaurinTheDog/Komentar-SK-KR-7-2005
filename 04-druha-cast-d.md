@@ -250,6 +250,13 @@ Posledná veta odseku 1 zavádza tzv. dispozičný zákaz spojený so zápisom d
 
 Odsek 2 ukladá 60-dňovú lehotu na vyhotovenie súpisu od vyhlásenia konkurzu, s možnosťou súdneho predĺženia v odôvodnených prípadoch a s trvalou povinnosťou priebežnej aktualizácie — súpis teda nie je jednorazovým úkonom, ale živým, priebežne udržiavaným registrom po celý čas konkurzu, čo koreluje s trvalou zisťovacou povinnosťou podľa § 73 ods. 1.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Cdo/40/2023](https://obcan.justice.sk/content/public/item/7b5b7bc0-dac8-4dd7-9f60-5ad1b53bf799) — 19. 6. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9Cdo-40-2023.md)
+  > „Ustanovenie § 76 ods. 1 zákona č. 7/2005 Z.z. o konkurze a reštrukturalizácii v znení neskorších predpisov, definuje súpis majetku podstát ako listinu oprávňujúcu správcu speňažiť spísaný majetok. Zápisom majetku do súpisu nastávajú právne účinky tak voči správcovi, ako aj voči tretím osobám. Len čo bol majetok zapísaný do súpisu, iná osoba ako správca nesmie majetok previesť, dlhodobo prenajať, zriadiť na ňom právo k cudzej veci alebo inak zmenšiť jeho hodnotu či likviditu. Tieto právne účinky sa týkajú tak majetku úpadcu, ako aj majetku tretích osôb bez ohľadu na to, či bol majetok do súpisu zapísaný oprávnene alebo neoprávnene. Právne účinky zápisu majetku do súpisu však nemožno stotožňovať s vlastníctvom spísaného majetku. Účinky zapísania majetku do podstaty vyplývajú z citovaného ustanovenia § 76 ods. 1 zákona o konkurze a reštrukturalizácii, iné účinky tento zápis nemá. Zahrnutím majetku do konkurznej podstaty sa nikdy nemení skutočný vlastník tohto majetku, nech ním je úpadca alebo iná osoba.“
+- *NS SR* [5ObdoK/5/2025](https://obcan.justice.sk/content/public/item/1f9bdde9-c31a-4eb2-a81c-fb8cec712036) — 17. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5ObdoK-5-2025.md)
+  > „Zmyslom vylučovacej žaloby podľa § 78 ZKR je poskytnúť ochranu tomu subjektu, ktorého majetok bol bez právneho dôvodu zahrnutý do súpisu konkurznej podstaty. Ide o procesný nástroj, ktorým sa realizuje ochrana subjektívneho majetkového práva tretej osoby voči účinkom konkurzu, konkrétne voči oprávneniu správcu speňažiť majetok zapísaný do súpisu (§ 76 ods. 1 ZKR), pričom konkurznej podstate podlieha majetok patriaci dlžníkovi ku dňu vyhlásenia konkurzu (§ 67 ods. 1 a 2 ZKR). Podstatou excindačného konania nie je abstraktná kontrola správnosti súpisu, ale rozhodnutie o tom, či konkrétny majetok patrí do podstaty úpadcu, alebo či k nemu svedčí právo inej osobe.“
+
 ### § 77 — Náležitosti súpisu
 
 > **§ 77 — Náležitosti súpisu**

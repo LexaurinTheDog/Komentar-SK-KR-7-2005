@@ -520,6 +520,13 @@ Odsek 3 poskytuje veriteľovi priamy exekučný titul bez potreby ďalšieho nac
 
 Odsek 4 zabraňuje bezdôvodnému obohateniu veriteľa tým, že plnenia už poskytnuté podľa plánu sa započítajú na obnovenú pôvodnú pohľadávku, s odkazom na rozsah určený plánom podľa § 139. Odsek 5 napokon zavádza osobitnú, predĺženú desaťročnú premlčaciu ochranu obnovenej pohľadávky počítanú od okamihu neúčinnosti plánu, čím chráni veriteľa pred rizikom premlčania nárokov, ktoré boli po dobu trvania účinnosti plánu "spiace" v zníženej alebo odloženej podobe.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Ndob/11/2020](https://www.nsud.sk/data/att/631/507704.184b1c.pdf) — 11. 11. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Ndob-11-2020.md)
+  > „Pre podporu vysloveného právneho záveru Najvyšší súd Slovenskej republiky poukazuje tiež na ust. § 161 ZKR, v ktorom sú stanovené právne dôsledky neúčinnosti plánu. Z citovaného zákonného ustanovenia vyplýva, že prípadný úspech žalobcu v konaní o určenie neúčinnosti plánu nevyvoláva bez ďalšieho účinky vo vzťahu k všetkým veriteľom (účastníkom plánu) alebo vo vzťahu k procesu reštrukturalizácie ako takému, ale len vo vzťahu ku konkrétnemu veriteľovi (účastníkovi plánu), ktorý žalobu podal a jeho pohľadávkam voči žalovanému ako dlžníkovi.“
+- *NS SR* [1Sžso/46/2013](https://obcan.justice.sk/content/public/item/67c70951-c84d-413a-9962-3ec425288419) — 24. 3. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžso-46-2013.md)
+  > „Vzhľadom na hore uvedené závery Najvyšší súd konštatuje, že reštrukturalizačný plán je významnou právnou skutočnosťou pre úpravu vzťahov medzi dlžníkom a veriteľmi. … Predovšetkým reštrukturalizačný plán vymedzuje modifikovanú výšku z pôvodného rozsahu plnenia dlžníka voči veriteľom, a iba v prípade neúčinnosti plánu voči konkrétnemu veriteľovi (viď § 161 zák. č. 7/2005 Z. z.) dochádza k návratu k pôvodnému stavu (restitutio ad integrum), kedy ex offo postupom vzniká u dlžníka a preberajúcej osoby povinnosť spoločne a nerozdielne splniť pôvodnú pohľadávku veriteľa v rozsahu, v akom bola pohľadávka prihlásená a zistená, spolu s úrokom určeného podľa osobitného predpisu.“
+
 ### § 161a — Neúčinnosť plánu pri výmene pohľadávky za akcie
 
 > **§ 161a**

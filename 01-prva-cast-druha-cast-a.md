@@ -72,6 +72,14 @@ Predlženie je druhou, majetkovo orientovanou formou úpadku, ktorá sa vzťahuj
 
 Odsek 4 zakotvuje tzv. zákaz preferenčného plnenia po vzniku úpadku (tzv. povinnosť pari passu) – dlžník, ktorý o svojom úpadku vie alebo mal vedieť, nesmie ktoréhokoľvek veriteľa uspokojiť nad rámec toho, čo by mu pripadlo v konkurze, s výnimkou plnení nevyhnutných na zachovanie chodu podniku voči nespriazneným osobám alebo plnení počas verejnej preventívnej reštrukturalizácie. Ide o ochranu zásady rovnakého zaobchádzania s veriteľmi (pari passu) ešte pred formálnym vyhlásením konkurzu, ktorej porušenie zakladá zodpovednostné a odporovacie dôsledky v ďalších ustanoveniach zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1ObdoK/4/2024](https://obcan.justice.sk/content/public/item/169ddd9c-be39-4955-be42-b9be283ce626) — 30. 7. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1ObdoK-4-2024.md)
+  > „Na podporu právneho názoru vysloveného v tomto rozhodnutí dovolací súd poukazuje aj na ďalšie rozhodnutie NS SR sp. zn. 4Obdo/37/2022 zo 14. júna 2023 (publikované v Zbierke stanovísk NS a rozhodnutí súdov SR č. 1/2024 pod poradovým číslom 13), ktorého právna veta znie nasledovne: Len samotná skutočnosť, že jeden zo záväzkov žalovaného bolo možné postupne vymôcť v exekúcii, neznamená, že žalovaný v čase podania návrhu na vyhlásenie konkurzu nebol platobne neschopný.“
+  >
+  > „K dovolacej námietke ohľadom nesprávnej aplikácie vyhlášky č. 643/2005 Z. z. dovolací súd (pre úplnosť) uvádza, že odvolací súd (rovnako ako súd prvej inštancie) posudzoval platobnú neschopnosť dlžníka v zmysle § 3 ods. 2 ZKR, pričom pri výklade zákonnej definície platobnej neschopnosti fyzickej osoby len podporne poukázal aj na definíciu platobnej neschopnosti obsiahnutej v § 1 vyhlášky č. 643/2005 Z. z. … so záverom, že podstatou definície platobnej neschopnosti nie je to, či je dlžník schopný záväzok uhradiť v splátkach, ale či disponuje dostatkom finančného majetku, ktorými by záväzok mohol uhradiť. … tento právny názor je aj v súlad s ustálenou rozhodovacou praxou dovolacieho súdu“
+  *Poznámka:* Rozhodnutie posudzuje platobnú neschopnosť fyzickej osoby podľa skoršieho znenia § 3 ods. 2; aktuálne znenie § 3 ods. 2 upravuje platobnú neschopnosť právnickej osoby.
+
 ### § 4 — Hroziaci úpadok
 
 > **§ 4**
