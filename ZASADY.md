@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [7/2005 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2005/7/)
 
-Vyťažených bolo 59 judikatúrnych téz z 50 miestnych rozhodnutí.
+Vyťažených bolo 74 judikatúrnych téz z 58 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -19,12 +19,22 @@ Vyťažených bolo 59 judikatúrnych téz z 50 miestnych rozhodnutí.
   >
   > „K dovolacej námietke ohľadom nesprávnej aplikácie vyhlášky č. 643/2005 Z. z. dovolací súd (pre úplnosť) uvádza, že odvolací súd (rovnako ako súd prvej inštancie) posudzoval platobnú neschopnosť dlžníka v zmysle § 3 ods. 2 ZKR, pričom pri výklade zákonnej definície platobnej neschopnosti fyzickej osoby len podporne poukázal aj na definíciu platobnej neschopnosti obsiahnutej v § 1 vyhlášky č. 643/2005 Z. z. … so záverom, že podstatou definície platobnej neschopnosti nie je to, či je dlžník schopný záväzok uhradiť v splátkach, ale či disponuje dostatkom finančného majetku, ktorými by záväzok mohol uhradiť. … tento právny názor je aj v súlad s ustálenou rozhodovacou praxou dovolacieho súdu“
 
-### [§ 11 — Návrh na vyhlásenie konkurzu](01-prva-cast-druha-cast-a.md)
+### [§ 8 — Zabezpečovacie právo](01-prva-cast-druha-cast-a.md)
 
-- *NS SR* [4ObdoK/4/2023](judikatura/NS-SR-4ObdoK-4-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/63571892-99f8-42e8-8b38-f26bae3f4150)) — 31. 10. 2024, uznesenie, citovaná pasáž
-  > „Teda v prvom rade ide o subjektívny moment kedy sa o predlžení dlžník dozvedel a v druhom prípade ide o objektívny stav, kedy sa o predlžení mohol s odbornou starostlivosťou dozvedieť (keďže je povinný sledovať vývoj svojej finančnej situácie a stav svojho majetku a záväzkov). Pre beh 30-dňovej lehoty je podstatné ktorý moment nastal skôr.“
-- *NS SR* [3ObdoK/5/2024](judikatura/NS-SR-3ObdoK-5-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/b1d95640-8cdc-4b8e-bdb3-05fa553d4c73)) — 20. 10. 2025, uznesenie, citovaná pasáž
-  > „Najvyšší súd dáva v tejto súvislosti do pozornosti, že otázka ustálenia konkrétneho momentu začiatku plynutia tridsať dňovej lehoty na podanie návrhu na vyhlásenie konkurzu podľa § 11 ods. 2 ZKR nie je otázkou právnou, ale skutkovou.“
+- *NS SR* [1Obdo/34/2018](judikatura/NS-SR-1Obdo-34-2018.md) ([plný text](https://www.nsud.sk/data/att/16f/531336.c83697.pdf)) — 29. 1. 2019, rozsudok, citovaná pasáž
+  > „Dovolací súd zdôrazňuje, že síce Daňový poriadok má povahu procesného predpisu, no daňové záložné právo má bezpochyby svoj základ v hmotnom práve, teda v Občianskom zákonníku“
+  >
+  > „So zreteľom na uvedené je dovolací súd toho názoru, že v danom prípade záložné právo, ktoré vzniklo na základe rozhodnutia podľa § 71 ods. 1 zákona č. 511/1992 Zb. v znení účinnom do 31. augusta 2007, je zabezpečovacím právom podľa § 8 zákona č. 7/2005 Z. z.“
+
+### [§ 9 — Spriaznená osoba](01-prva-cast-druha-cast-a.md)
+
+- *NS SR* [2Obdo/21/2019](judikatura/NS-SR-2Obdo-21-2019.md) ([plný text](https://www.nsud.sk/data/att/8fc/638920.27cbde.pdf)) — 4. 6. 2020, rozsudok, citovaná pasáž
+  > „Dovolací súd zdôrazňuje, že v prejednávanom prípade nebolo sporné, že žalobca bol v čase pred vyhlásením konkurzného konania členom predstavenstva úpadcu do 31.10.2012 a z Obchodného registra bol vymazaný dňa 04.06.2013. Je preto zrejmé, že podľa § 9 ods. 1 a ods. 3 ZoKR v spojení s § 95 ods. 2 a ods. 3 ZoKR, je žalobca spriaznenou osobou s úpadcom.“
+
+### [§ 23 — Začatie konkurzu](01-prva-cast-druha-cast-a.md)
+
+- *NSS SR* [3Sfk/31/2021](judikatura/NSS-SR-3Sfk-31-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/5592d4e2-feb9-407a-8a2f-83f59a06a652)) — 30. 1. 2023, rozsudok, citovaná pasáž
+  > „kasačný súd však z výpisu z Obchodného vestníka zistil, že uznesenie … bolo zverejnené dňa 14. januára 2016 a tento deň je v súlade s § 23 ods. 1 zákona č. 7/2005 Z. z. relevantným dátumom z pohľadu vyhlásenia konkurzu v danej veci“
 
 ### [§ 28 — Prihlasovanie pohľadávok](02-druha-cast-b.md)
 
@@ -45,43 +55,6 @@ Vyťažených bolo 59 judikatúrnych téz z 50 miestnych rozhodnutí.
   >
   > „Pokiaľ odvolací súd v rozpore s ustanovením § 48 zákona č. 7/2005 Z.z. napriek zastavenému exekučnému konaniu odvolanie súdneho exekútora prejednal a vo veci rozhodol, odňal tým účastníkom možnosť konať pred súdom a zaťažil konanie vadou v zmysle § 237 písm. f/ O.s.p. Odvolací súd týmto spôsobom poskytol súdnu ochranu účastníkovi konania, ktorému v danom čase už ochranu poskytnúť nemohol, pretože súdny exekútor už nemal oprávnenie vystupovať v odvolacom konaní ako účastník a realizovať akékoľvek procesné oprávnenia.“
 
-### [§ 52 — Zánik jednostranných právnych úkonov](03-druha-cast-c.md)
-
-- *NSS SR* [1Sžfk/43/2021](judikatura/NSS-SR-1Sžfk-43-2021.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 28. 9. 2022, uznesenie, citovaná pasáž
-  > „Pretože preskúmavané rozhodnutie sa netýkalo majetku podliehajúcemu konkurzu, ale v podstate účasti sťažovateľa vo verejnom obstarávaní, na konanie o preskúmanie tohto rozhodnutia nedopadli účinky vyhlásenia konkurzu podľa § 47 ods. 1 zákona č. 7/2005 Z. z. o konkurze a reštrukturalizácii a o zmene a doplnení niektorých zákonov (ďalej „ZKR“) a súdne konanie sa neprerušilo. Z rovnakého dôvodu nedošlo k takému zániku plnomocenstva … udeleného tu konajúcemu zástupcovi (v zmysle § 52 ods. 1 ZKR), ktorý by vyžadoval odstraňovanie prekážky konania.“
-
-### [§ 54 — Započítanie pohľadávok](03-druha-cast-c.md)
-
-- *NSS SR* [3Sfk/31/2021](judikatura/NSS-SR-3Sfk-31-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/5592d4e2-feb9-407a-8a2f-83f59a06a652)) — 30. 1. 2023, rozsudok, citovaná pasáž
-  > „Pohľadávku orgánu verejnej moci (správcu dane nevynímajúc) vyplývajúcu z rozhodnutia ako individuálneho správneho aktu vydaného v správnom konaní nemožno považovať za existujúcu, pokiaľ má účastník konania právo sa proti takému rozhodnutiu brániť podaním riadneho opravného prostriedku s odkladným účinkom. Preto z pohľadu vzniku pohľadávky vyplývajúcej z takého rozhodnutia je rozhodujúci dátum jeho právoplatnosti, ktorý vyjadruje jeho záväznosť.“
-  >
-  > „Z ustanovenia § 54 ods. 2 zákona č. 7/2005 Z. z. vyplýva, že pohľadávku neprihlásenú spôsobom ustanoveným zákonom nie je možné započítať voči žiadnej pohľadávke úpadcu. To znamená, že každú pohľadávku voči úpadcovi je nutné uplatniť u správcu konkurznej podstaty buď postupom podľa § 28 ods. 1 alebo podľa § 87 ods. 7 uvedeného zákona. Takýto postup má svoje opodstatnenie v dvoch rovinách. Jednak z hľadiska povinnosti správcu konkurznej podstaty každú pohľadávku preskúmať a tým zabrániť tomu, aby sa započítavali pohľadávky, ktoré sú vylúčené z uspokojovania. A jednak z hľadiska zabránenia ukracovania ostatných prihlásených veriteľov úpadcu.“
-- *NS SR* [5Sžf/10/2012](judikatura/NS-SR-5Sžf-10-2012.md) ([plný text](https://www.nsud.sk/data/att/c97/664247.aafae2.pdf)) — 31. 1. 2013, rozsudok, citovaná pasáž
-  > „Započítanie pohľadávok vzniknutých po vyhlásení konkurzu nevylučuje ani ustanovenie § 54 zákona č. 7/2005 Z. z.“
-  >
-  > „Z týchto dôvodov sú nesprávne úvahy žalobcu, že pohľadávky žalovaného sú z uspokojenia v konkurze vylúčené a že nebolo možné vykonať ich kompenzáciu oproti pohľadávke žalobcu na vrátenie nadmerného odpočtu na dani z pridanej hodnoty.“
-
-### [§ 58 — Odporovanie právnym úkonom bez primeraného protiplnenia](03-druha-cast-c.md)
-
-- *NS SR* [5Obdo/29/2022](judikatura/NS-SR-5Obdo-29-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/6d41b139-25b1-494a-a735-7c6274c57eb5)) — 19. 12. 2023, rozsudok, citovaná pasáž
-  > „Podľa názoru dovolacieho súdu, pre správne právne posúdenie veci odvolacím súdom bolo potrebné primárne vyriešiť otázku splnenia základnej hmotnoprávnej podmienky odporovateľnosti právneho úkonu podľa § 57 ods. 4 ZKR a až následne pristúpiť k posúdeniu dôvodnosti žaloby podanej z hľadiska osobitnej úpravy (§ 58 až § 61 ZKR), pričom v tomto prípade ide o úpravu odporovateľnosti právnych úkonov bez dovolateľom tvrdeného primeraného protiplnenia podľa § 58 ZKR.“
-- *NS SR* [4ObdoK/6/2023](judikatura/NS-SR-4ObdoK-6-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/3f16b124-da07-4ef3-900d-9ba3e98bfdb9)) — 31. 1. 2024, uznesenie, citovaná pasáž
-  > „Dovolací súd v tejto súvislosti zdôrazňuje, že zákonným predpokladom úspešnosti žaloby o určenie neúčinnosti právneho úkonu je naplnenie všetkých znakov skutkovej podstaty v zmysle § 57 ZKR, ako aj podmienok uvedených v ustanovení § 58 ZKR a teda, či ide o právny úkon urobený bez primeraného protiplnenia, či bol právny úkon vykonaný počas úpadku dlžníka, či už vo forme platobnej neschopnosti, alebo predĺženia … V prípade, že niektorý z týchto predpokladov naplnený nie, hoci iné by aj prípadne naplnené boli, žaloba nemôže byť úspešná.“
-
-### [§ 59 — Odporovanie zvýhodňujúcemu právnemu úkonu](03-druha-cast-c.md)
-
-- *NS SR* [3ObdoK/3/2025](judikatura/NS-SR-3ObdoK-3-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/5f2165a5-e764-42de-86a4-528501672cf6)) — 29. 4. 2026, uznesenie, citovaná pasáž
-  > „Rozsudok najvyššieho súdu z 25. novembra sp. zn. 3Obdo/31/2020 bol publikovaný v Zbierke stanovísk najvyššieho súdu a rozhodnutí súdov Slovenskej republiky pod R 75/2021 s právnou vetou, podľa ktorej „zvýhodňujúcim právnym úkonom podľa ustanovení § 59 zákona č. 7/2005 Z. z. o konkurze a reštrukturalizácii je aj dohoda o vzájomnom započítaní pohľadávok uzatvorená medzi úpadcom a ním spriazneným veriteľom, keďže ňou v rozpore so zásadou pomerného uspokojovania veriteľov dochádza k zániku pohľadávky spriazneného veriteľa započítaním protipohľadávky úpadcu, z hodnoty ktorej by inak prichádzalo do úvahy pomerné uspokojenie nezabezpečených pohľadávok veriteľov úpadcu.“ Dovolací súd v odôvodnení predmetného rozhodnutia poukázal na skutočnosť, že ak dlžník, ktorý nie je schopný plniť svoje splatné záväzky, nedisponuje dostatočným majetkom na ich úplné uspokojenie, je povinný uspokojovať svojich veriteľov pomerne. Je neprípustné, aby dlžník uprednostnil úplné uspokojenie jedného veriteľa a ostatných veriteľov neuspokojil vôbec. Pokiaľ tak dlžník postupuje, zvýhodní tým jedného veriteľa na úkor ostatných veriteľov, ktorí ostanú takýmto konaním dlžníka ukrátení.“
-- *NS SR* [5ObdoK/2/2024](judikatura/NS-SR-5ObdoK-2-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/7b2ad50f-cb4e-40cb-bbdf-53337aac1a5b)) — 26. 2. 2025, uznesenie, citovaná pasáž
-  > „Dovolací súd zároveň uvádza, že nie každý právny úkon uskutočnený dlžníkom v čase, kedy je v úpadku alebo sa jeho úpadok predpokladá, má nevyhnutne za následok ukrátenie niektorej z pohľadávok veriteľa, pričom práve procesnou zodpovednosťou správcu je, aby ukrátenie niektorej z pohľadávok prihlásených do konkurzu preukázal.“
-
-### [§ 60 — Odporovanie ukracujúcemu právnemu úkonu](03-druha-cast-c.md)
-
-- *NS SR* [2ObdoK/5/2024](judikatura/NS-SR-2ObdoK-5-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/d4a6750e-20d0-420c-8f9f-2914a1f631c7)) — 25. 11. 2025, uznesenie, citovaná pasáž
-  > „Pre úplnosť vo vzťahu k dovolateľom formulovanej otázke najvyšší súd v súlade so závermi súdov nižších inštancií uvádza, že súd v konaní o žalobe o určenie neúčinnosti právneho úkonu podanej s poukazom na § 57 a § 60 ZKR nemôže rozhodnúť o neúčinnosti odporovaného právneho úkonu v súlade s § 57 ods. 4 ZKR bez toho, aby mal preukázané, že týmto právnym úkonom došlo k ukráteniu pohľadávky niektorého z veriteľov dlžníka. Úspešnosť odporovacej žaloby vždy závisí od toho, či sa majetok dlžníka zmenšil, v akom rozsahu a aký majetok ostane dlžníkovi na uspokojenie pohľadávky“
-- *NS SR* [1ObdoK/7/2023](judikatura/NS-SR-1ObdoK-7-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/a922609b-ab7f-44c3-b479-c58da420dbe2)) — 19. 6. 2024, uznesenie, citovaná pasáž
-  > „Z tohto záveru vychádzalo aj rozhodnutie dovolacieho súdu z 23. augusta 2023 vo veci 4Obdo/30/2022 … a jeho právna veta prijatá dňa 23. mája 2024 na zasadnutí obchodnoprávneho kolégia Najvyššieho súdu Slovenskej republiky, ktorá znie: „Dohoda o započítaní vzájomných pohľadávok môže byť ukracujúcim právnym úkonom v zmysle § 60 ZKR, za splnenia predpokladov vymedzených v § 60 ods. 1 ZKR.“ Uvedené rozhodnutie dovolacieho súdu riešilo otázku dôkazného bremena pri preukazovaní úmyslu dlžníka ukrátiť prihlásené pohľadávky niektorého z veriteľov dlžníka.“
-
 ### [§ 76 — Súpis majetku podstát](04-druha-cast-d.md)
 
 - *NS SR* [9Cdo/40/2023](judikatura/NS-SR-9Cdo-40-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/7b5b7bc0-dac8-4dd7-9f60-5ad1b53bf799)) — 19. 6. 2024, rozsudok, citovaná pasáž
@@ -89,12 +62,10 @@ Vyťažených bolo 59 judikatúrnych téz z 50 miestnych rozhodnutí.
 - *NS SR* [5ObdoK/5/2025](judikatura/NS-SR-5ObdoK-5-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/1f9bdde9-c31a-4eb2-a81c-fb8cec712036)) — 17. 3. 2026, rozsudok, citovaná pasáž
   > „Zmyslom vylučovacej žaloby podľa § 78 ZKR je poskytnúť ochranu tomu subjektu, ktorého majetok bol bez právneho dôvodu zahrnutý do súpisu konkurznej podstaty. Ide o procesný nástroj, ktorým sa realizuje ochrana subjektívneho majetkového práva tretej osoby voči účinkom konkurzu, konkrétne voči oprávneniu správcu speňažiť majetok zapísaný do súpisu (§ 76 ods. 1 ZKR), pričom konkurznej podstate podlieha majetok patriaci dlžníkovi ku dňu vyhlásenia konkurzu (§ 67 ods. 1 a 2 ZKR). Podstatou excindačného konania nie je abstraktná kontrola správnosti súpisu, ale rozhodnutie o tom, či konkrétny majetok patrí do podstaty úpadcu, alebo či k nemu svedčí právo inej osobe.“
 
-### [§ 78 — Vylučovacia žaloba](04-druha-cast-d.md)
+### [§ 92 — Spôsob speňažovania majetku](04-druha-cast-d.md)
 
-- *NS SR* [5ObdoK/5/2025](judikatura/NS-SR-5ObdoK-5-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/1f9bdde9-c31a-4eb2-a81c-fb8cec712036)) — 17. 3. 2026, rozsudok, citovaná pasáž
-  > „Pripustenie opačného výkladu by viedlo k neprípustnému, zákonodarcom nezamýšľanému rozšíreniu účelu excindačného konania, nad rámec zákona a k narušeniu systematiky procesných prostriedkov upravených zákonom o konkurze a reštrukturalizácii.“
-  >
-  > „Dovolací súd tak uzatvára, že osoba označená ako dlžník pohľadávky zapísanej do súpisu konkurznej podstaty, ktorá tvrdí, že táto pohľadávka zanikla započítaním ešte pred vyhlásením konkurzu, nie je nositeľom práva vylučujúceho zapísanie majetku do súpisu v zmysle § 78 ZKR a nie je aktívne legitimovaná na podanie vylučovacej žaloby. Tvrdenie o zániku pohľadávky predstavuje hmotnoprávnu obranu proti uplatnenému nároku, ktorú je potrebné uplatniť v konaní o zaplatenie alebo v inom príslušnom spore.“
+- *NS SR* [2Cdo/37/2024](judikatura/NS-SR-2Cdo-37-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/b9d5ff75-3931-4cef-b76d-08ba4987e4fc)) — 30. 7. 2025, uznesenie, citovaná pasáž
+  > „Vzhľadom na vyššie uvedenú argumentáciu dovolací súd uzatvára, že § 93 ods. 3 zákona č. 7/2005 Z. z. o konkurze a reštrukturalizácii v znení účinnom do 31. decembra 2012 treba vykladať tak, že sa vzťahuje aj na speňaženie majetku konkurzným správcom podľa § 92 ods. 6 zákona č. 7/2005 Z. z. v znení účinnom do 31. decembra 2012 prostredníctvom dobrovoľnej dražby podľa osobitného zákona.“
 
 ### [§ 100 — Vylúčenie niektorých pohľadávok z uspokojenia](05-druha-cast-e.md)
 
@@ -105,6 +76,18 @@ Vyťažených bolo 59 judikatúrnych téz z 50 miestnych rozhodnutí.
 - *NSS SR* [1Sžfk/70/2020](judikatura/NSS-SR-1Sžfk-70-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/d45d9559-6a26-4cf9-9924-1a8336b73093)) — 14. 4. 2022, rozsudok, citovaná pasáž
   > „Pritom nie je rozhodujúce, že k porušeniu povinnosti došlo pred vyhlásením konkurzu, ak nárok vznikne až po jeho vyhlásení. Pre posúdenie, či ide o sankciu, ktorá je vylúčená z uspokojenia podľa § 100 ods. 2 písm. c) ZKR, je teda právne relevantný moment jej vzniku alebo uloženia, resp. „prírastku“ (viď ĎURICA: Zákon o konkurze a reštrukturalizácii, 3. vydanie, 2019, komentár k § 100 ZKR).“
 
+### [§ 102 — Zrušenie konkurzu](05-druha-cast-e.md)
+
+- *NSS SR* [9Sžsk/22/2021](judikatura/NSS-SR-9Sžsk-22-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/f77f15d0-9475-4f68-a76e-65b81ec7c4b0)) — 25. 5. 2022, rozsudok, citovaná pasáž
+  > „Preto úlohy a oprávnenia správcu podstaty v konkurze, ale ani práva a povinnosti takéhoto správcu nevznikajú skôr než je správca v konkrétnom konkurznom konaní ustanovený podľa § 22 zákona č. 7/2005 Z. z. Rovnako tieto úlohy, oprávnenia, ale ani práva a povinnosti správcu nemôžu pretrvať dlhšie, než podľa § 102 ods. 4 cit. zák. táto funkcia v konkrétnom konkurznom konaní zanikne.“
+  >
+  > „Povinnosti, ktoré zaťažovali osobitný procesný subjekt - správcu podstaty určitého úpadcu, totiž nemožno chápať ako povinnosti, ktoré by zaťažovali priamo žalobkyňu ako fyzickú osobu.“
+
+### [§ 111 — Návrh na povolenie reštrukturalizácie](06-tretia-cast-a.md)
+
+- *NS SR* [1Sžso/5/2014](judikatura/NS-SR-1Sžso-5-2014.md) ([plný text](https://obcan.justice.sk/content/public/item/8bc61625-87d2-4a4a-86a2-24649e824f31)) — 29. 4. 2015, rozsudok, citovaná pasáž
+  > „Najvyšší súd na tomto mieste zdôrazňuje, že veriteľ je oprávnený, t. j. má možnosť výberu medzi tým, či v zmysle § 11 ods. 3 zák. č. 7/2005 Z. z. podá návrh na vyhlásenie konkurzu so všetkými z toho dispozitívneho úkonu pre neho vyplývajúcimi právnymi dôsledkami, t. j. najmä zotriedenie pohľadávok do jednotlivých skupín, podľa ktorých sa určí poradie ich uspokojenia, alebo bude podľa § 111 ods. 3 zák. číslo 7/2005 Z. z. uprednostňovať návrh na reštrukturalizáciu. Je nepochybné, že zákonodarca celý proces reštrukturalizácie smeruje do polohy konsenzu, kedy veriteľ využil v rámci svojich oprávnení odbornú pomoc správcu a dlžník jeho činnosť odsúhlasí. Potom návrh na reštrukturalizáciu môže mať charakter súdneho schválenia konsenzu medzi veriteľom (resp. kolektívne konajúcim zborom veriteľov) a dlžníkom.“
+
 ### [§ 114 — Účinky začatia reštrukturalizačného konania](06-tretia-cast-a.md)
 
 - *NSS SR* [6Ssk/22/2024](judikatura/NSS-SR-6Ssk-22-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/ee39d30c-6095-4a9e-a0e6-1a9f476ae6ed)) — 29. 11. 2024, rozsudok, citovaná pasáž
@@ -114,17 +97,15 @@ Vyťažených bolo 59 judikatúrnych téz z 50 miestnych rozhodnutí.
   >
   > „Vzhľadom na to nejde o pohľadávku, ktorá sa uplatňuje v reštrukturalizácii prihláškou a nevzťahuje sa na ňu ani účinok začatia reštrukturalizačného konania vyplývajúci z § 114 ods. 1 písm. f/ zákona č. 7/2005 Z. z.“
 
+### [§ 122 — Náležitosti prihlášky](06-tretia-cast-a.md)
+
+- *NS SR* [3Obdo/19/2020](judikatura/NS-SR-3Obdo-19-2020.md) ([plný text](https://www.nsud.sk/data/att/9a9/512729.acf993.pdf)) — 27. 5. 2020, rozsudok, citovaná pasáž
+  > „Avšak v situácii, kedy sa na časť prihlásenej pohľadávky neprihliada (t. j. keď táto časť nepodliehala popieraciemu prejavu správcu), sa veriteľ nemôže incidenčnou žalobou domáhať určenia pohľadávky, prípadne jej časti, na ktorú sa neprihliada podľa ustanovenia § 30 ods. 1 ZKR v prípade konkurzu, resp. podľa § 122 ods. 4 ZKR v prípade reštrukturalizácie, keďže v danom rozsahu správca pohľadávku nepopieral.“
+
 ### [§ 124 — Popretie a zistenie pohľadávky](06-tretia-cast-a.md)
 
 - *NS SR* [3Obdo/19/2020](judikatura/NS-SR-3Obdo-19-2020.md) ([plný text](https://www.nsud.sk/data/att/9a9/512729.acf993.pdf)) — 27. 5. 2020, rozsudok, citovaná pasáž
   > „Uvedené tak znamená, že súd v incidenčnom spore nepreskúmava prihlášku v celom rozsahu tak, ako bola prihlásená, ale pre rozsah preskúmavania súdu je určujúci popierací prejav správcu, a len v tomto rozsahu je popretý veriteľ oprávnený domáhať sa určenia popretej pohľadávky. Tomuto konštatovaniu zodpovedá aj znenie ustanovenia § 124 ods. 4 ZKR, a ani záver predmetného ustanovenia v časti za bodkočiarkou - „v žalobe sa veriteľ môže domáhať najviac toho, čo uviedol v prihláške“ - nemožno vykladať tak, že veriteľ sa môže domáhať žalobou určenia pohľadávky v celom rozsahu, ako uviedol v prihláške. Z predmetného ustanovenia vyplýva len to, že sa nemôže domáhať napr. určenia vyššej sumy, ako uviedol v prihláške, prípadne určenia zabezpečovacieho práva, ktoré nebolo v prihláške uplatnené vôbec.“
-
-### [§ 135 — Opisná časť plánu](06-tretia-cast-a.md)
-
-- *NS SR* [9Sžsk/69/2019](judikatura/NS-SR-9Sžsk-69-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/a0c3be82-5479-4cd5-83ad-72fcdf802677)) — 30. 9. 2020, rozsudok, citovaná pasáž
-  > „Reštrukturalizácia je zákonom riadený proces ozdravenia podniku, ktorého cieľom je uspokojenie veriteľov vo väčšom rozsahu ako pri konkurze a zachovanie prevádzky podniku. Na ten účel zákon pripúšťa, aby prostredníctvom reštrukturalizačného plánu dochádzalo k rôznym zmenám v právach a povinnostiach dlžníka v reštrukturalizácii a jeho veriteľov.“
-  >
-  > „Medzi opatrenia potrebné na dosiahnutie cieľa reštrukturalizácie, patrí aj predĺženie lehoty splatnosti pohľadávok veriteľov, resp. aj ich čiastočné odpustenie, čo vyplýva z § 135 ods. 2 zákona č. 7/2005 Z. z.“
 
 ### [§ 155 — Účinky súdom potvrdeného plánu](07-tretia-cast-b.md)
 
@@ -136,6 +117,20 @@ Vyťažených bolo 59 judikatúrnych téz z 50 miestnych rozhodnutí.
   > „Totiž ak v zmysle zákona o konkurze a reštrukturalizácii zaniklo právo veriteľa domáhať sa uspokojenia pohľadávky priamo voči dlžníkovi, neznamená to zároveň zánik jej uspokojenia ručiteľom, pretože jednak táto možnosť vyplýva priamo z § 155 ods. 4 ZKR a jednak by tým bol popretý samotný zmysel ručenia - možnosť domôcť sa splnenia záväzku od ručiteľa, ak dlžník svoj splatný záväzok nesplní. Dovolací súd v tejto súvislosti (ako aj v súvislosti s dovolacou námietkou žalovaného) uvádza, že právo veriteľa domáhať sa svojich nárokov voči ručiteľovi s poukazom na ustanovenie § 155 ods. 4 ZKR rozhodne nie je ani výkonom práva odporujúcemu dobrým mravom, naopak, ide o úplne legitímny nárok vyplývajúci z inštitútu ručenia.“
 - *NS SR* [1Sžso/5/2014](judikatura/NS-SR-1Sžso-5-2014.md) ([plný text](https://obcan.justice.sk/content/public/item/8bc61625-87d2-4a4a-86a2-24649e824f31)) — 29. 4. 2015, rozsudok, citovaná pasáž
   > „Predovšetkým ustanovenie § 155 ods. 3 zák. č. 7/2005 Z. z. charakterizuje reštrukturalizačný plán potvrdený súdom ako právne relevantnú skutočnosť (zákonodarca sa tu uchýlil k slovnému spojeniu právny úkon), ktorá vyvoláva vznik, zmenu alebo zánik práv alebo záväzkov obsiahnutých v uvedenom pláne. Osobitne pre oblasť verejnej správy zákonodarca prostredníctvom tohto ustanovenia upresňuje, že pokiaľ pre vznik, zmenu alebo zánik záväzku (resp. práva) obsiahnutého v pláne je potrebná právna skutočnosť vo forme rozhodnutia príslušného správneho orgánu, potom záväzok (v prejednávanej veci zmena dňa splatnosti poistného a príspevkov) vznikne, zmení sa alebo zanikne až rozhodnutím príslušného orgánu. Tento správny orgán však nemôže odmietnuť vydať potrebné rozhodnutie len z dôvodu, že plán vôbec neakceptuje, resp. že ako podklad rozhodnutia nie je urobený vo forme alebo spôsobom vyžadovaným osobitným správnym predpisom.“
+
+### [§ 157 — Ochrana účastníkov plánu nesúhlasiacich s plánom](07-tretia-cast-b.md)
+
+- *NS SR* [1Ndob/11/2020](judikatura/NS-SR-1Ndob-11-2020.md) ([plný text](https://www.nsud.sk/data/att/631/507704.184b1c.pdf)) — 11. 11. 2020, uznesenie, citovaná pasáž
+  > „Konanie o určenie neúčinnosti reštrukturalizačného plánu voči konkrétnemu veriteľovi v zmysle ust. § 157 ZKR sa radí medzi spory vyvolané osobitnou povahou reštrukturalizačného konania. Uvedené nepriamo vyplýva i zo znenia ustanovenia § 157 ZKR upravujúce zákonné podmienky zahájenia konania o určenie neúčinnosti plánu. Ak sú splnené určené podmienky, súd rozhodne o neúčinnosti potvrdeného plánu voči navrhovateľovi (v danej veci žalobcovi) pri dotknutej pohľadávke alebo majetkovom práve. Ide o vyvolaný spor, o ktorom rozhoduje reštrukturalizačný súd“
+
+### [§ 159 — Nesplnenie plánu](07-tretia-cast-b.md)
+
+- *NSS SR* [5Sžfk/44/2020](judikatura/NSS-SR-5Sžfk-44-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/30a0b489-0913-43f4-8f71-10e9087fc1f8)) — 30. 3. 2022, rozsudok, citovaná pasáž
+  > „Neplnenie plánu zo strany dlžníka má v zmysle § 159 ZKR za následok, že sa plán stáva voči neuspokojenému účastníkovi plánu (veriteľovi) neúčinným, avšak len vo vzťahu k pohľadávke (záväzku), ktorá mu vyplynula z plánu. Keďže sporné pohľadávky sťažovateľa sa v dôsledku ich neprihlásenia v reštrukturalizačnom konaní nestali súčasťou plánu, sú sťažovateľove tvrdenia o neúčinnosti plánu voči nemu neopodstatnené.“
+- *NSS SR* [2Sfk/59/2023](judikatura/NSS-SR-2Sfk-59-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/8fabffbe-0517-4b18-baee-946b1461b814)) — 22. 8. 2025, rozsudok, citovaná pasáž
+  > „Podľa názoru kasačného súdu, potvrdený reštrukturalizačný plán vyvoláva účinky až do momentu zrušenia rozhodnutia o potvrdení plánu (§ 155 ods. 7 ZoKR), určenia neúčinnosti plánu súdom (§ 157 ZoKR) alebo nastúpením neúčinnosti plánu priamo zo zákona“
+  >
+  > „kasačný súd však má za to, že účinky potvrdeného reštrukturalizačného plánu trvajú aj po jeho riadnom splnení. V opačnom prípade by muselo platiť, že po splnení reštrukturalizačného plánu by zostalo zachované právo veriteľov domáhať sa svojich pôvodných pohľadávok v plnom rozsahu.“
 
 ### [§ 161 — Následky neúčinnosti plánu](07-tretia-cast-b.md)
 
@@ -149,10 +144,21 @@ Vyťažených bolo 59 judikatúrnych téz z 50 miestnych rozhodnutí.
 - *NS SR* [1ObdoK/3/2025](judikatura/NS-SR-1ObdoK-3-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/2ef66e26-aeb9-4682-ba63-496a19db1fc0)) — 23. 10. 2025, uznesenie, citovaná pasáž
   > „Základnou otázkou v konaní bolo posúdenie platobnej neschopnosti žalovaného ako elementárnej podmienky zakladajúcej právo domáhať sa oddlženia podľa § 166 ZKR vo väzbe na posúdenie poctivého zámeru dlžníka. Podľa záverov dovolacieho súdu (odseky 27 a 28 odôvodnenia rozhodnutia) sa odvolací súd nedopustil nesprávneho právneho posúdenia veci v tejto právnej otázke, keďže len samotná skutočnosť, že jeden zo záväzkov žalovaného bolo možné postupne vymôcť v exekúcii, neznamená, že žalovaný v čase podania návrhu na vyhlásenie konkurzu nebol platobne neschopný.“
 
-### [§ 166a — Pohľadávky uspokojované v konkurze alebo splátkovým kalendárom](08-stvrta-cast-a.md)
+### [§ 166f — Zrušenie oddlženia pre nepoctivý zámer](08-stvrta-cast-a.md)
 
-- *NSS SR* [1Sžfk/70/2020](judikatura/NSS-SR-1Sžfk-70-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/d45d9559-6a26-4cf9-9924-1a8336b73093)) — 14. 4. 2022, rozsudok, citovaná pasáž
-  > „Takáto pohľadávka nemôže konštituovať ani novú pohľadávku v zmysle § 166a ZKR (t. j. pohľadávku, ktorú by bolo možné prihlásiť a uspokojiť v konkurze), pretože takýmto postupom by sa správca dane zvýhodnil oproti iným veriteľom v konkurze. Iní, najmä súkromnoprávni veritelia totiž nemajú zákonom zverenú právomoc konštituovať si novú pohľadávku na zmluvnú pokutu či inú sankciu, ale vždy bude takáto ich pohľadávka akcesorickej povahy, teda viažuca sa k primárnej právnej povinnosti, a vylúčená z uspokojenia podľa § 166b ods. 1 písm. d) ZKR.“
+- *NS SR* [1ObdoK/3/2025](judikatura/NS-SR-1ObdoK-3-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/2ef66e26-aeb9-4682-ba63-496a19db1fc0)) — 23. 10. 2025, uznesenie, citovaná pasáž
+  > „Dovolací súd poukazuje na to, že v konaní o zrušenie oddlženia spočíva dôkazné bremeno preukázať nepoctivý zámer dlžníka na žalobcovi - veriteľovi“
+  >
+  > „Špecifikum tohto konania spočíva v tom, že žalovaná v rámci toho istého konania nesie dôkazné bremeno na preukázanie jej tvrdenia o poctivom zámere podľa § 166g ods. 1 ZKR.“
+- *NS SR* [1ObdoK/2/2025](judikatura/NS-SR-1ObdoK-2-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/4cdf9f70-db8e-4e4d-baa9-907b1278731a)) — 11. 2. 2026, uznesenie, citovaná pasáž
+  > „Konanie podľa § 166f ZKR má výrazne individuálny charakter. V tomto konaní (podľa § 166f ZKR) je potrebné dôsledne aplikovať právo na spravodlivé súdne konanie a riadne zdôvodnenie súdneho rozhodnutia, keďže v konaniach podľa § 166f ZKR sa hodnotí individuálne konkrétne správanie dlžníka ako účastníka tohto konania“
+
+### [§ 166h — Odporovateľné právne úkony](08-stvrta-cast-a.md)
+
+- *NSS SR* [6Sžfk/77/2020](judikatura/NSS-SR-6Sžfk-77-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/f992c110-3a99-4a67-971f-651973c638b3)) — 28. 3. 2022, rozsudok, citovaná pasáž
+  > „Oddlženie a konkurz podľa IV. časti zákona o konkurze majú umožniť dlžníkovi urobiť „hrubú čiaru“ za minulosťou a začať odznova v zásade s čistým štítom, bez starých dlhov, pričom na dosiahnutie tohto cieľa sa musel vzdať svojich ekonomických aktív.“
+  >
+  > „Takto zadefinovaný účel oddlženia a konkurzu podľa IV. časti zákona o konkurze samozrejme nie je bezvýhradný a absolútny. Zákonodarca pamätá aj na záujmy veriteľov a tieto v primeranej miere chráni určením limitov oddlženia v § 166c (nedotknuté pohľadávky), § 166f (zrušenie oddlženia pre nepoctivý zámer) a § 166h ZKR (odporovateľné právne úkony).“
 
 ### [§ 167e — Súdne konania](09-stvrta-cast-b.md)
 
@@ -161,17 +167,20 @@ Vyťažených bolo 59 judikatúrnych téz z 50 miestnych rozhodnutí.
 - *NS SR* [3Obdo/35/2022](judikatura/NS-SR-3Obdo-35-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/7e841d2f-8bf7-42f6-837b-894422af21e7)) — 12. 12. 2022, uznesenie, citovaná pasáž
   > „Vzhľadom na to, že zverejnením rozhodnutia o vyhlásení konkurzu v Obchodnom vestníku na majetok žalovanej nastali účinky vyhláseného konkurzu a súčasne účinky rozhodnutia o oddlžení žalovanej, ako aj skutočnosť, že žalobca si v tomto konaní uplatňuje pohľadávku, ktorá môže byť uspokojená iba v konkurze na majetok žalovanej, boli dané zákonné predpoklady na zastavenie predmetného konania ešte pred vydaním napadnutého rozhodnutia odvolacieho súdu s poukazom na ustanovenie § 167e ods. 1 zákona č. 7/2005 Z. z.“
 
+### [§ 167v — Zrušenie konkurzu](09-stvrta-cast-b.md)
+
+- *NS SR* [7Cdo/219/2019](judikatura/NS-SR-7Cdo-219-2019.md) ([plný text](https://www.nsud.sk/data/att/82a/507954.b4b18e.pdf)) — 28. 10. 2020, rozsudok, citovaná pasáž
+  > „Dovolací súd záverom poznamenáva, že ani následné zrušenie konkurzu … nemá vplyv na rozhodnutie konkurzného súdu o oddlžení žalovanej (bod 4), a teda ani na rozhodnutie dovolacieho súdu o zastavení konania. Takýto vplyv by mohlo mať napr. uznesenie konkurzného súdu o zastavení konania z dôvodu, že tu nie sú predpoklady pre vedenie konkurzu, súčasťou ktorého uznesenia je ex lege aj rozhodnutie o zrušení oddlženia“
+
 ### [§ 196 — Použitie Civilného sporového poriadku](11-siedma-az-deviata-cast.md)
 
 - *NS SR* [4ObdoK/2/2024](judikatura/NS-SR-4ObdoK-2-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/60279656-ac1f-48e3-a490-b65405d2704b)) — 20. 2. 2025, uznesenie, citovaná pasáž
   > „Konkurzné konanie, reštrukturalizačné konanie, ako aj konanie o oddlžení sú riadnymi súdnymi konaniami, v ktorých sa postupuje podľa pravidiel Civilného sporového poriadku alebo Civilného mimosporového poriadku. Použitie týchto pravidiel nie je však bezvýhradné a mechanické. Pri riešení úpadku dlžníka je základným právnym predpisom upravujúcim postup (vrátane procesného postupu súdov) zákon č. 7/2005 Z. z. o konkurze a reštrukturalizácii“
 
-### [§ 198 — Rozhodovanie súdu](11-siedma-az-deviata-cast.md)
+### [§ 206](11-siedma-az-deviata-cast.md)
 
-- *NS SR* [2Obdo/55/2017](judikatura/NS-SR-2Obdo-55-2017.md) ([plný text](https://www.nsud.sk/data/att/57c/683505.100e6d.pdf)) — 27. 9. 2018, uznesenie, citovaná pasáž
-  > „Nakoľko zákon o konkurze a reštrukturalizácii ako osobitný predpis vylučuje prípustnosť dovolania proti rozhodnutiu vydanému v konkurznom konaní, nemôže sa účastník konkurzného konania, domáhať prípustnosti dovolania podľa ustanovení § 419 a nasl. Civilného sporového poriadku upravujúcich dovolanie (rovnako viď aj uznesenie najvyššieho súdu z 29. marca 2017, sp. zn. 3Obdo/76/2016).“
-  >
-  > „Pre úplnosť dovolací súd dodáva, že podľa Ústavného súdu SR, je dovolanie prípustné za okolnosti, kedy nebolo konkurzné konanie vyhlásené, čo však nie je tento prejednávaný prípad, kedy k vyhláseniu konkurzu došlo.“
+- *NS SR* [5Obo/1/2021](judikatura/NS-SR-5Obo-1-2021.md) ([plný text](https://www.nsud.sk/data/att/857/501686.a86dd8.pdf)) — 24. 6. 2021, uznesenie, citovaná pasáž
+  > „Ako najvyšší súd už uviedol, v danom prípade sa konkurzné konanie spravuje zákonom č. 328/1991 Zb. o konkurze a vyrovnaní v znení účinnom ku dňu podania návrhu na vyhlásenie konkurzu, ktorý bol vyhlásený uznesením konkurzného súdu zo dňa 27.10.2000“
 
 ### [§ 47 — Súdne a iné konania](03-druha-cast-c.md)
 
@@ -200,10 +209,22 @@ Vyťažených bolo 59 judikatúrnych téz z 50 miestnych rozhodnutí.
   >
   > „To, že pre takéto incidenčné konanie ZKR v § 32 ods. 14 stanovuje čoho, akého určenia sa veriteľ popretej pohľadávky v žalobe „môže domáhať“, neznamená, že konajúci súd žalobe musí vyhovieť, a teda popretú pohľadávku určiť. Regulárnym výsledkom konania o incidenčnej žalobe o určenie pohľadávky môže byť aj jej zamietnutie.“
 
+### [§ 166a — Pohľadávky uspokojované v konkurze alebo splátkovým kalendárom](08-stvrta-cast-a.md)
+
+- *NSS SR* [1Sžfk/70/2020](judikatura/NSS-SR-1Sžfk-70-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/d45d9559-6a26-4cf9-9924-1a8336b73093)) — 14. 4. 2022, rozsudok, citovaná pasáž
+  > „Takáto pohľadávka nemôže konštituovať ani novú pohľadávku v zmysle § 166a ZKR (t. j. pohľadávku, ktorú by bolo možné prihlásiť a uspokojiť v konkurze), pretože takýmto postupom by sa správca dane zvýhodnil oproti iným veriteľom v konkurze. Iní, najmä súkromnoprávni veritelia totiž nemajú zákonom zverenú právomoc konštituovať si novú pohľadávku na zmluvnú pokutu či inú sankciu, ale vždy bude takáto ich pohľadávka akcesorickej povahy, teda viažuca sa k primárnej právnej povinnosti, a vylúčená z uspokojenia podľa § 166b ods. 1 písm. d) ZKR.“
+
 ### [§ 199 — Doručovanie a zverejňovanie súdnych rozhodnutí a iných písomností](11-siedma-az-deviata-cast.md)
 
 - *NS SR* [5ECdo/252/2014](judikatura/NS-SR-5ECdo-252-2014.md) ([plný text](https://www.nsud.sk/data/att/424/686355.13271e.pdf)) — 9. 8. 2017, uznesenie, citovaná pasáž
   > „Účinky vyhlásenia konkurzu nastávajú zverejnením uznesenia súdu v Obchodnom vestníku, pričom sa za zverejnenie v právnom zmysle považuje až deň nasledujúci po faktickom zverejnení (§ 199 ods. 9 zákona č. 7/2005 Z.z.). Zastavenie exekučného konania teda nastáva deň nasledujúci po zverejnení uznesenia konkurzného súdu o vyhlásení konkurzu v Obchodnom vestníku.“
+
+### [§ 78 — Vylučovacia žaloba](04-druha-cast-d.md)
+
+- *NS SR* [5ObdoK/5/2025](judikatura/NS-SR-5ObdoK-5-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/1f9bdde9-c31a-4eb2-a81c-fb8cec712036)) — 17. 3. 2026, rozsudok, citovaná pasáž
+  > „Pripustenie opačného výkladu by viedlo k neprípustnému, zákonodarcom nezamýšľanému rozšíreniu účelu excindačného konania, nad rámec zákona a k narušeniu systematiky procesných prostriedkov upravených zákonom o konkurze a reštrukturalizácii.“
+  >
+  > „Dovolací súd tak uzatvára, že osoba označená ako dlžník pohľadávky zapísanej do súpisu konkurznej podstaty, ktorá tvrdí, že táto pohľadávka zanikla započítaním ešte pred vyhlásením konkurzu, nie je nositeľom práva vylučujúceho zapísanie majetku do súpisu v zmysle § 78 ZKR a nie je aktívne legitimovaná na podanie vylučovacej žaloby. Tvrdenie o zániku pohľadávky predstavuje hmotnoprávnu obranu proti uplatnenému nároku, ktorú je potrebné uplatniť v konaní o zaplatenie alebo v inom príslušnom spore.“
 
 ### [§ 87 — Pohľadávky proti podstate](04-druha-cast-d.md)
 
@@ -281,6 +302,13 @@ Vyťažených bolo 59 judikatúrnych téz z 50 miestnych rozhodnutí.
   >
   > „Dôvodom zamietnutia žaloby bolo nepreukázanie tvrdeniami a dôkazmi, že odporovateľný právny úkon v konkrétnom rozsahu a s konkrétnymi dôsledkami je ukracujúcim právnym úkonom podľa § 57 ods. 4 ZKR, keď žalobca nepreukázal stav majetku úpadcu pred a po nadobudnutí účinnosti dohody o započítaní.“
 
+### [§ 11 — Návrh na vyhlásenie konkurzu](01-prva-cast-druha-cast-a.md)
+
+- *NS SR* [4ObdoK/4/2023](judikatura/NS-SR-4ObdoK-4-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/63571892-99f8-42e8-8b38-f26bae3f4150)) — 31. 10. 2024, uznesenie, citovaná pasáž
+  > „Teda v prvom rade ide o subjektívny moment kedy sa o predlžení dlžník dozvedel a v druhom prípade ide o objektívny stav, kedy sa o predlžení mohol s odbornou starostlivosťou dozvedieť (keďže je povinný sledovať vývoj svojej finančnej situácie a stav svojho majetku a záväzkov). Pre beh 30-dňovej lehoty je podstatné ktorý moment nastal skôr.“
+- *NS SR* [3ObdoK/5/2024](judikatura/NS-SR-3ObdoK-5-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/b1d95640-8cdc-4b8e-bdb3-05fa553d4c73)) — 20. 10. 2025, uznesenie, citovaná pasáž
+  > „Najvyšší súd dáva v tejto súvislosti do pozornosti, že otázka ustálenia konkrétneho momentu začiatku plynutia tridsať dňovej lehoty na podanie návrhu na vyhlásenie konkurzu podľa § 11 ods. 2 ZKR nie je otázkou právnou, ale skutkovou.“
+
 ### [§ 14 — Začatie konkurzného konania](01-prva-cast-druha-cast-a.md)
 
 - *NS SR* [1Sžso/13/2015](judikatura/NS-SR-1Sžso-13-2015.md) ([plný text](https://obcan.justice.sk/content/public/item/3a6526ef-8b85-499a-a760-5fa0155ed9e9)) — 24. 8. 2016, rozsudok, citovaná pasáž
@@ -290,3 +318,54 @@ Vyťažených bolo 59 judikatúrnych téz z 50 miestnych rozhodnutí.
 
 - *NSS SR* [5Sžfk/44/2020](judikatura/NSS-SR-5Sžfk-44-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/30a0b489-0913-43f4-8f71-10e9087fc1f8)) — 30. 3. 2022, rozsudok, citovaná pasáž
   > „K otázke zákonnosti vyrubenia úroku z omeškania za trvanie omeškania po dni začatia reštrukturalizačného konania voči žalobcovi môže veľký senát len poukázať na ustanovenie § 156 ods. 2 piata až siedma veta daňového poriadku, ktoré umožňuje správcovi dane vyrubiť úrok z omeškania voči daňovému dlžníkovi v reštrukturalizácii len za dobu do začatia reštrukturalizačného konania. Za obdobie trvania omeškania so zaplatením predreštrukturalizačných pohľadávok po rozhodujúcom dni už správcovi dane úroky z omeškania nepatria. Tie sa v zmysle § 138 ods. 2 ZKR do reštrukturalizačného plánu nezahŕňajú a po potvrdení plánu súdom sa považujú v celom rozsahu za odpustené.“
+
+### [§ 198 — Rozhodovanie súdu](11-siedma-az-deviata-cast.md)
+
+- *NS SR* [2Obdo/55/2017](judikatura/NS-SR-2Obdo-55-2017.md) ([plný text](https://www.nsud.sk/data/att/57c/683505.100e6d.pdf)) — 27. 9. 2018, uznesenie, citovaná pasáž
+  > „Nakoľko zákon o konkurze a reštrukturalizácii ako osobitný predpis vylučuje prípustnosť dovolania proti rozhodnutiu vydanému v konkurznom konaní, nemôže sa účastník konkurzného konania, domáhať prípustnosti dovolania podľa ustanovení § 419 a nasl. Civilného sporového poriadku upravujúcich dovolanie (rovnako viď aj uznesenie najvyššieho súdu z 29. marca 2017, sp. zn. 3Obdo/76/2016).“
+  >
+  > „Pre úplnosť dovolací súd dodáva, že podľa Ústavného súdu SR, je dovolanie prípustné za okolnosti, kedy nebolo konkurzné konanie vyhlásené, čo však nie je tento prejednávaný prípad, kedy k vyhláseniu konkurzu došlo.“
+
+### [§ 60 — Odporovanie ukracujúcemu právnemu úkonu](03-druha-cast-c.md)
+
+- *NS SR* [2ObdoK/5/2024](judikatura/NS-SR-2ObdoK-5-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/d4a6750e-20d0-420c-8f9f-2914a1f631c7)) — 25. 11. 2025, uznesenie, citovaná pasáž
+  > „Pre úplnosť vo vzťahu k dovolateľom formulovanej otázke najvyšší súd v súlade so závermi súdov nižších inštancií uvádza, že súd v konaní o žalobe o určenie neúčinnosti právneho úkonu podanej s poukazom na § 57 a § 60 ZKR nemôže rozhodnúť o neúčinnosti odporovaného právneho úkonu v súlade s § 57 ods. 4 ZKR bez toho, aby mal preukázané, že týmto právnym úkonom došlo k ukráteniu pohľadávky niektorého z veriteľov dlžníka. Úspešnosť odporovacej žaloby vždy závisí od toho, či sa majetok dlžníka zmenšil, v akom rozsahu a aký majetok ostane dlžníkovi na uspokojenie pohľadávky“
+- *NS SR* [1ObdoK/7/2023](judikatura/NS-SR-1ObdoK-7-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/a922609b-ab7f-44c3-b479-c58da420dbe2)) — 19. 6. 2024, uznesenie, citovaná pasáž
+  > „Z tohto záveru vychádzalo aj rozhodnutie dovolacieho súdu z 23. augusta 2023 vo veci 4Obdo/30/2022 … a jeho právna veta prijatá dňa 23. mája 2024 na zasadnutí obchodnoprávneho kolégia Najvyššieho súdu Slovenskej republiky, ktorá znie: „Dohoda o započítaní vzájomných pohľadávok môže byť ukracujúcim právnym úkonom v zmysle § 60 ZKR, za splnenia predpokladov vymedzených v § 60 ods. 1 ZKR.“ Uvedené rozhodnutie dovolacieho súdu riešilo otázku dôkazného bremena pri preukazovaní úmyslu dlžníka ukrátiť prihlásené pohľadávky niektorého z veriteľov dlžníka.“
+
+### [§ 135 — Opisná časť plánu](06-tretia-cast-a.md)
+
+- *NS SR* [9Sžsk/69/2019](judikatura/NS-SR-9Sžsk-69-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/a0c3be82-5479-4cd5-83ad-72fcdf802677)) — 30. 9. 2020, rozsudok, citovaná pasáž
+  > „Reštrukturalizácia je zákonom riadený proces ozdravenia podniku, ktorého cieľom je uspokojenie veriteľov vo väčšom rozsahu ako pri konkurze a zachovanie prevádzky podniku. Na ten účel zákon pripúšťa, aby prostredníctvom reštrukturalizačného plánu dochádzalo k rôznym zmenám v právach a povinnostiach dlžníka v reštrukturalizácii a jeho veriteľov.“
+  >
+  > „Medzi opatrenia potrebné na dosiahnutie cieľa reštrukturalizácie, patrí aj predĺženie lehoty splatnosti pohľadávok veriteľov, resp. aj ich čiastočné odpustenie, čo vyplýva z § 135 ods. 2 zákona č. 7/2005 Z. z.“
+
+### [§ 58 — Odporovanie právnym úkonom bez primeraného protiplnenia](03-druha-cast-c.md)
+
+- *NS SR* [5Obdo/29/2022](judikatura/NS-SR-5Obdo-29-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/6d41b139-25b1-494a-a735-7c6274c57eb5)) — 19. 12. 2023, rozsudok, citovaná pasáž
+  > „Podľa názoru dovolacieho súdu, pre správne právne posúdenie veci odvolacím súdom bolo potrebné primárne vyriešiť otázku splnenia základnej hmotnoprávnej podmienky odporovateľnosti právneho úkonu podľa § 57 ods. 4 ZKR a až následne pristúpiť k posúdeniu dôvodnosti žaloby podanej z hľadiska osobitnej úpravy (§ 58 až § 61 ZKR), pričom v tomto prípade ide o úpravu odporovateľnosti právnych úkonov bez dovolateľom tvrdeného primeraného protiplnenia podľa § 58 ZKR.“
+- *NS SR* [4ObdoK/6/2023](judikatura/NS-SR-4ObdoK-6-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/3f16b124-da07-4ef3-900d-9ba3e98bfdb9)) — 31. 1. 2024, uznesenie, citovaná pasáž
+  > „Dovolací súd v tejto súvislosti zdôrazňuje, že zákonným predpokladom úspešnosti žaloby o určenie neúčinnosti právneho úkonu je naplnenie všetkých znakov skutkovej podstaty v zmysle § 57 ZKR, ako aj podmienok uvedených v ustanovení § 58 ZKR a teda, či ide o právny úkon urobený bez primeraného protiplnenia, či bol právny úkon vykonaný počas úpadku dlžníka, či už vo forme platobnej neschopnosti, alebo predĺženia … V prípade, že niektorý z týchto predpokladov naplnený nie, hoci iné by aj prípadne naplnené boli, žaloba nemôže byť úspešná.“
+
+### [§ 54 — Započítanie pohľadávok](03-druha-cast-c.md)
+
+- *NSS SR* [3Sfk/31/2021](judikatura/NSS-SR-3Sfk-31-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/5592d4e2-feb9-407a-8a2f-83f59a06a652)) — 30. 1. 2023, rozsudok, citovaná pasáž
+  > „Pohľadávku orgánu verejnej moci (správcu dane nevynímajúc) vyplývajúcu z rozhodnutia ako individuálneho správneho aktu vydaného v správnom konaní nemožno považovať za existujúcu, pokiaľ má účastník konania právo sa proti takému rozhodnutiu brániť podaním riadneho opravného prostriedku s odkladným účinkom. Preto z pohľadu vzniku pohľadávky vyplývajúcej z takého rozhodnutia je rozhodujúci dátum jeho právoplatnosti, ktorý vyjadruje jeho záväznosť.“
+  >
+  > „Z ustanovenia § 54 ods. 2 zákona č. 7/2005 Z. z. vyplýva, že pohľadávku neprihlásenú spôsobom ustanoveným zákonom nie je možné započítať voči žiadnej pohľadávke úpadcu. To znamená, že každú pohľadávku voči úpadcovi je nutné uplatniť u správcu konkurznej podstaty buď postupom podľa § 28 ods. 1 alebo podľa § 87 ods. 7 uvedeného zákona. Takýto postup má svoje opodstatnenie v dvoch rovinách. Jednak z hľadiska povinnosti správcu konkurznej podstaty každú pohľadávku preskúmať a tým zabrániť tomu, aby sa započítavali pohľadávky, ktoré sú vylúčené z uspokojovania. A jednak z hľadiska zabránenia ukracovania ostatných prihlásených veriteľov úpadcu.“
+- *NS SR* [5Sžf/10/2012](judikatura/NS-SR-5Sžf-10-2012.md) ([plný text](https://www.nsud.sk/data/att/c97/664247.aafae2.pdf)) — 31. 1. 2013, rozsudok, citovaná pasáž
+  > „Započítanie pohľadávok vzniknutých po vyhlásení konkurzu nevylučuje ani ustanovenie § 54 zákona č. 7/2005 Z. z.“
+  >
+  > „Z týchto dôvodov sú nesprávne úvahy žalobcu, že pohľadávky žalovaného sú z uspokojenia v konkurze vylúčené a že nebolo možné vykonať ich kompenzáciu oproti pohľadávke žalobcu na vrátenie nadmerného odpočtu na dani z pridanej hodnoty.“
+
+### [§ 59 — Odporovanie zvýhodňujúcemu právnemu úkonu](03-druha-cast-c.md)
+
+- *NS SR* [3ObdoK/3/2025](judikatura/NS-SR-3ObdoK-3-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/5f2165a5-e764-42de-86a4-528501672cf6)) — 29. 4. 2026, uznesenie, citovaná pasáž
+  > „Rozsudok najvyššieho súdu z 25. novembra sp. zn. 3Obdo/31/2020 bol publikovaný v Zbierke stanovísk najvyššieho súdu a rozhodnutí súdov Slovenskej republiky pod R 75/2021 s právnou vetou, podľa ktorej „zvýhodňujúcim právnym úkonom podľa ustanovení § 59 zákona č. 7/2005 Z. z. o konkurze a reštrukturalizácii je aj dohoda o vzájomnom započítaní pohľadávok uzatvorená medzi úpadcom a ním spriazneným veriteľom, keďže ňou v rozpore so zásadou pomerného uspokojovania veriteľov dochádza k zániku pohľadávky spriazneného veriteľa započítaním protipohľadávky úpadcu, z hodnoty ktorej by inak prichádzalo do úvahy pomerné uspokojenie nezabezpečených pohľadávok veriteľov úpadcu.“ Dovolací súd v odôvodnení predmetného rozhodnutia poukázal na skutočnosť, že ak dlžník, ktorý nie je schopný plniť svoje splatné záväzky, nedisponuje dostatočným majetkom na ich úplné uspokojenie, je povinný uspokojovať svojich veriteľov pomerne. Je neprípustné, aby dlžník uprednostnil úplné uspokojenie jedného veriteľa a ostatných veriteľov neuspokojil vôbec. Pokiaľ tak dlžník postupuje, zvýhodní tým jedného veriteľa na úkor ostatných veriteľov, ktorí ostanú takýmto konaním dlžníka ukrátení.“
+- *NS SR* [5ObdoK/2/2024](judikatura/NS-SR-5ObdoK-2-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/7b2ad50f-cb4e-40cb-bbdf-53337aac1a5b)) — 26. 2. 2025, uznesenie, citovaná pasáž
+  > „Dovolací súd zároveň uvádza, že nie každý právny úkon uskutočnený dlžníkom v čase, kedy je v úpadku alebo sa jeho úpadok predpokladá, má nevyhnutne za následok ukrátenie niektorej z pohľadávok veriteľa, pričom práve procesnou zodpovednosťou správcu je, aby ukrátenie niektorej z pohľadávok prihlásených do konkurzu preukázal.“
+
+### [§ 52 — Zánik jednostranných právnych úkonov](03-druha-cast-c.md)
+
+- *NSS SR* [1Sžfk/43/2021](judikatura/NSS-SR-1Sžfk-43-2021.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 28. 9. 2022, uznesenie, citovaná pasáž
+  > „Pretože preskúmavané rozhodnutie sa netýkalo majetku podliehajúcemu konkurzu, ale v podstate účasti sťažovateľa vo verejnom obstarávaní, na konanie o preskúmanie tohto rozhodnutia nedopadli účinky vyhlásenia konkurzu podľa § 47 ods. 1 zákona č. 7/2005 Z. z. o konkurze a reštrukturalizácii a o zmene a doplnení niektorých zákonov (ďalej „ZKR“) a súdne konanie sa neprerušilo. Z rovnakého dôvodu nedošlo k takému zániku plnomocenstva … udeleného tu konajúcemu zástupcovi (v zmysle § 52 ods. 1 ZKR), ktorý by vyžadoval odstraňovanie prekážky konania.“

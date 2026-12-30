@@ -514,6 +514,11 @@ Odsek 4 upravuje organizačné dôsledky zrušenia konkurzu — zánik funkcií 
 
 Odsek 5 dopĺňa procesný dôsledok zrušenia konkurzu vo vzťahu k prebiehajúcim sporom o určenie popretej pohľadávky — tie sa zastavia, keďže ich pôvodný účel (určenie poradia a rozsahu uspokojenia v rámci konkurzu) zrušením konkurzu odpadá.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/219/2019](https://www.nsud.sk/data/att/82a/507954.b4b18e.pdf) — 28. 10. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Cdo-219-2019.md)
+  > „Dovolací súd záverom poznamenáva, že ani následné zrušenie konkurzu … nemá vplyv na rozhodnutie konkurzného súdu o oddlžení žalovanej (bod 4), a teda ani na rozhodnutie dovolacieho súdu o zastavení konania. Takýto vplyv by mohlo mať napr. uznesenie konkurzného súdu o zastavení konania z dôvodu, že tu nie sú predpoklady pre vedenie konkurzu, súčasťou ktorého uznesenia je ex lege aj rozhodnutie o zrušení oddlženia“
+
 ### § 167w — Smrť dlžníka
 
 > **§ 167w**

@@ -358,6 +358,11 @@ Odsek 3 rieši terminologickú kontinuitu pre ostatné právne predpisy, ktoré 
 
 Odsek 4 definuje rozhodný okamih pre určenie výšky životného minima používaného pri viacerých výpočtoch podľa tohto zákona (napríklad pri určovaní nezabaviteľných súm v konaní o oddlžení) – rozhodujúca je výška životného minima platná ku dňu vyhlásenia konkurzu, nie ku dňu vykonania konkrétneho výpočtu, čím sa zabezpečuje stabilita referenčnej hodnoty počas celého konania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Obo/1/2021](https://www.nsud.sk/data/att/857/501686.a86dd8.pdf) — 24. 6. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obo-1-2021.md)
+  > „Ako najvyšší súd už uviedol, v danom prípade sa konkurzné konanie spravuje zákonom č. 328/1991 Zb. o konkurze a vyrovnaní v znení účinnom ku dňu podania návrhu na vyhlásenie konkurzu, ktorý bol vyhlásený uznesením konkurzného súdu zo dňa 27.10.2000“
+
 ### § 206a
 
 > **§ 206a**

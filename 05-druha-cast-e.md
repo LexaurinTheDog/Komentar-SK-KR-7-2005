@@ -215,6 +215,14 @@ Odsek 4 vymedzuje okruh osôb oprávnených podať odvolanie proti uzneseniu o z
 
 Odsek 6 ukladá správcovi administratívnu povinnosť uzavrieť účtovníctvo a zostaviť záverečnú účtovnú závierku ku dňu zrušenia konkurzu a odovzdať úpadcovi (prípadne likvidátorovi) doklady a zostávajúci majetok — týmto sa formálne uzatvára správcovská činnosť a zabezpečuje sa plynulý prechod zodpovednosti za majetok späť na dlžníka alebo jeho likvidátora.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [9Sžsk/22/2021](https://obcan.justice.sk/content/public/item/f77f15d0-9475-4f68-a76e-65b81ec7c4b0) — 25. 5. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-9Sžsk-22-2021.md)
+  > „Preto úlohy a oprávnenia správcu podstaty v konkurze, ale ani práva a povinnosti takéhoto správcu nevznikajú skôr než je správca v konkrétnom konkurznom konaní ustanovený podľa § 22 zákona č. 7/2005 Z. z. Rovnako tieto úlohy, oprávnenia, ale ani práva a povinnosti správcu nemôžu pretrvať dlhšie, než podľa § 102 ods. 4 cit. zák. táto funkcia v konkrétnom konkurznom konaní zanikne.“
+  >
+  > „Povinnosti, ktoré zaťažovali osobitný procesný subjekt - správcu podstaty určitého úpadcu, totiž nemožno chápať ako povinnosti, ktoré by zaťažovali priamo žalobkyňu ako fyzickú osobu.“
+  *Poznámka:* Rozhodnutie odkazuje na § 102 ods. 4 v staršom znení; zánik funkcie správcu upravuje v aktuálnom znení § 102 ods. 5.
+
 ### § 103
 
 > **§ 103**

@@ -30,8 +30,15 @@
 >
 > „Z ustanovenia § 54 ods. 2 zákona č. 7/2005 Z. z. vyplýva, že pohľadávku neprihlásenú spôsobom ustanoveným zákonom nie je možné započítať voči žiadnej pohľadávke úpadcu. To znamená, že každú pohľadávku voči úpadcovi je nutné uplatniť u správcu konkurznej podstaty buď postupom podľa § 28 ods. 1 alebo podľa § 87 ods. 7 uvedeného zákona. Takýto postup má svoje opodstatnenie v dvoch rovinách. Jednak z hľadiska povinnosti správcu konkurznej podstaty každú pohľadávku preskúmať a tým zabrániť tomu, aby sa započítavali pohľadávky, ktoré sú vylúčené z uspokojovania. A jednak z hľadiska zabránenia ukracovania ostatných prihlásených veriteľov úpadcu.“
 
+**K § 23 — Začatie konkurzu:**
+
+> „kasačný súd však z výpisu z Obchodného vestníka zistil, že uznesenie … bolo zverejnené dňa 14. januára 2016 a tento deň je v súlade s § 23 ods. 1 zákona č. 7/2005 Z. z. relevantným dátumom z pohľadu vyhlásenia konkurzu v danej veci“
+
+*Poznámka:* Rozhodnutie vychádza zo znenia, podľa ktorého sa konkurz vyhlasoval zverejnením v Obchodnom vestníku; podľa aktuálneho znenia je rozhodujúce zverejnenie uznesenia v insolvenčnom registri.
+
 ## Citované v komentári
 
 - § 87 — Pohľadávky proti podstate — [04-druha-cast-d.md](../04-druha-cast-d.md)
 - § 28 — Prihlasovanie pohľadávok — [02-druha-cast-b.md](../02-druha-cast-b.md)
 - § 54 — Započítanie pohľadávok — [03-druha-cast-c.md](../03-druha-cast-c.md)
+- § 23 — Začatie konkurzu — [01-prva-cast-druha-cast-a.md](../01-prva-cast-druha-cast-a.md)

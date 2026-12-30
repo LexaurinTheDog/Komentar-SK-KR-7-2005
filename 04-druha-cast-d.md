@@ -701,6 +701,12 @@ Odsek 3 rieši reguláciu vstupu do speňaženia u podnikov (alebo ich podstatn�
 
 Odseky 4 a 5 odkazujú na osobitné predpisy pre špecifické kategórie majetku, kde všeobecná úprava speňažovania ustupuje osobitnému právnemu režimu (napr. speňažovanie bytov a nebytových priestorov podľa osobitného zákona o vlastníctve bytov, prípadne iné špecificky regulované aktíva vyžadujúce oprávnenú osobu). Odsek 6 napokon zakotvuje primeranú aplikáciu osobitného predpisu o dobrovoľných dražbách na dražby organizované samotným správcom, s doplňujúcou publicitou prostredníctvom insolvenčného registra namiesto (alebo popri) štandardných spôsoboch zverejnenia dražby.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/37/2024](https://obcan.justice.sk/content/public/item/b9d5ff75-3931-4cef-b76d-08ba4987e4fc) — 30. 7. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-37-2024.md)
+  > „Vzhľadom na vyššie uvedenú argumentáciu dovolací súd uzatvára, že § 93 ods. 3 zákona č. 7/2005 Z. z. o konkurze a reštrukturalizácii v znení účinnom do 31. decembra 2012 treba vykladať tak, že sa vzťahuje aj na speňaženie majetku konkurzným správcom podľa § 92 ods. 6 zákona č. 7/2005 Z. z. v znení účinnom do 31. decembra 2012 prostredníctvom dobrovoľnej dražby podľa osobitného zákona.“
+  *Poznámka:* Rozhodnutie sa týka znenia § 92 ods. 6 a § 93 ods. 3 účinného do 31. 12. 2012.
+
 ### § 93 — Vecné práva k majetku pri jeho odplatnom prevode
 
 > **§ 93 — Vecné práva k majetku pri jeho odplatnom prevode**

@@ -180,6 +180,13 @@ Definícia zabezpečovacieho práva je legislatívno-technickým zjednocujúcim 
 
 Druhá veta má zásadný praktický význam – vymedzuje rozsah, v akom sa pohľadávka považuje za zabezpečenú. Pohľadávka je zabezpečená len do výšky hodnoty zabezpečenia; časť pohľadávky presahujúca hodnotu zabezpečenia sa v konkurze považuje za nezabezpečenú. Toto rozlíšenie má priamy dosah na poradie a spôsob uspokojenia veriteľa v konkurze, keďže zabezpečení veritelia majú v zásade prednostné postavenie pri uspokojení zo speňaženia zabezpečeného majetku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Obdo/34/2018](https://www.nsud.sk/data/att/16f/531336.c83697.pdf) — 29. 1. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Obdo-34-2018.md)
+  > „Dovolací súd zdôrazňuje, že síce Daňový poriadok má povahu procesného predpisu, no daňové záložné právo má bezpochyby svoj základ v hmotnom práve, teda v Občianskom zákonníku“
+  >
+  > „So zreteľom na uvedené je dovolací súd toho názoru, že v danom prípade záložné právo, ktoré vzniklo na základe rozhodnutia podľa § 71 ods. 1 zákona č. 511/1992 Zb. v znení účinnom do 31. augusta 2007, je zabezpečovacím právom podľa § 8 zákona č. 7/2005 Z. z.“
+
 ### § 9 — Spriaznená osoba
 
 > **§ 9**
@@ -215,6 +222,12 @@ Kvalifikovaná účasť je definovaná kvantitatívne (podiel aspoň 5 % na zák
 Odsek 4 obsahuje dôležitú výnimku v prospech veriteľov poskytujúcich financovanie – ak si veriteľ zmluvne alebo zo zákona zabezpečí kontrolné mechanizmy slúžiace výlučne na ochranu jeho pohľadávky (typicky kovenanty pri úverovom financovaní), táto skutočnosť sama osebe nezakladá jeho spriaznenosť s dlžníkom. Ide o ochranu bežnej úverovej praxe pred nechceným zaradením medzi spriaznené osoby.
 
 Osobitná vyvrátiteľná domnienka v odseku 5 sa týka dlžníkov zapísaných (alebo v minulosti zapísaných) v registri partnerov verejného sektora. Voči takémuto dlžníkovi sa veriteľ, ktorý nie je bankou, poisťovňou či iným regulovaným finančným subjektom a ktorý si prihlasuje pohľadávku presahujúcu 1 000 000 eur, považuje za spriaznenú osobu, pokiaľ správcovi neosvedčí opak – vlastný zápis v registri partnerov verejného sektora. Táto konštrukcia sleduje transparentnosť vlastníckych štruktúr veriteľov u dlžníkov, ktorí podliehajú osobitným pravidlám o partneroch verejného sektora, a bráni netransparentným subjektom v obchádzaní dôsledkov spriaznenosti (napr. pri hlasovaní v reštrukturalizácii).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/21/2019](https://www.nsud.sk/data/att/8fc/638920.27cbde.pdf) — 4. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Obdo-21-2019.md)
+  > „Dovolací súd zdôrazňuje, že v prejednávanom prípade nebolo sporné, že žalobca bol v čase pred vyhlásením konkurzného konania členom predstavenstva úpadcu do 31.10.2012 a z Obchodného registra bol vymazaný dňa 04.06.2013. Je preto zrejmé, že podľa § 9 ods. 1 a ods. 3 ZoKR v spojení s § 95 ods. 2 a ods. 3 ZoKR, je žalobca spriaznenou osobou s úpadcom.“
+  *Poznámka:* Rozhodnutie odkazuje na § 9 ods. 3 v znení účinnom v rozhodnom čase; v aktuálnom znení § 9 ods. 3 vymedzuje kvalifikovanú účasť.
 
 ### § 10 — Bežné právne úkony
 
@@ -624,6 +637,12 @@ Ustanovenie vymedzuje okamih vzniku konkurzu ako samostatnej fázy nasledujúcej
 Odsek 2 vyjadruje vzájomnú výlučnosť konkurzu a reštrukturalizácie voči tomu istému dlžníkovi – kým prebieha konkurz, nemožno voči úpadcovi začať ani viesť reštrukturalizačné konanie, a prípadný neskorší návrh na povolenie reštrukturalizácie súd bez ďalšieho odmietne. Táto úprava logicky nadväzuje na základnú dichotómiu zákona medzi likvidačným a sanačným riešením úpadku (§ 1 písm. a)) – tieto dva režimy sa vzájomne vylučujú a dlžník (respektíve jeho veritelia) si musia zvoliť jednu z ciest.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Sfk/31/2021](https://obcan.justice.sk/content/public/item/5592d4e2-feb9-407a-8a2f-83f59a06a652) — 30. 1. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Sfk-31-2021.md)
+  > „kasačný súd však z výpisu z Obchodného vestníka zistil, že uznesenie … bolo zverejnené dňa 14. januára 2016 a tento deň je v súlade s § 23 ods. 1 zákona č. 7/2005 Z. z. relevantným dátumom z pohľadu vyhlásenia konkurzu v danej veci“
+  *Poznámka:* Rozhodnutie vychádza zo znenia, podľa ktorého sa konkurz vyhlasoval zverejnením v Obchodnom vestníku; podľa aktuálneho znenia je rozhodujúce zverejnenie uznesenia v insolvenčnom registri.
 
 ## Druhá časť, Druhá hlava — Účastníci konkurzného konania
 

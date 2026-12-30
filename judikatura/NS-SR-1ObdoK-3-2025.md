@@ -18,6 +18,13 @@
 
 *Poznámka:* Pasáž rekapituluje závery rozsudku NS SR sp. zn. 4Obdo/37/2022.
 
+**K § 166f — Zrušenie oddlženia pre nepoctivý zámer:**
+
+> „Dovolací súd poukazuje na to, že v konaní o zrušenie oddlženia spočíva dôkazné bremeno preukázať nepoctivý zámer dlžníka na žalobcovi - veriteľovi“
+>
+> „Špecifikum tohto konania spočíva v tom, že žalovaná v rámci toho istého konania nesie dôkazné bremeno na preukázanie jej tvrdenia o poctivom zámere podľa § 166g ods. 1 ZKR.“
+
 ## Citované v komentári
 
 - § 166 — Úvodné ustanovenia — [08-stvrta-cast-a.md](../08-stvrta-cast-a.md)
+- § 166f — Zrušenie oddlženia pre nepoctivý zámer — [08-stvrta-cast-a.md](../08-stvrta-cast-a.md)

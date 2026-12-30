@@ -239,6 +239,15 @@ Odsek 5 stanovuje, že právoplatné rozhodnutie o zrušení oddlženia sa pova�
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1ObdoK/3/2025](https://obcan.justice.sk/content/public/item/2ef66e26-aeb9-4682-ba63-496a19db1fc0) — 23. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1ObdoK-3-2025.md)
+  > „Dovolací súd poukazuje na to, že v konaní o zrušenie oddlženia spočíva dôkazné bremeno preukázať nepoctivý zámer dlžníka na žalobcovi - veriteľovi“
+  >
+  > „Špecifikum tohto konania spočíva v tom, že žalovaná v rámci toho istého konania nesie dôkazné bremeno na preukázanie jej tvrdenia o poctivom zámere podľa § 166g ods. 1 ZKR.“
+- *NS SR* [1ObdoK/2/2025](https://obcan.justice.sk/content/public/item/4cdf9f70-db8e-4e4d-baa9-907b1278731a) — 11. 2. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1ObdoK-2-2025.md)
+  > „Konanie podľa § 166f ZKR má výrazne individuálny charakter. V tomto konaní (podľa § 166f ZKR) je potrebné dôsledne aplikovať právo na spravodlivé súdne konanie a riadne zdôvodnenie súdneho rozhodnutia, keďže v konaniach podľa § 166f ZKR sa hodnotí individuálne konkrétne správanie dlžníka ako účastníka tohto konania“
+
 ### § 166g — Poctivý zámer
 
 > **§ 166g**
@@ -308,6 +317,13 @@ Zaujímavosťou je, že veriteľ môže odporovať právnemu úkonu aj v prípad
 Odsek 2 rozširuje toto právo aj na odporovanie právnym úkonom, ktorými bolo na majetku dlžníka zriadené záložné právo, vecné bremeno alebo iná ťarcha – teda nielen na úkony, ktorými majetok z dlžníkovho vlastníctva celkom ušiel, ale aj na úkony, ktoré majetok len zaťažili v neprospech veriteľov.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Sžfk/77/2020](https://obcan.justice.sk/content/public/item/f992c110-3a99-4a67-971f-651973c638b3) — 28. 3. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sžfk-77-2020.md)
+  > „Oddlženie a konkurz podľa IV. časti zákona o konkurze majú umožniť dlžníkovi urobiť „hrubú čiaru“ za minulosťou a začať odznova v zásade s čistým štítom, bez starých dlhov, pričom na dosiahnutie tohto cieľa sa musel vzdať svojich ekonomických aktív.“
+  >
+  > „Takto zadefinovaný účel oddlženia a konkurzu podľa IV. časti zákona o konkurze samozrejme nie je bezvýhradný a absolútny. Zákonodarca pamätá aj na záujmy veriteľov a tieto v primeranej miere chráni určením limitov oddlženia v § 166c (nedotknuté pohľadávky), § 166f (zrušenie oddlženia pre nepoctivý zámer) a § 166h ZKR (odporovateľné právne úkony).“
 
 ### § 166i — Preskúmanie pomerov dlžníka
 

@@ -113,6 +113,11 @@ Ak návrh podáva veriteľ, zákon navyše vyžaduje súhlas dlžníka s podaní
 
 Odsek 4 rieši osobitnú situáciu nadväznosti na predchádzajúcu verejnú preventívnu reštrukturalizáciu (inštitút upravený osobitným predpisom), ktorá bola povolená, no neskončila potvrdením plánu súdom a medzičasom u dlžníka nastal úpadok. V takom prípade zákon stanovuje dvojročnú karenčnú lehotu od skončenia verejnej preventívnej reštrukturalizácie, počas ktorej nemožno podať návrh na povolenie (klasickej) reštrukturalizácie – ide o obdobu odstupovej lehoty známej z § 109 ods. 3 písm. e), ktorá bráni reťazeniu neúspešných ozdravných pokusov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžso/5/2014](https://obcan.justice.sk/content/public/item/8bc61625-87d2-4a4a-86a2-24649e824f31) — 29. 4. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžso-5-2014.md)
+  > „Najvyšší súd na tomto mieste zdôrazňuje, že veriteľ je oprávnený, t. j. má možnosť výberu medzi tým, či v zmysle § 11 ods. 3 zák. č. 7/2005 Z. z. podá návrh na vyhlásenie konkurzu so všetkými z toho dispozitívneho úkonu pre neho vyplývajúcimi právnymi dôsledkami, t. j. najmä zotriedenie pohľadávok do jednotlivých skupín, podľa ktorých sa určí poradie ich uspokojenia, alebo bude podľa § 111 ods. 3 zák. číslo 7/2005 Z. z. uprednostňovať návrh na reštrukturalizáciu. Je nepochybné, že zákonodarca celý proces reštrukturalizácie smeruje do polohy konsenzu, kedy veriteľ využil v rámci svojich oprávnení odbornú pomoc správcu a dlžník jeho činnosť odsúhlasí. Potom návrh na reštrukturalizáciu môže mať charakter súdneho schválenia konsenzu medzi veriteľom (resp. kolektívne konajúcim zborom veriteľov) a dlžníkom.“
+
 ### § 112 — Náležitosti návrhu
 
 > **§ 112**
@@ -370,6 +375,12 @@ Obsahové náležitosti prihlášky v reštrukturalizácii sa neupravujú samost
 Osobitne sa zdôrazňuje povinnosť veriteľa zabezpečenej pohľadávky riadne a včas uplatniť v prihláške aj samotné zabezpečovacie právo – ak tak neurobí, pohľadávka sa v reštrukturalizácii (rovnako ako v konkurze) považuje za nezabezpečenú, čo má zásadný dopad na jej zaradenie do príslušnej skupiny pri hlasovaní o pláne (§ 137) a na mieru jej uspokojenia.
 
 Odsek 3 dáva správcovi procesný nástroj na riešenie pochybností o prípustnosti prihlášky – môže kedykoľvek počas reštrukturalizácie predložiť vec súdu na rozhodnutie, či sa na prihlášku prihliada. Týmto sa predchádza situácii, v ktorej by sporná otázka prípustnosti prihlášky zostala nevyriešená až do neskorších štádií konania, keď by jej dodatočné riešenie mohlo skomplikovať hlasovanie o pláne alebo jeho potvrdenie.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/19/2020](https://www.nsud.sk/data/att/9a9/512729.acf993.pdf) — 27. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-19-2020.md)
+  > „Avšak v situácii, kedy sa na časť prihlásenej pohľadávky neprihliada (t. j. keď táto časť nepodliehala popieraciemu prejavu správcu), sa veriteľ nemôže incidenčnou žalobou domáhať určenia pohľadávky, prípadne jej časti, na ktorú sa neprihliada podľa ustanovenia § 30 ods. 1 ZKR v prípade konkurzu, resp. podľa § 122 ods. 4 ZKR v prípade reštrukturalizácie, keďže v danom rozsahu správca pohľadávku nepopieral.“
+  *Poznámka:* Rozhodnutie odkazuje na § 122 ods. 4 v staršom znení; podľa aktuálneho znenia sa v reštrukturalizácii § 30 použije rovnako (§ 122 ods. 2).
 
 ### § 123 — Zoznam pohľadávok
 

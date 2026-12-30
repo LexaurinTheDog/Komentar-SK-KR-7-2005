@@ -410,6 +410,11 @@ Dôvody neúčinnosti podľa odseku 1 chránia proti diskriminačnému zaobchád
 
 Odsek 2 vymedzuje pasívnu legitimáciu (dlžník a preberajúca osoba) a zásadné obmedzenie účinku rozhodnutia — neúčinnosť sa vzťahuje výlučne na dotknutú pohľadávku alebo majetkové právo konkrétneho úspešného žiadateľa, nie na plán ako celok voči všetkým účastníkom. Ide teda o relatívnu (inter partes), nie absolútnu neúčinnosť, čo zachováva stabilitu plánu voči ostatným účastníkom, ktorí námietky neuplatnili alebo boli neúspešní.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Ndob/11/2020](https://www.nsud.sk/data/att/631/507704.184b1c.pdf) — 11. 11. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Ndob-11-2020.md)
+  > „Konanie o určenie neúčinnosti reštrukturalizačného plánu voči konkrétnemu veriteľovi v zmysle ust. § 157 ZKR sa radí medzi spory vyvolané osobitnou povahou reštrukturalizačného konania. Uvedené nepriamo vyplýva i zo znenia ustanovenia § 157 ZKR upravujúce zákonné podmienky zahájenia konania o určenie neúčinnosti plánu. Ak sú splnené určené podmienky, súd rozhodne o neúčinnosti potvrdeného plánu voči navrhovateľovi (v danej veci žalobcovi) pri dotknutej pohľadávke alebo majetkovom práve. Ide o vyvolaný spor, o ktorom rozhoduje reštrukturalizačný súd“
+
 ### § 158 — Plnenie na popretú pohľadávku
 
 > **§ 158**
@@ -441,6 +446,15 @@ Toto ustanovenie predstavuje kľúčový sankčný mechanizmus chrániaci účas
 Mechanizmus je koncipovaný ako individuálna, nie kolektívna sankcia — neúčinnosť nastáva len vo vzťahu ku konkrétnemu poškodenému účastníkovi a konkrétnej dotknutej pohľadávke, nie voči plánu ako celku. To umožňuje, aby plán zostal v platnosti a účinný voči ostatným účastníkom, ktorých pohľadávky sú riadne plnené, zatiaľ čo poškodený účastník získava možnosť vymáhať svoju pôvodnú (nezníženú) pohľadávku podľa následkov upravených v § 161.
 
 Požiadavka predchádzajúcej výzvy s dodatočnou 30-dňovou lehotou dáva dlžníkovi ešte poslednú šancu napraviť omeškanie skôr, než nastúpi sankcia neúčinnosti — ide teda o miernejší postup než okamžitú stratu výhod plánu už pri prvom omeškaní, čo zohľadňuje, že aj drobné alebo dočasné platobné ťažkosti nemusia nutne signalizovať celkové zlyhanie reštrukturalizácie.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Sžfk/44/2020](https://obcan.justice.sk/content/public/item/30a0b489-0913-43f4-8f71-10e9087fc1f8) — 30. 3. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Sžfk-44-2020.md)
+  > „Neplnenie plánu zo strany dlžníka má v zmysle § 159 ZKR za následok, že sa plán stáva voči neuspokojenému účastníkovi plánu (veriteľovi) neúčinným, avšak len vo vzťahu k pohľadávke (záväzku), ktorá mu vyplynula z plánu. Keďže sporné pohľadávky sťažovateľa sa v dôsledku ich neprihlásenia v reštrukturalizačnom konaní nestali súčasťou plánu, sú sťažovateľove tvrdenia o neúčinnosti plánu voči nemu neopodstatnené.“
+- *NSS SR* [2Sfk/59/2023](https://obcan.justice.sk/content/public/item/8fabffbe-0517-4b18-baee-946b1461b814) — 22. 8. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sfk-59-2023.md)
+  > „Podľa názoru kasačného súdu, potvrdený reštrukturalizačný plán vyvoláva účinky až do momentu zrušenia rozhodnutia o potvrdení plánu (§ 155 ods. 7 ZoKR), určenia neúčinnosti plánu súdom (§ 157 ZoKR) alebo nastúpením neúčinnosti plánu priamo zo zákona“
+  >
+  > „kasačný súd však má za to, že účinky potvrdeného reštrukturalizačného plánu trvajú aj po jeho riadnom splnení. V opačnom prípade by muselo platiť, že po splnení reštrukturalizačného plánu by zostalo zachované právo veriteľov domáhať sa svojich pôvodných pohľadávok v plnom rozsahu.“
 
 ### § 159a — Neúčinnosť plánu pri porušení zákazu rozdeľovania zisku
 
