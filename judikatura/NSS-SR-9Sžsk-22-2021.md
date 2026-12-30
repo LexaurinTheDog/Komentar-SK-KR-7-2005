@@ -20,6 +20,11 @@
 
 *Poznámka:* Rozhodnutie odkazuje na § 102 ods. 4 v staršom znení; zánik funkcie správcu upravuje v aktuálnom znení § 102 ods. 5.
 
+**K § 22 — Uznesenie o vyhlásení konkurzu:**
+
+> „Od tohto pojmu správcu však treba odlišovať samotnú fyzickú osobu alebo právnickú osobu, ktorá v danom konkurznom konaní funkciu správcu vykonáva. Táto fyzická osoba alebo právnická osoba len vykonáva funkciu správcu, teda plní tie úlohy a oprávnenia, ktoré zákon s touto funkciou spája. Tieto úlohy a oprávnenia sa však nestávajú jej osobnými úlohami a oprávneniami, ale zostávajú úlohami a oprávneniami správcu ako osobitného procesného subjektu. Preto úlohy a oprávnenia správcu podstaty v konkurze, ale ani práva a povinnosti takéhoto správcu nevznikajú skôr než je správca v konkrétnom konkurznom konaní ustanovený podľa § 22 zákona č. 7/2005 Z. z. Rovnako tieto úlohy, oprávnenia, ale ani práva a povinnosti správcu nemôžu pretrvať dlhšie, než podľa § 102 ods. 4 cit. zák. táto funkcia v konkrétnom konkurznom konaní zanikne.“
+
 ## Citované v komentári
 
 - § 102 — Zrušenie konkurzu — [05-druha-cast-e.md](../05-druha-cast-e.md)
+- § 22 — Uznesenie o vyhlásení konkurzu — [01-prva-cast-druha-cast-a.md](../01-prva-cast-druha-cast-a.md)

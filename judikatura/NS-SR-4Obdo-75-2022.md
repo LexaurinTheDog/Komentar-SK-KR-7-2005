@@ -18,6 +18,13 @@
 >
 > „Dovolací súd má za to, že ak sa bez ďalšieho uplatní právo odporovať právnemu úkonu uplatňuje sa voči právnemu úkonu ako celku, teda voči hlavnému (základnému) právnemu úkonu a ďalším úkonom, ktoré ho nejakým spôsobom dopĺňajú, špecifikujú, resp. konkretizujú náležitosti základného právneho úkonu, a teda bezpochyby tvoria jeho neoddeliteľnú súčasť pre uzavretie základnej zmluvy.“
 
+**K § 31 — Zoznam pohľadávok:**
+
+> „Takúto povinnosť si správca v prípade, že v žalobe ako rozhodujúcu skutočnosť tvrdí ukrátenie celej sumy pohľadávok všetkých veriteľov, ktoré im vznikli v čase vykonania právneho úkonu dlžníka, môže splniť aj tým, že v odporovacej žalobe týchto veriteľov a ich pohľadávky špecifikuje odkazom na Zoznam pohľadávok (§ 31 ZoKR) prihlásených veriteľov, ktorý je súčasťou konkurzného spisu vo veci konkurzu dotknutého úpadcu, a do ktorého sa zapisujú všetky podstatné údaje uvedené veriteľmi v prihláškach pohľadávok do konkurzu. Tento zoznam následne k odporovacej žalobe pripojí, aby sa s ním žalovaný mohol oboznámiť.“
+
+*Poznámka:* Podľa aktuálneho znenia § 31 ods. 1 vedie správca zoznam pohľadávok v insolvenčnom registri.
+
 ## Citované v komentári
 
 - § 57 — Právo odporovať právnemu úkonu — [03-druha-cast-c.md](../03-druha-cast-c.md)
+- § 31 — Zoznam pohľadávok — [02-druha-cast-b.md](../02-druha-cast-b.md)

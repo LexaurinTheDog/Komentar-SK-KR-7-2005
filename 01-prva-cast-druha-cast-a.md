@@ -166,6 +166,12 @@ Legálna definícia konania s odbornou starostlivosťou je kľúčovým meradlom
 
 Druhým definičným znakom je požiadavka zohľadniť všetky dostupné informácie relevantné pre dané konanie. Táto definícia sa objektivizuje – nerozhoduje subjektívne presvedčenie konajúcej osoby, ale to, či pri zohľadnení dostupných informácií konala tak, ako sa od nej vzhľadom na jej funkciu očakávalo. Táto definícia sa uplatňuje naprieč celým zákonom, napríklad pri posudzovaní zodpovednosti podľa § 11 ods. 4, § 11a alebo pri činnosti predbežného správcu podľa § 21.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Sžfk/16/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 30. 1. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Sžfk-16-2021.md)
+  > „Takúto odbornú starostlivosť môžeme definovať aj na základe § 7 zákona č. 7/2005 Z. z. o konkurze a reštrukturalizácii a o zmene a doplnení niektorých zákonov v účinnom znení, v zmysle ktorého sa konaním s odbornou starostlivosťou rozumie konanie so starostlivosťou primeranou funkcii alebo postaveniu konajúcej osoby po zohľadnení všetkých dostupných informácií, ktoré sa týkajú alebo môžu mať vplyv na jej konanie. Z uvedeného možno podľa kasačného súdu vyvodiť povinnosť starostlivého daňového subjektu preveriť si obchodných partnerov, s ktorými chce vstupovať do zmluvných vzťahov.“
+  *Poznámka:* Kasačný súd použil definíciu z § 7 ako všeobecné meradlo odbornej starostlivosti mimo konkurzného konania (daňová vec).
+
 ### § 8 — Zabezpečovacie právo
 
 > **§ 8**
@@ -619,6 +625,11 @@ Odsek 4 časovo ohraničuje funkciu predbežného správcu zánikom účinkov za
 Uznesenie o vyhlásení konkurzu má dve nevyhnutné obsahové náležitosti – ustanovenie správcu konkurznej podstaty a výzvu veriteľom na prihlásenie pohľadávok v zákonnej prihlasovacej lehote. Ustanovenie správcu je kľúčovým procesným krokom, keďže od tohto momentu prechádza dispozičné oprávnenie k majetku podstaty (a v širšom zmysle riadenie celého konkurzu) na správcu.
 
 Druhá veta zakotvuje zásadu kontinuity funkcie – ak bol v konaní už ustanovený predbežný správca, súd ho spravidla ustanoví aj do funkcie (riadneho) správcu, čím sa využíva jeho už nadobudnutá znalosť majetkových pomerov dlžníka nadobudnutá počas zisťovania majetnosti podľa § 21, a predchádza sa zbytočnému zdvojenému oboznamovaniu sa nového správcu s vecou.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [9Sžsk/22/2021](https://obcan.justice.sk/content/public/item/f77f15d0-9475-4f68-a76e-65b81ec7c4b0) — 25. 5. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-9Sžsk-22-2021.md)
+  > „Od tohto pojmu správcu však treba odlišovať samotnú fyzickú osobu alebo právnickú osobu, ktorá v danom konkurznom konaní funkciu správcu vykonáva. Táto fyzická osoba alebo právnická osoba len vykonáva funkciu správcu, teda plní tie úlohy a oprávnenia, ktoré zákon s touto funkciou spája. Tieto úlohy a oprávnenia sa však nestávajú jej osobnými úlohami a oprávneniami, ale zostávajú úlohami a oprávneniami správcu ako osobitného procesného subjektu. Preto úlohy a oprávnenia správcu podstaty v konkurze, ale ani práva a povinnosti takéhoto správcu nevznikajú skôr než je správca v konkrétnom konkurznom konaní ustanovený podľa § 22 zákona č. 7/2005 Z. z. Rovnako tieto úlohy, oprávnenia, ale ani práva a povinnosti správcu nemôžu pretrvať dlhšie, než podľa § 102 ods. 4 cit. zák. táto funkcia v konkrétnom konkurznom konaní zanikne.“
 
 ### § 23 — Začatie konkurzu
 

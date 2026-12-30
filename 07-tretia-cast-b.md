@@ -272,6 +272,11 @@ Súčasťou uznesenia o potvrdení plánu je aj rozhodnutie o skončení reštru
 
 Zaujímavosťou je posledná veta — samotný text potvrdeného plánu sa v insolvenčnom registri síce eviduje, ale nezverejňuje, s výnimkou ustanovení o novom úvere. Táto úprava chráni citlivé obchodné a finančné informácie obsiahnuté v pláne (napríklad podrobnosti o reštrukturalizovaných záväzkoch, oceňovaní alebo budúcom podnikateľskom zámere) pred verejným prístupom, zatiaľ čo ustanovenia o novom úvere sa zverejňujú, keďže sú relevantné pre tretie osoby (najmä prípadných budúcich veriteľov), ktoré potrebujú vedieť o prioritnom postavení nového financovania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžfk/5/2019](https://obcan.justice.sk/content/public/item/f733b808-b5fe-4837-89a7-d8fabc706d1e) — 29. 1. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžfk-5-2019.md)
+  > „Zo zákona o konkurze a reštrukturalizácii vyplýva, že skončením reštrukturalizačného konania, ktoré nastáva okamihom schválenia reštrukturalizačného plánu, pohľadávky vzniknuté do začatia tohto konania zanikajú, ak boli prihlásené do reštrukturalizácie a neprihlásené pohľadávky sú nevymáhateľné, pričom v prípade daňových pohľadávok sa takéto pohľadávky stávajú nevyrubiteľnými“
+
 ### § 154 — Zamietnutie plánu súdom
 
 > **§ 154**

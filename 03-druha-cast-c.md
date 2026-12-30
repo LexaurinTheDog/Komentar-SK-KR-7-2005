@@ -307,6 +307,11 @@ Ustanovenie prelamuje účinnosť zmluvných zákazov postúpenia pohľadávok (
 
 Ustanovenie doplňuje všeobecné pravidlo o prechode dispozičného oprávnenia na správcu (§ 44 ods. 1) osobitne pre oblasť pracovnoprávnych vzťahov — správca preberá postavenie zamestnávateľa (koná v mene a na účet úpadcu) voči zamestnancom úpadcu, čo zahŕňa napríklad rozväzovanie pracovných pomerov, uzatváranie nových pracovných zmlúv potrebných na prevádzku podniku v konkurze, alebo výkon ďalších práv a povinností zamestnávateľa. Druhá veta explicitne potvrdzuje, že rovnaké oprávnenie má správca aj pri konaní podľa osobitného predpisu upravujúceho postavenie zamestnancov (najmä pri hromadnom prepúšťaní alebo obdobných špecifických pracovnoprávnych inštitútoch), čím sa vylučuje pochybnosť, že by sa prechod pôsobnosti na správcu vzťahoval iba na štandardný Zákonník práce a nie aj na osobitné pracovnoprávne predpisy.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/9/2017](https://obcan.justice.sk/content/public/item/71cbb430-72f4-4f03-8746-15d8306c69bd) — 27. 9. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-9-2017.md)
+  > „Rozhodnutie žalovaného správcu ako zamestnávateľa (§ 56 ZKR) vo vzťahu k zamestnancom úpadcu, že im po vyhlásení konkurzu neprideľuje prácu, predstavuje prekážku v práci na strane zamestnávateľa v zmysle Zákonníka práce, ktorá nemá vplyv na trvanie pracovného pomeru zamestnancov úpadcu a ani na jeho povinnosť platiť poistné na sociálne poistenie za zamestnancov úpadcu. Rovnako nie je možné uvedenú prekážku v práci na strane zamestnávateľa stotožňovať s tým, že nedochádza k prevádzkovaniu podniku počas konkurzu.“
+
 ### § 56a — Projekt premeny a súhlas správcu
 
 > **§ 56a**
@@ -504,6 +509,11 @@ Toto ustanovenie upravuje reštitučné (vysporadúvacie) účinky úspešného 
 Odsek 2 osobitne rieši prípad, keď neúčinným úkonom bolo splnenie peňažného záväzku — veriteľ musí prijaté plnenie vrátiť do podstaty, čím sa súčasne v pôvodnom rozsahu obnovuje jeho pôvodná (splnením zaniknutá) pohľadávka; táto obnovená pohľadávka sa však neuspokojuje ako bežná pohľadávka proti podstate v plnej výške, ale iba v takom rozsahu, aký by dosiahla, keby bola od počiatku prihlásená ako riadna konkurzná pohľadávka — ide o logický korektív, ktorý zabraňuje tomu, aby veriteľ, ktorého plnenie bolo odporované, získal lepšie postavenie (plné uspokojenie z titulu vrátenia) než by mal, keby k spornému zvýhodňujúcemu splneniu vôbec nedošlo.
 
 Odsek 3 je zvyškovou (subsidiárnou) kategóriou pre všetky ostatné typy neúčinných úkonov, ktoré nespočívajú v prevode veci/práva/hodnoty ani v splnení peňažného záväzku — tu má reštitúcia širšiu, flexibilnejšiu podobu (dať, konať, zdržať sa, trpieť), pričom cieľom je vždy navodenie stavu majetku podstaty, aký by existoval, keby sporný úkon nebol vôbec urobený; ide teda o naturálnu reštitúciu ušitú na mieru rôznorodosti možných odporovateľných úkonov, ktoré nemožno zredukovať na jednoduché vrátenie veci alebo peňazí.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/147/2015](https://www.nsud.sk/data/att/ac5/602708.a62b0d.pdf) — 31. 3. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-147-2015.md)
+  > „Ten kto od dlžníka nadobudne vlastníctvo k veci, právu alebo majetkovej hodnote, nestráca ho ani v prípade, ak veriteľ právnemu úkonu dlžníka úspešne odporoval [viď tiež R (SR) 88/2001].“
 
 ### § 64 — Vrátenie vzájomného plnenia
 

@@ -281,6 +281,13 @@ Odsek 2 rieši zápis zaťaženého majetku — súpis musí obsahovať nielen s
 
 Odseky 3 až 6 upravujú oceňovanie majetku v súpise — základom je vlastný odhad správcu vychádzajúci z účtovnej hodnoty korigovanej skutočným a trhovým stavom, s výnimkou peňazí, ktoré sa oceňujú nominálne. Veriteľský výbor či zabezpečený veriteľ majú právo vyžiadať znalecké oceňovanie, ktoré správca môže odmietnuť len z dvoch dôvodov (nedostatočnosť podstaty na úhradu trov posudku alebo spornosť príslušnosti majetku k oddelenej podstate), pričom aj tieto prekážky možno prekonať zložením preddavku žiadajúcim veriteľom. Náklady znaleckého posudku sa priraďujú k tej podstate, ktorej sa vyžiadanie týka (všeobecná pri veriteľskom výbore, oddelená pri zabezpečenom veriteľovi), čo je logickým dôsledkom princípu nákladovej alokácie podľa účelovej väzby na konkrétnu podstatu (porov. § 87 ods. 5). Odsek 6 napokon umožňuje správcovi priebežne korigovať pôvodný odhad, ak sa ukáže ako nesprávny — súpis teda nie je „zamrznutým" ocenením, ale odrazom aktuálneho poznania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Obdo/24/2020](https://www.nsud.sk/data/att/86b/504557.3fcb33.pdf) — 25. 2. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Obdo-24-2020.md)
+  > „Základným podkladom pre speňaženie podstaty je súpis podstaty, ktorý uskutočňuje správca podstaty (§ 76, § 77 ZKR). Správca do súpisu v zásade zahrnie každú vec a právo, o ktorých je presvedčený, že do podstaty patria.“
+  >
+  > „Samotný súpis majetku, o ktorom je správca presvedčený, že patrí do konkurznej podstaty, nie je obmedzený žiadnym ustanovením konkurzného zákona.“
+
 ### § 78 — Vylučovacia žaloba
 
 > **§ 78 — Vylučovacia žaloba**
@@ -337,6 +344,11 @@ Odsek 9 rieši kolíziu súpisov v rôznych (súbežných) konkurzných konaniac
 Ustanovenie rozpracúva § 67 ods. 1 písm. c) — majetok tretej osoby, ktorý zabezpečuje záväzok úpadcu (typicky vecné ručenie záložným právom na cudzej veci), sa do konkurznej podstaty zaraďuje len podmienečne a s procesnou poistkou v prospech tretej osoby. Skôr, než správca takýto majetok zapíše, musí tretej osobe dať možnosť „vykúpiť" sa zo zabezpečovacieho vzťahu zaplatením sumy zodpovedajúcej hodnote majetku (alebo, ak je nižšia, prihlásenej zabezpečenej pohľadávke) — splnením tejto výzvy zabezpečovacie právo zaniká a majetok zostáva mimo konkurznej podstaty úpadcu.
 
 Ak tretia osoba nezaplatí, správca môže jej majetok napriek tomu zapísať do súpisu a následne speňažiť, avšak pri speňažovaní koná v mene tejto tretej osoby, nie v mene úpadcu — ide o dôsledok toho, že vlastníkom majetku zostáva tretia osoba a konkurz sa dotýka len samotného zabezpečovacieho práva viaznuceho na jej majetku (výťažok z takéhoto speňaženia potom smeruje k uspokojeniu zabezpečenej pohľadávky, prípadný prebytok späť tretej osobe, analogicky k § 70). Odsek 3 zabezpečuje, že ak zabezpečovacie právo časom zanikne (napr. splnením záväzku iným spôsobom), majetok tretej osoby sa bezodkladne vyníma zo súpisu — jeho zotrvanie v podstate stráca právny dôvod.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/206/2022](https://obcan.justice.sk/content/public/item/921f3b54-78d4-4344-ac6f-44ace7113e6c) — 26. 6. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-206-2022.md)
+  > „Na takto zaujatom závere nič nemení ani to, že žalovaná 1) v predmetnej dražbe realizovala speňažovanie majetku inej osoby ako bol úpadca. T. j. aj podľa dovolacieho súdu vystupovala žalovaná 1) v súlade s § 79 ods. 2 ZKR podľa ktorého majetok tretej osoby zabezpečujúci záväzok úpadcu zapísaný do súpisu môže správca speňažiť podľa tohto zákona; správca pritom koná v mene tejto osoby.“
 
 ### § 80 — Majetok tretích osôb nadobudnutý na základe neúčinných alebo neplatných právnych úkonov
 

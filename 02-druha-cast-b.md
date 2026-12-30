@@ -115,6 +115,12 @@ Odsek 2 zavádza zásadu neopraviteľnosti a nedoplniteľnosti prihlášky — n
 
 Zoznam pohľadávok predstavuje centrálnu evidenciu vedenú správcom v insolvenčnom registri, ktorá plní funkciu záväzného podkladu pre výkon práv spojených s prihlásenými pohľadávkami (odsek 2) — teda najmä pre výkon hlasovacieho práva na schôdzi veriteľov a pre určenie rozsahu uspokojenia. Priebežná a bezodkladná aktualizácia zoznamu (odsek 1) je nevyhnutná, keďže stav pohľadávok sa v priebehu konkurzu mení (popretie, uznanie, súdne rozhodnutie o určení, priznanie hlasovacích práv a podobne) a od aktuálneho stavu zápisu sa priamo odvíjajú procesné práva veriteľov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Obdo/75/2022](https://obcan.justice.sk/content/public/item/d09f589b-0b2c-42ad-b405-e0edddee597b) — 25. 4. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-75-2022.md)
+  > „Takúto povinnosť si správca v prípade, že v žalobe ako rozhodujúcu skutočnosť tvrdí ukrátenie celej sumy pohľadávok všetkých veriteľov, ktoré im vznikli v čase vykonania právneho úkonu dlžníka, môže splniť aj tým, že v odporovacej žalobe týchto veriteľov a ich pohľadávky špecifikuje odkazom na Zoznam pohľadávok (§ 31 ZoKR) prihlásených veriteľov, ktorý je súčasťou konkurzného spisu vo veci konkurzu dotknutého úpadcu, a do ktorého sa zapisujú všetky podstatné údaje uvedené veriteľmi v prihláškach pohľadávok do konkurzu. Tento zoznam následne k odporovacej žalobe pripojí, aby sa s ním žalovaný mohol oboznámiť.“
+  *Poznámka:* Podľa aktuálneho znenia § 31 ods. 1 vedie správca zoznam pohľadávok v insolvenčnom registri.
+
 ### § 32 — Popretie a zistenie pohľadávky
 
 > **§ 32**
@@ -420,6 +426,12 @@ Ustanovenie rieši praktickú situáciu, keď sa ani prostredníctvom mechanizmo
 Ustanovenie zakotvuje dva kľúčové princípy pri obsadení funkcie správcu: po prvé, správcom môže byť len osoba zapísaná do zoznamu správcov vedeného ministerstvom (odkaz na § 36 ods. 2), a po druhé, štandardný spôsob ustanovenia je náhodný výber prostredníctvom technických a programových prostriedkov schválených ministerstvom — teda nie voľná úvaha súdu. Tento algoritmický výber má zaručiť nestrannosť a predchádzať účelovému prideľovaniu konkurzov konkrétnym správcom. Výnimkou je situácia, keď je správca ustanovený na návrh schôdze veriteľov (nadväzuje na § 36 ods. 3 pri výmene správcu), kde sa náhodný výber neuplatní, keďže ide o výsledok kolektívnej vôle veriteľov.
 
 Odsek 2 vymedzuje generálnu náplň funkcie správcu počas konkurzu — správu a speňaženie majetku podliehajúceho konkurzu, uspokojovanie veriteľov z výťažku a výkon ďalších práv a povinností podľa zákona. Ide o rámcové vymedzenie, ktoré je konkretizované v ďalších ustanoveniach zákona upravujúcich jednotlivé fázy konkurzu (súpis majetku, speňažovanie, rozvrh výťažku).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Sžf/18/2012](https://obcan.justice.sk/content/public/item/01924db3-954d-4e97-b08c-1b74a5f7f590) — 24. 4. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sžf-18-2012.md)
+  > „Vzhľadom na uvedené považuje odvolací súd za potrebné zdôrazniť, že správca konkurznej podstaty nie je právnym nástupcom daňového subjektu, ale predstavuje iba subjekt spravujúci existujúcu majetkovú podstatu, a to podľa stavu, ktorý tu bol v čase vyhlásenia konkurzu.“
+  *Poznámka:* Najvyšší súd tu rozhodoval ako odvolací súd v správnom súdnictve.
 
 ### § 41 — Dohľad súdu
 
