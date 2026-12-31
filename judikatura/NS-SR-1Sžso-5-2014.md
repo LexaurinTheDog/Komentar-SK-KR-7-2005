@@ -20,6 +20,8 @@
 
 > „Najvyšší súd na tomto mieste zdôrazňuje, že veriteľ je oprávnený, t. j. má možnosť výberu medzi tým, či v zmysle § 11 ods. 3 zák. č. 7/2005 Z. z. podá návrh na vyhlásenie konkurzu so všetkými z toho dispozitívneho úkonu pre neho vyplývajúcimi právnymi dôsledkami, t. j. najmä zotriedenie pohľadávok do jednotlivých skupín, podľa ktorých sa určí poradie ich uspokojenia, alebo bude podľa § 111 ods. 3 zák. číslo 7/2005 Z. z. uprednostňovať návrh na reštrukturalizáciu. Je nepochybné, že zákonodarca celý proces reštrukturalizácie smeruje do polohy konsenzu, kedy veriteľ využil v rámci svojich oprávnení odbornú pomoc správcu a dlžník jeho činnosť odsúhlasí. Potom návrh na reštrukturalizáciu môže mať charakter súdneho schválenia konsenzu medzi veriteľom (resp. kolektívne konajúcim zborom veriteľov) a dlžníkom.“
 
+**Zmena splatnosti poistného a penále.** Pri posudzovaní penále bolo potrebné preskúmať aj vplyv reštrukturalizačného plánu na splatnosť poistného a príspevkov. Sociálna poisťovňa tento vzťah v rozhodnutiach dostatočne nerozobrala. Najvyšší súd zrušil napadnuté rozhodnutia a veci jej vrátil. Z výroku preto nemožno vyvodiť všeobecný zákaz predpisovať penále po potvrdení plánu (body 44 až 49 a výrok).
+
 ## Citované v komentári
 
 - § 155 — Účinky súdom potvrdeného plánu — [07-tretia-cast-b.md](../07-tretia-cast-b.md)

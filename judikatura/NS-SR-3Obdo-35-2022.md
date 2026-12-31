@@ -16,6 +16,8 @@
 
 > „Vzhľadom na to, že zverejnením rozhodnutia o vyhlásení konkurzu v Obchodnom vestníku na majetok žalovanej nastali účinky vyhláseného konkurzu a súčasne účinky rozhodnutia o oddlžení žalovanej, ako aj skutočnosť, že žalobca si v tomto konaní uplatňuje pohľadávku, ktorá môže byť uspokojená iba v konkurze na majetok žalovanej, boli dané zákonné predpoklady na zastavenie predmetného konania ešte pred vydaním napadnutého rozhodnutia odvolacieho súdu s poukazom na ustanovenie § 167e ods. 1 zákona č. 7/2005 Z. z.“
 
+**Splnenie rozvrhu výťažku.** V tejto veci sa konkurz skončil po splnení rozvrhu výťažku. Oddlženie zostalo účinné. Dovolací súd zrušil uznesenie odvolacieho súdu aj rozsudok súdu prvej inštancie a konanie zastavil, keďže dôvod na zastavenie existoval už pred rozhodnutím odvolacieho súdu. V bode 11 nadviazal aj na [7Cdo/219/2019](NS-SR-7Cdo-219-2019.md).
+
 *Poznámka:* Rozhodnutie vychádza zo zverejňovania v Obchodnom vestníku; podľa aktuálneho znenia sa rozhodnutia v konaní o oddlžení zverejňujú v insolvenčnom registri.
 
 ## Citované v komentári

@@ -42,6 +42,14 @@ Odsek 6 priznáva riadne podanej prihláške účinky rovnocenné uplatneniu pr�
 - *NSS SR* [3Sfk/31/2021](https://obcan.justice.sk/content/public/item/5592d4e2-feb9-407a-8a2f-83f59a06a652) — 30. 1. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Sfk-31-2021.md)
   > „To znamená, že každú pohľadávku voči úpadcovi je nutné uplatniť u správcu konkurznej podstaty buď postupom podľa § 28 ods. 1 alebo podľa § 87 ods. 7 uvedeného zákona. Takýto postup má svoje opodstatnenie v dvoch rovinách. Jednak z hľadiska povinnosti správcu konkurznej podstaty každú pohľadávku preskúmať a tým zabrániť tomu, aby sa započítavali pohľadávky, ktoré sú vylúčené z uspokojovania. A jednak z hľadiska zabránenia ukracovania ostatných prihlásených veriteľov úpadcu.“
 
+**Následok pre zabezpečenie.** Po vrátení veci okresný súd rozlíšil akceptovanie elektronickej formy prihlášky a včasné uplatnenie zabezpečenia. Pre doručenie po základnej prihlasovacej lehote na zabezpečovacie právo neprihliadol. V bode 71 vychádza z odseku 4, v bode 73 odkazuje na odsek 8. Záver o oneskorení potvrdil aj odvolací súd (6CoKR/6/2022, body 39 až 41).
+
+*Okresný súd Prešov, rozsudok zo dňa 26. 10. 2021, [2Cbi/7/2019](https://obcan.justice.sk/content/public/item/a62bf874-155a-4275-81b6-98745ef7c425), ECLI:SK:OSPO:2021:8119204757.8.*
+
+**Doručenie po poslednom dni lehoty.** Prihlášku veriteľ odoslal 21. januára 2019 o 16:15:34. Do schránky správcu prišla 22. januára o 4:54:01. Pri konci lehoty 21. januára krajský súd potvrdil neprihliadnutie na zabezpečovacie právo. V bode 33 cituje pravidlo odseku 4, v bode 39 odkazuje na odsek 8. Záver sa týka zabezpečenia (body 37 až 41).
+
+*Krajský súd v Prešove, rozsudok zo dňa 28. 7. 2022, [6CoKR/6/2022](https://obcan.justice.sk/content/public/item/3e6c1ce3-c8ee-4357-a62a-40461b9d8e97), ECLI:SK:KSPO:2022:8119204757.2.*
+
 ### § 29 — Náležitosti prihlášky
 
 > **§ 29**
@@ -86,6 +94,24 @@ Odsek 2 vyžaduje pre každú zabezpečenú pohľadávku samostatnú prihlášku
 Odsek 5 rieši menovú otázku — pohľadávka sa v zásade uplatňuje v eurách, inak ju na eurá prepočíta správca podľa referenčného kurzu ECB alebo NBS, a ak kurz nie je určený ani jednou z týchto inštitúcií, správca postupuje s odbornou starostlivosťou. Odsek 8 ukladá zahraničným veriteľom bez tuzemského sídla či pobytu povinnosť ustanoviť si zástupcu na doručovanie, inak sa doručovanie realizuje fikciou zverejnenia v insolvenčnom registri — ide o zjednodušenie doručovania v cezhraničných prípadoch.
 
 Odseky 9 a 10 rozširujú prihlasovací mechanizmus aj na osoby, ktoré by inak mohli uplatniť vylučovaciu žalobu (výhrada vlastníctva) alebo majú obdobné právo z nájmu s opciou prevodu vlastníctva — namiesto vylúčenia veci zo súpisu môžu tieto osoby postupovať ako zabezpečení veritelia, čím zákon zjednocuje procesný postup pre viacero vecne odlišných, ale ekonomicky podobných situácií.
+
+<a name="jud-sk-29-us-15185"></a>
+
+**Chybné IČO a chýbajúci podpis mali rozdielny význam.** Pri prihláškach z júla 2019 okresný súd neskúmal, či ostatné údaje postačovali na nezameniteľné určenie dlžníka aj napriek nesprávnemu IČO. Ústavný súd takýto postup kritizoval. Sťažnostiam však nevyhovel z iného dôvodu. Advokát nepreukázal oprávnenie konať za veriteľky a okresný súd preto mohol na prihlášky neprihliadnuť pre chýbajúci podpis oprávnenej osoby. Nález vychádza zo znenia účinného v čase podania prihlášok.
+
+*ÚS SR, nález [III. ÚS 321/2020](https://www.ustavnysud.sk/docDownload/b84f997a-3d17-42de-a6ee-f7c0e0a4fc78) zo dňa 9. marca 2021, ECLI:SK:USSR:2021:3.US.321.2020.1, body 46 až 50 a 58 až 64.* · [Karta rozhodnutia](judikatura/US-SR-III-US-321-2020.md)
+
+**Vzhľad elektronickej prihlášky.** Veriteľka riadne vyplnila a autorizovala formulár vytvorený štátnym portálom. Rozdiel oproti vzhľadu vzoru vo vyhláške č. 665/2005 Z. z. sám osebe neoprávňoval súd na prihlášku neprihliadnuť. Pri neúplnej kópii od správcu mal súd preveriť obsah elektronickej správy aj s prílohami a potom posúdiť zákonné náležitosti (body 31 a 32).
+
+*Ústavný súd SR, nález zo dňa 22. 10. 2019, [II. ÚS 100/2019](https://www.ustavnysud.sk/docDownload/c1bbe8f4-3293-4e80-8e9b-73831c173969).*
+
+**Spoločné zabezpečenie viacerých nedoplatkov.** Správca namietal, že pre každú zabezpečenú pohľadávku chýba samostatná prihláška. Súd prihliadol na totožnosť záložného práva a na to, že dôvod jednotlivých nárokov bolo možné zistiť z prihlášok a výkazov. Z porušenia požiadavky samostatného podania v tejto veci nevyvodil, že sa na prihlášku neprihliada (body 116 až 118).
+
+*Okresný súd Prešov, rozsudok zo dňa 25. 6. 2019, [5Cbi/36/2018](https://obcan.justice.sk/content/public/item/95db57f7-512d-49c6-a9cb-d0519cd71d96), ECLI:SK:OSPO:2019:8118211976.6.*
+
+**Identifikácia daňového dlhu.** Odvolací súd považoval označenie konkrétnych výkazov nedoplatkov v prihláškach za dostatočný skutkový údaj o dôvode vzniku pohľadávok. Pri posúdení určitosti prihliadol aj na použiteľnosť výkazu ako exekučného titulu (bod 87).
+
+*Krajský súd v Prešove, rozsudok zo dňa 25. 6. 2020, [7CoKR/11/2019](https://obcan.justice.sk/content/public/item/5d9db324-3092-4bd0-98ca-cad1aacabbba), ECLI:SK:KSPO:2020:8118211976.1.*
 
 ### § 30 — Nedostatky prihlášky
 
@@ -190,15 +216,70 @@ Napokon odseky 16 a 18 vymedzujú, kedy sa pohľadávka považuje za zistenú �
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [1Obdo/53/2020](https://www.nsud.sk/data/att/7bf/504569.6c1227.pdf) — 24. 2. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Obdo-53-2020.md)
+- *NS SR* [1Obdo/53/2020](https://www.nsud.sk/data/att/7bf/504569.6c1227.pdf) — 24. 2. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Obdo-53-2020.md)
   > „Obligatórnou povinnosťou správcu je zistiť, či veriteľ podal prihlášku riadne a včas, čo má relevanciu pre to, či veriteľ nadobudol postavenie účastníka konkurzného konania, postavenie prihláseného veriteľa a tomu zodpovedajúce práva (najmä hlasovacie právo a právo byť uspokojený v rámci konkurzu z výťažku získaného speňažením konkurznej podstaty).“
   >
   > „Úlohou incidenčného konania nie je potom opätovne preskúmavanie uplatnenej pohľadávky súdom, pretože to je úlohou správcu. Účelom incidenčného konania je v podstate len rozhodnúť o tom, či popierací prejav správcu obstojí alebo nie, teda či dôvody obsiahnuté v popieracom prejave správcu zodpovedajú skutočnosti a vylučujú pohľadávku z uspokojenia v konkurze tak, ako bola prihlásená (teda úplne alebo v určitej časti alebo v určitom poradí). Z konštrukcie § 32 ZKR je zrejmé, že „rozhodnutie“ (vyjadrenie) správcu o tom, že pohľadávka bude uspokojená v určitom rozsahu alebo v určitom poradí (teda uznanie prihlásenej pohľadávky), je v podstate konečné, keďže proti nemu v rámci konkurzného konania neexistuje žiaden prostriedok nápravy.“
+
+  **Doplnenie dôvodov po uplynutí lehoty.** Súd nadviazal na uznesenie 3Obdo/70/2016, publikované ako R 63/2017. Pri preskúmaní popretia nebolo možné prihliadať na neskoršie tvrdenie, že veriteľ pohľadávku neprihlásil do reštrukturalizácie a tým sa stala nevymáhateľnou. Správca tento dôvod uplatnil až po lehote. Dovolací súd zrušil oba rozsudky a vec vrátil na ďalšie konanie (body 41 až 46).
 - *NS SR* [5ObdoK/2/2023](https://obcan.justice.sk/content/public/item/e121c2d0-98a5-4547-be7c-2f2dcc5c3706) — 26. 6. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5ObdoK-2-2023.md)
   > „Predmet incidenčného konania je daný rozsahom a dôvodmi popretia správcom, tu duplicitou k už zistenej pohľadávke, a nie sporom medzi veriteľmi (postupníkmi) o vlastníctvo totožnej pohľadávky nimi nadobudnutej od rovnakého pôvodného veriteľa (postupcu) na základe dvoch rôznych právnych úkonov (zmlúv o postúpení).“
   >
   > „To, že pre takéto incidenčné konanie ZKR v § 32 ods. 14 stanovuje čoho, akého určenia sa veriteľ popretej pohľadávky v žalobe „môže domáhať“, neznamená, že konajúci súd žalobe musí vyhovieť, a teda popretú pohľadávku určiť. Regulárnym výsledkom konania o incidenčnej žalobe o určenie pohľadávky môže byť aj jej zamietnutie.“
+
+  **Duplicita a hranice sporu.** Dovolanie bolo odmietnuté pre neprípustnosť (bod 42). Ako doplňujúcu úvahu súd v bode 39 vysvetlil, že žaloba veriteľa proti správcovi o pohľadávke popretej pre duplicitu nemohla vyriešiť spor dvoch postupníkov o to, komu pohľadávka patrí. Veriteľ už zistenej pohľadávky nebol stranou tohto sporu. K účinkom uplynutia lehoty pozri aj [II. ÚS 13/2024](judikatura/US-SR-II-US-13-2024.md).
   *Poznámka:* Rozhodnutie vychádza zo staršieho číslovania odsekov; obsah žaloby o určenie popretej pohľadávky dnes upravuje § 32 ods. 13.
+
+<a name="jud-sk-b509cb1cc5f5855172"></a>
+
+- *ÚS SR* [II. ÚS 13/2024](judikatura/US-SR-II-US-13-2024.md) — 14. 5. 2024, nález
+  > „Pravidlo vyjadrené v § 203a ods. 2 zákona o konkurze v spojení s § 32 ods. 4 zákona o konkurze je tak potrebné aplikovať tak, že ak posledný deň lehoty pripadne na víkend alebo sviatok, posledným dňom lehoty je najbližší pracovný deň, a zároveň pri základnej lehote na popretie pohľadávok, ako aj pri každom predĺžení takejto lehoty je nevyhnutné stanoviť jej začiatok a koniec, pričom každé predĺženie lehoty na popieranie pohľadávok je nutné počítať odo dňa nasledujúceho po uplynutí pôvodnej lehoty na popieranie pohľadávok.“
+
+  **Počítanie opakovane predĺženej lehoty.** Podľa bodu 25 nemožno už uplynutú lehotu spätne predĺžiť. Pri každom predĺžení sa preto musí určiť koniec predchádzajúcej lehoty. V posudzovanej veci sa základná lehota skončila 11. mája 2023. Prvé predĺženie trvalo od 12. mája do 12. júna a druhé od 13. júna do 12. júla. Popretie z 11. júla bolo včasné. Ústavný súd sťažnosti nevyhovel (body 27 a 31).
+
+**Rozšírenie dôvodov popretia podľa staršej úpravy.** Správkyňa uznala istinu, pri úroku z omeškania namietla premlčanie a až na pojednávaní spochybnila postúpenie. Súdy založili zamietnutie práve na neplatnosti postúpenia bez presvedčivej odpovede na námietku rozšírenia dôvodov. Ústavný súd pri výklade § 32 v znení do 31. decembra 2011 odlíšil posúdenie dôvodov popretia od nového preskúmania celej pohľadávky (body 12.2 až 12.5).
+
+*Ústavný súd SR, nález zo dňa 11. 9. 2014, [II. ÚS 409/2013](https://www.ustavnysud.sk/docDownload/d1c46d43-1049-4fc6-8847-ba07e8a1a984).*
+
+**Včasnosť incidenčnej žaloby.** Pri aplikácii vtedajšieho ods. 9 súd vychádzal z doručenia oznámenia veriteľovi 3. apríla 2013. Osobné podanie žaloby 3. mája 2013 považoval za včasné. Pri skúmaní popretia rozlíšil jeho rozsah uvedený v zozname od jediného uplatneného dôvodu, premlčania.
+
+*Okresný súd Trenčín, rozsudok zo dňa 24. 6. 2015, [36Cbi/30/2013](https://obcan.justice.sk/content/public/item/be62201a-b907-4739-b446-926fb4ef982d), ECLI:SK:OSTN:2015:3113211371.12.*
+
+**Premlčanie a platnosť pôžičky.** Správca poprel pohľadávky iba pre premlčanie. Krajský súd preto nevidel dôvod čakať na výsledok iného sporu o platnosť zmluvy o pôžičke. Odkaz v bode 11 na ods. 4 piatu vetu zodpovedá staršiemu zneniu do konca roka 2011. Pravidlo o zistení nepopretej časti obsahoval v roku 2013 ods. 17 (body 11 a 12).
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 23. 8. 2016, [16CoKR/40/2015](https://obcan.justice.sk/content/public/item/fcbd60d5-9598-4ce2-b558-35a3c60e5bfa), ECLI:SK:KSTN:2016:3113211371.1.*
+
+**Dôvody uvedené správcom v lehote.** Popretie pre premlčanie určilo hranice sporu. Neskoršiu námietku neplatnosti pôžičky správca nemohol doplniť s odôvodnením, že mal na preskúmanie prihlášok málo času. Súd poukázal na možnosť žiadať predĺženie lehoty, ktorú správca podľa spisu nevyužil (body 37 až 41).
+
+*Najvyšší súd SR, uznesenie zo dňa 30. 1. 2017, [3Obdo/70/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=150087), ECLI:SK:NSSR:2017:3113211371.1.*
+
+**Zmena žaloby po popretí.** Veriteľ už viedol spor a do 30 dní od doručenia oznámenia o popretí žalobu zmenil. Krajský súd uznal podanie zo 7. februára 2020 za riadne uplatnenie práva podľa odseku 9. Napriek tomu potvrdil zamietnutie, pretože samotná prihláška prišla správcovi po lehote rozhodnej pre zabezpečenie (body 29, 39 až 41).
+
+*Krajský súd v Prešove, rozsudok zo dňa 28. 7. 2022, [6CoKR/6/2022](https://obcan.justice.sk/content/public/item/3e6c1ce3-c8ee-4357-a62a-40461b9d8e97), ECLI:SK:KSPO:2022:8119204757.2.*
+
+**Preskúmanie správcom a hranice sporu.** Podľa okresného súdu má správca preskúmať aj pohľadávku priznanú orgánom verejnej moci a pri zistení spornosti ju poprieť. Rozsah následného súdneho prieskumu však určujú dôvody uvedené v popieracom prejave. V tejto veci súd porovnal výkazy a zistil zhodu zabezpečených nedoplatkov (body 116, 125 a 126).
+
+*Okresný súd Prešov, rozsudok zo dňa 25. 6. 2019, [5Cbi/36/2018](https://obcan.justice.sk/content/public/item/95db57f7-512d-49c6-a9cb-d0519cd71d96), ECLI:SK:OSPO:2019:8118211976.6.*
+
+**Dokazovanie vyvolané obsahom popretia.** Ústavný súd zdôraznil, že veriteľka musela mať možnosť reagovať na dôvody popretia. Sám správca žiadal obmedziť prieskum na svoj prejav, ale súčasne predkladal aj námietky patriace do konania pred orgánom, ktorý vydal pôvodné rozhodnutie (bod 23).
+
+*Ústavný súd SR, uznesenie zo dňa 17. 8. 2022, [I. ÚS 444/2022](https://www.ustavnysud.sk/docDownload/718637bc-3681-44d1-b012-7e23706c3dbf).*
+
+**Popretie pohľadávok ďalších veriteľov.** Ústavný súd poukázal na viazanosť incidenčného súdu dôvodmi uvedenými v popieracom prejave. O žalobách dvoch veriteľov ešte nebolo právoplatne rozhodnuté. Dôvodnosť popretia preto ponechal na posúdenie mestskému súdu a v tomto štádiu do uznesenia krajského súdu nezasiahol (body 20 až 24).
+
+*Ústavný súd SR, uznesenie zo dňa 22. 10. 2026, [I. ÚS 588/2026](https://www.ustavnysud.sk/docDownload/97f6e142-d087-4962-a60b-bfa5d192a0dc).*
+
+**Príslušnosť pri popretí daňovej pohľadávky.** Pri žalobe z mája 2014 Najvyšší súd vychádzal z vtedajšieho odseku 13. Rozhodujúca bola právomoc orgánu rozhodnúť o pohľadávke, aj keby ju nevyužil. Incidenčnú žalobu preto mal prejednať súd príslušný na preskúmanie zákonnosti takého rozhodnutia. Pred posúdením zabezpečenia mal preveriť lehoty, popretie i okruh strán (body 38 až 40 a 53 až 55).
+
+*Najvyšší súd SR, uznesenie zo dňa 1. 8. 2018, [7Sžk/14/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=136012), ECLI:SK:NSSR:2018:8014200698.1.*
+
+**Popretie zabezpečenia iným veriteľom.** Po vrátení veci súd overil lehotu na popretie, použitie predpísaného tlačiva aj pripísanie kaucie. Oznámenie bolo doručené 28. apríla 2014 a žaloba proti popierajúcemu veriteľovi 26. mája 2014. Súd ju považoval za včasnú a skúmal uplatnenú námietku vlastníctva stavieb. Výrok I medzi zabezpečenými položkami neuvádza položku končiacu číslom /23, hoci ju bod 26 zahŕňa do opisu popretia (body 26 až 30).
+
+*Krajský súd v Prešove, rozsudok zo dňa 19. 12. 2019, [6S/45/2014](https://obcan.justice.sk/content/public/item/89cc2591-303d-4bb3-90f7-c41b39be0ee5), ECLI:SK:KSPO:2019:8014200698.8.*
+
+**Hranice incidenčného sporu.** Okresný súd v bodoch 36 až 40 skúmal, či obstáli dôvody, ktoré správca uviedol pri popretí pohľadávok z dvoch pôžičiek. Zameral sa na odovzdanie peňazí a konanie za úpadcu. Neskôr bola časť žaloby týkajúca sa príslušenstva vzatá späť, takže pôvodný výrok o výške pohľadávok nezostal v celom rozsahu zachovaný.
+
+*Okresný súd Prešov, rozsudok zo dňa 16. 10. 2018, [2Cbi/10/2017](https://obcan.justice.sk/content/public/item/39a0763b-1df3-4b4b-b238-e8b55669de1a), ECLI:SK:OSPO:2018:8117211578.5.*
 
 ### § 32a — Priznanie hlasovacích práv
 

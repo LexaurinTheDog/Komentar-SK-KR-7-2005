@@ -16,6 +16,8 @@
 
 > „Teda v prvom rade ide o subjektívny moment kedy sa o predlžení dlžník dozvedel a v druhom prípade ide o objektívny stav, kedy sa o predlžení mohol s odbornou starostlivosťou dozvedieť (keďže je povinný sledovať vývoj svojej finančnej situácie a stav svojho majetku a záväzkov). Pre beh 30-dňovej lehoty je podstatné ktorý moment nastal skôr.“
 
+**Ktorý okamih je rozhodujúci.** Pri znení viazanom na predlženie súd v bode 27 porovnal okamih, keď sa dlžník o predlžení skutočne dozvedel, s okamihom, keď ho už mohol zistiť pri odbornej starostlivosti. Rozhodoval skorší okamih. Určenie konkrétneho dátumu vychádzalo zo skutkových zistení, ktoré dovolací súd nemohol prehodnotiť. Dovolanie odmietol (bod 28).
+
 *Poznámka:* Rozhodnutie vychádza zo znenia, podľa ktorého sa povinnosť podať návrh viazala len na predlženie; aktuálne znenie § 11 ods. 2 ju viaže na úpadok.
 
 ## Citované v komentári

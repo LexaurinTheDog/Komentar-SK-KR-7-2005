@@ -18,6 +18,8 @@
 >
 > „To, že pre takéto incidenčné konanie ZKR v § 32 ods. 14 stanovuje čoho, akého určenia sa veriteľ popretej pohľadávky v žalobe „môže domáhať“, neznamená, že konajúci súd žalobe musí vyhovieť, a teda popretú pohľadávku určiť. Regulárnym výsledkom konania o incidenčnej žalobe o určenie pohľadávky môže byť aj jej zamietnutie.“
 
+**Duplicita a hranice sporu.** Dovolanie bolo odmietnuté pre neprípustnosť (bod 42). Ako doplňujúcu úvahu súd v bode 39 vysvetlil, že žaloba veriteľa proti správcovi o pohľadávke popretej pre duplicitu nemohla vyriešiť spor dvoch postupníkov o to, komu pohľadávka patrí. Veriteľ už zistenej pohľadávky nebol stranou tohto sporu. K účinkom uplynutia lehoty pozri aj [II. ÚS 13/2024](US-SR-II-US-13-2024.md).
+
 *Poznámka:* Rozhodnutie vychádza zo staršieho číslovania odsekov; obsah žaloby o určenie popretej pohľadávky dnes upravuje § 32 ods. 13.
 
 ## Citované v komentári

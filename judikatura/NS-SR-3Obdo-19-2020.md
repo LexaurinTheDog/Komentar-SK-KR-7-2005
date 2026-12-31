@@ -6,7 +6,7 @@
 | Spisová značka | 3Obdo/19/2020 |
 | ECLI | ECLI:SK:NSSR:2020:8117216266.1 |
 | Dátum rozhodnutia | 27. 5. 2020 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [nsud.sk](https://www.nsud.sk/data/att/9a9/512729.acf993.pdf) |
 | Znenie predpisu ku dňu rozhodnutia | [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2005/7/20200101.html#paragraf-124) |
 

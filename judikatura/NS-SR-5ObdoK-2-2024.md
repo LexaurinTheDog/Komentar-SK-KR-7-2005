@@ -22,6 +22,8 @@
 
 > „Dovolací súd zároveň uvádza, že nie každý právny úkon uskutočnený dlžníkom v čase, kedy je v úpadku alebo sa jeho úpadok predpokladá, má nevyhnutne za následok ukrátenie niektorej z pohľadávok veriteľa, pričom práve procesnou zodpovednosťou správcu je, aby ukrátenie niektorej z pohľadávok prihlásených do konkurzu preukázal.“
 
+**Vplyv protiplnenia na majetok úpadcu.** Za sporné úhrady dostal úpadca tovar zodpovedajúcej hodnoty. Podľa bodu 41 žalobca nepreukázal také zmenšenie majetku, ktoré by ukrátilo uspokojenie prihlásenej pohľadávky. V bode 42 súd dovolanie odmietol, pretože dovolací dôvod nebol vymedzený spôsobom potrebným na vecný prieskum.
+
 ## Citované v komentári
 
 - § 57 — Právo odporovať právnemu úkonu — [03-druha-cast-c.md](../03-druha-cast-c.md)

@@ -80,6 +80,14 @@ Odsek 4 zakotvuje tzv. zákaz preferenčného plnenia po vzniku úpadku (tzv. po
   > „K dovolacej námietke ohľadom nesprávnej aplikácie vyhlášky č. 643/2005 Z. z. dovolací súd (pre úplnosť) uvádza, že odvolací súd (rovnako ako súd prvej inštancie) posudzoval platobnú neschopnosť dlžníka v zmysle § 3 ods. 2 ZKR, pričom pri výklade zákonnej definície platobnej neschopnosti fyzickej osoby len podporne poukázal aj na definíciu platobnej neschopnosti obsiahnutej v § 1 vyhlášky č. 643/2005 Z. z. … so záverom, že podstatou definície platobnej neschopnosti nie je to, či je dlžník schopný záväzok uhradiť v splátkach, ale či disponuje dostatkom finančného majetku, ktorými by záväzok mohol uhradiť. … tento právny názor je aj v súlad s ustálenou rozhodovacou praxou dovolacieho súdu“
   *Poznámka:* Rozhodnutie posudzuje platobnú neschopnosť fyzickej osoby podľa skoršieho znenia § 3 ods. 2; aktuálne znenie § 3 ods. 2 upravuje platobnú neschopnosť právnickej osoby.
 
+**Úpadok pri započítaní pred vyhlásením konkurzu.** Krajský súd v bodoch 35 až 37 zisťoval platobnú schopnosť k 15. máju 2013. Zohľadnil splatné záväzky, výpoveď o opakovanom odvrátení konkurzu aj neskorší návrh dlžníka na povolenie reštrukturalizácie. Dospel k záveru, že platobná neschopnosť existovala už v čase započítania, hoci konkurz bol vyhlásený neskôr.
+
+*Krajský súd Košice, rozsudok zo dňa 29. 10. 2019, [2CoKR/26/2019](https://obcan.justice.sk/content/public/item/4ab9461d-ab20-4ea9-8160-be2068e81995), ECLI:SK:KSKE:2019:7116201365.5.*
+
+**Vymoženie jedného záväzku a platobná schopnosť.** Ústavný súd poukázal na podmienky domnienky platobnej schopnosti a na význam medzery krytia. Možnosť postupného vymoženia jedného záväzku ešte nepreukazuje platobnú schopnosť pri podaní návrhu. V posudzovanej veci súdy porovnali celkové záväzky s finančným majetkom a zistili nedostatočné krytie (body 27 až 29).
+
+*Ústavný súd SR, uznesenie zo dňa 22. 10. 2026, [I. ÚS 588/2026](https://www.ustavnysud.sk/docDownload/97f6e142-d087-4962-a60b-bfa5d192a0dc).*
+
 ### § 4 — Hroziaci úpadok
 
 > **§ 4**
@@ -193,6 +201,10 @@ Druhá veta má zásadný praktický význam – vymedzuje rozsah, v akom sa poh
   >
   > „So zreteľom na uvedené je dovolací súd toho názoru, že v danom prípade záložné právo, ktoré vzniklo na základe rozhodnutia podľa § 71 ods. 1 zákona č. 511/1992 Zb. v znení účinnom do 31. augusta 2007, je zabezpečovacím právom podľa § 8 zákona č. 7/2005 Z. z.“
 
+**Daňové záložné právo v konkurze.** Najvyšší súd zaradil záložné právo vzniknuté rozhodnutím správcu dane podľa § 81 daňového poriadku medzi zabezpečovacie práva podľa znenia účinného do konca roka 2014. O konkrétnom zabezpečení bolo potrebné po vrátení veci doplniť dokazovanie (body 37 a 54 až 58).
+
+*Najvyšší súd SR, uznesenie zo dňa 1. 8. 2018, [7Sžk/14/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=136012), ECLI:SK:NSSR:2018:8014200698.1.*
+
 ### § 9 — Spriaznená osoba
 
 > **§ 9**
@@ -234,6 +246,10 @@ Osobitná vyvrátiteľná domnienka v odseku 5 sa týka dlžníkov zapísaných 
 - *NS SR* [2Obdo/21/2019](https://www.nsud.sk/data/att/8fc/638920.27cbde.pdf) — 4. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Obdo-21-2019.md)
   > „Dovolací súd zdôrazňuje, že v prejednávanom prípade nebolo sporné, že žalobca bol v čase pred vyhlásením konkurzného konania členom predstavenstva úpadcu do 31.10.2012 a z Obchodného registra bol vymazaný dňa 04.06.2013. Je preto zrejmé, že podľa § 9 ods. 1 a ods. 3 ZoKR v spojení s § 95 ods. 2 a ods. 3 ZoKR, je žalobca spriaznenou osobou s úpadcom.“
   *Poznámka:* Rozhodnutie odkazuje na § 9 ods. 3 v znení účinnom v rozhodnom čase; v aktuálnom znení § 9 ods. 3 vymedzuje kvalifikovanú účasť.
+
+**Omyl v označení konateľa a spriaznenosť spoločností.** Najvyšší súd v bodoch 15.1 a 15.2 uznal výhradu voči údaju, že rovnaká osoba bola konateľom a spoločníkom oboch spoločností. Z inej časti rozsudku však vyplývalo, že konateľkou a spoločníčkou žalovaného bola manželka konateľa úpadcu. Chybný údaj preto v tomto prípade nezmenil záver o spriaznenosti.
+
+*NS SR, rozsudok zo dňa 25. 11. 2020, [3Obdo/31/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124936), ECLI:SK:NSSR:2020:7116201365.2.*
 
 ### § 10 — Bežné právne úkony
 
@@ -303,9 +319,19 @@ Odsek 4 vyvažuje pomerne silné oprávnenie veriteľa podať návrh zodpovednos
 
 - *NS SR* [4ObdoK/4/2023](https://obcan.justice.sk/content/public/item/63571892-99f8-42e8-8b38-f26bae3f4150) — 31. 10. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4ObdoK-4-2023.md)
   > „Teda v prvom rade ide o subjektívny moment kedy sa o predlžení dlžník dozvedel a v druhom prípade ide o objektívny stav, kedy sa o predlžení mohol s odbornou starostlivosťou dozvedieť (keďže je povinný sledovať vývoj svojej finančnej situácie a stav svojho majetku a záväzkov). Pre beh 30-dňovej lehoty je podstatné ktorý moment nastal skôr.“
+
+  **Ktorý okamih je rozhodujúci.** Pri znení viazanom na predlženie súd v bode 27 porovnal okamih, keď sa dlžník o predlžení skutočne dozvedel, s okamihom, keď ho už mohol zistiť pri odbornej starostlivosti. Rozhodoval skorší okamih. Určenie konkrétneho dátumu vychádzalo zo skutkových zistení, ktoré dovolací súd nemohol prehodnotiť. Dovolanie odmietol (bod 28).
   *Poznámka:* Rozhodnutie vychádza zo znenia, podľa ktorého sa povinnosť podať návrh viazala len na predlženie; aktuálne znenie § 11 ods. 2 ju viaže na úpadok.
 - *NS SR* [3ObdoK/5/2024](https://obcan.justice.sk/content/public/item/b1d95640-8cdc-4b8e-bdb3-05fa553d4c73) — 20. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3ObdoK-5-2024.md)
   > „Najvyšší súd dáva v tejto súvislosti do pozornosti, že otázka ustálenia konkrétneho momentu začiatku plynutia tridsať dňovej lehoty na podanie návrhu na vyhlásenie konkurzu podľa § 11 ods. 2 ZKR nie je otázkou právnou, ale skutkovou.“
+
+  **Právne kritérium a dokazovanie dátumu.** Odvolací súd použil kritérium odbornej starostlivosti. Žalobca s ním v skutočnosti súhlasil, spochybňoval však skutkový záver o začiatku lehoty. Dovolací súd preto nepreskúmaval, či tridsaťdňová lehota začala plynúť najneskôr 16. decembra 2015. Dovolanie odmietol (body 38 až 41).
+
+  **Časová pôsobnosť.** Pri porovnaní s [4ObdoK/4/2023](judikatura/NS-SR-4ObdoK-4-2023.md) treba odlíšiť spôsob zistenia rozhodného okamihu od stavu, ktorý povinnosť vyvoláva. Znenie § 11 ods. 2 účinné v decembri 2015 hovorilo o predlžení. Od 17. júla 2022 sa v odseku 2 pri právnickej osobe uvádza úpadok. Podľa § 3 ods. 1 zahŕňa aj platobnú neschopnosť.
+
+**Postavenie navrhujúceho veriteľa.** Ústavný súd zdôraznil potrebu skúmať legitimáciu navrhovateľa v každom štádiu konania. Nedostatok legitimácie vedie podľa súdu k zamietnutiu návrhu. Tu bola pohľadávka navrhovateľa priznaná právoplatným a vykonateľným rozsudkom (body 15 a 16).
+
+*Ústavný súd SR, uznesenie zo dňa 22. 10. 2026, [I. ÚS 588/2026](https://www.ustavnysud.sk/docDownload/97f6e142-d087-4962-a60b-bfa5d192a0dc).*
 
 ### § 11a — Zodpovednosť za škodu spôsobenú nepodaním návrhu na vyhlásenie konkurzu
 
@@ -374,6 +400,10 @@ Ustanovenie upravuje formálne a obsahové náležitosti návrhu na vyhlásenie 
 Odsek 3 zjednodušuje procesné postavenie veriteľa v osobitnom prípade, keď sa úpadok predpokladá zo zverejneného oznámenia podľa § 11 ods. 3 – v takom prípade odpadá povinnosť dokladovať vlastnú pohľadávku aj označovať ďalšieho veriteľa, keďže samotné zverejnenie oznámenia už zakladá dostatočný indikátor úpadku. Odsek 4 rieši osobitosti návrhu podávaného zahraničným veriteľom bez sídla či bydliska na Slovensku, ktorý musí ustanoviť domáceho zástupcu na doručovanie.
 
 Odseky 5 až 7 upravujú prílohy návrhu dlžníka, resp. likvidátora – zoznam majetku, záväzkov a spriaznených osôb, prípadne účtovné závierky a správu audítora. Osobitne pri návrhu likvidátora ustanoveného súdom zo zoznamu správcov zákon umožňuje odkázať na písomnosti už uložené v zbierke listín alebo registri účtovných závierok namiesto ich opätovného predkladania, a súčasne vyžaduje pripojenie správy o majetnosti alebo nemajetnosti spoločnosti, za ktorú likvidátorovi patrí odmena ako predbežnému správcovi – ustanovenie tak zjednodušuje administratívnu záťaž v situáciách, keď návrh podáva profesionálny správca vykonávajúci funkciu likvidátora.
+
+**Listiny priložené k návrhu.** Už pri overovaní predpokladov začatia konania smie súd skúmať, či z návrhu a jeho príloh vyplýva postavenie navrhovateľa ako veriteľa dlžníka. Pri neskoršom rozhodovaní o vyhlásení konkurzu musí vziať do úvahy aj vyjadrenie a dôkazy dlžníka (body 13 a 14).
+
+*Ústavný súd SR, uznesenie zo dňa 22. 10. 2026, [I. ÚS 588/2026](https://www.ustavnysud.sk/docDownload/97f6e142-d087-4962-a60b-bfa5d192a0dc).*
 
 ### § 13 — Preddavok
 
@@ -559,6 +589,10 @@ Zákon uprednostňuje rýchlejšie rozhodnutie bez pojednávania, ak s tým dlž
 Odsek 2 upravuje okruh oprávnených na podanie odvolania odstupňovane podľa typu rozhodnutia a povahy konkurzu (hlavné alebo vedľajšie insolvenčné konanie v cezhraničnom kontexte) – proti rozhodnutiu, ktorým sa konanie končí, môže odvolanie podať ktorýkoľvek účastník, proti vyhláseniu konkurzu len dlžník, resp. pri hlavnom insolvenčnom konaní ktorýkoľvek veriteľ dlžníka, pri vedľajšom insolvenčnom konaní správca z hlavného konania. Odsek 3 stanovuje zrýchlené odvolacie konanie (45 dní, bez pojednávania, viazanosť skutkovým stavom ku dňu rozhodnutia prvostupňového súdu) a fikciu opätovného začatia konania pri zrušení a vrátení veci.
 
 Osobitne významný je odsek 4, ktorý zavádza tzv. malý konkurz ako procesnú alternatívu k štandardnému konkurzu na návrh veriteľa v prípadoch, keď sú splnené kvalifikačné predpoklady (riadne doložená pohľadávka, splnenie ďalších podmienok podľa § 106c ods. 1) a súčasne nie je zložený preddavok na úhradu nákladov konkurzu podľa § 20 ods. 2. V takom prípade sa neustanovuje predbežný správca a konkurz sa vyhlasuje rovno ako malý konkurz podľa osobitnej desiatej hlavy, pričom prípadný zložený preddavok slúži ako záloha na činnosť správcu v tomto zjednodušenom režime – ide o procesnú úsporu pre menej majetné, resp. jednoduchšie prípady úpadku.
+
+**Spornosť záväzkov a legitimácia.** Podľa Ústavného súdu sa príkaz neprihliadať na záväzky, ktorých spornosť dlžník osvedčil, uplatní aj pri skúmaní postavenia navrhujúceho veriteľa. Jeho judikovanú pohľadávku súd posudzoval oddelene od pohľadávok iných veriteľov popretých správcom (body 14 až 24).
+
+*Ústavný súd SR, uznesenie zo dňa 22. 10. 2026, [I. ÚS 588/2026](https://www.ustavnysud.sk/docDownload/97f6e142-d087-4962-a60b-bfa5d192a0dc).*
 
 ### § 20 — Zastavenie konkurzného konania pre nedostatok majetku
 

@@ -48,6 +48,10 @@ Odsek 4 zmierňuje tvrdosť odseku 3 v prospech dobromyseľného nadobúdateľa 
 
 Odsek 5 naopak zavádza opačnú výnimku v prospech veriteľov poskytujúcich úpadcovi tzv. nový úver — teda financovanie počas prebiehajúceho konkurzného (respektíve reštrukturalizačného, resp. sanačného) procesu. Tieto pohľadávky sa uspokojujú pred „bežnými" nezabezpečenými pohľadávkami podľa odseku 1, čo má motivovať veriteľov poskytovať dlžníkovi likviditu potrebnú na udržanie prevádzky alebo úspešné speňaženie majetku. Medzi viacerými veriteľmi nového úveru platí pomerné uspokojenie, pokiaľ sa nedohodnú inak a túto dohodu neuložia do zbierky listín — publicita dohody v zbierke listín je podmienkou jej záväznosti voči ostatným účastníkom konkurzu.
 
+**Poradie ako kritérium zvýhodnenia.** V bodoch 24.1 až 26 Najvyšší súd porovnal úplné uspokojenie dosiahnuté započítaním s postavením žalovaného v konkurze. Ako spriaznenému veriteľovi by sa mu pohľadávka uspokojovala ako podriadená až po úplnom uspokojení ostatných nezabezpečených pohľadávok.
+
+*NS SR, rozsudok zo dňa 25. 11. 2020, [3Obdo/31/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124936), ECLI:SK:NSSR:2020:7116201365.2.*
+
 ### § 96 — Rozvrh
 
 > **§ 96**
@@ -223,6 +227,8 @@ Odsek 6 ukladá správcovi administratívnu povinnosť uzavrieť účtovníctvo 
   > „Povinnosti, ktoré zaťažovali osobitný procesný subjekt - správcu podstaty určitého úpadcu, totiž nemožno chápať ako povinnosti, ktoré by zaťažovali priamo žalobkyňu ako fyzickú osobu.“
   *Poznámka:* Rozhodnutie odkazuje na § 102 ods. 4 v staršom znení; zánik funkcie správcu upravuje v aktuálnom znení § 102 ods. 5.
 
+<a name="judex-103"></a>
+
 ### § 103
 
 > **§ 103**
@@ -236,6 +242,12 @@ Odsek 6 ukladá správcovi administratívnu povinnosť uzavrieť účtovníctvo 
 Toto ustanovenie (nadväzujúce na § 102, avšak bez vlastného marginálneho nadpisu v texte zákona) rieši osobitný, procesne odlišný dôvod zániku konkurzu — nie rozhodnutím konkurzného súdu o zrušení, ale zásahom odvolacieho súdu, ktorý zruší alebo zmení prvostupňové rozhodnutie o vyhlásení konkurzu (napríklad z dôvodu, že vyhlásenie bolo procesne alebo vecne nesprávne). Právne účinky sú obdobné ako pri „riadnom" zrušení podľa § 102 ods. 5 — zánik účinkov konkurzu a funkcií správcu a veriteľského výboru — s doplnením odkazu aj na § 28 ods. 4, ktorý sa viaže práve k počiatočnej fáze konania.
 
 Osobitosťou je pravidlo o nákladoch v odseku 2: keďže v tomto prípade ide fakticky o „zrušenie" konkurzu, ktorý sa spätne ukázal ako neopodstatnene vyhlásený, odmenu správcu neznáša podstata dlžníka (tá by mohla byť neopodstatnene poškodená konkurzom, ktorý nemal byť vôbec vyhlásený), ale ten, kto podal návrh na vyhlásenie konkurzu — čo funguje ako určitá sankcia či prevzatie rizika navrhovateľom za dôvodnosť jeho návrhu.
+
+**Ak odvolací súd nerozhodne o odmene správcu.** Krajský súd po odvolaní úpadcu zrušil uznesenie o vyhlásení konkurzu. V odôvodnení uviedol, že nemal návrh správcu ani zápisnicu o prvej schôdzi veriteľov, a vychádzal z § 43 ods. 1. Správca namietal, že o odmene mal súd rozhodnúť podľa § 103 ods. 2. Podstatné bolo, že vo výroku chýbalo rozhodnutie o odmene.
+
+Ústavný súd nerozhodol, či správcovi patrí odmena. Správca mohol najprv žiadať doplnenie uznesenia o výrok, ktorým mu súd odmenu prizná alebo neprizná. Keďže tak neurobil, ústavný súd jeho sťažnosť odmietol pre nevyčerpanie prostriedku nápravy. K postupu pozri [§ 196](11-siedma-az-deviata-cast.md#judex-196).
+
+*ÚS SR, uznesenie z 27. februára 2025, [III. ÚS 133/2025-10](https://www.ustavnysud.sk/docDownload/94a6726d-c25f-4802-99fa-838558de2990), ECLI:SK:USSR:2025:3.US.133.2025.1, body 2 až 6.*
 
 ### § 104 — Smrť dlžníka
 
