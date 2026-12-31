@@ -154,6 +154,10 @@ Odsek 2 upravuje osobitný režim pre neprihlásenú zabezpečenú pohľadávku 
 - *NS SR* [1Obdo/15/2020](https://obcan.justice.sk/content/public/item/3de4737a-9ad1-4e50-b6cd-5100241ec239) — 24. 3. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Obdo-15-2020.md)
   > „Z vyjadrenia správkyne a z pripojených dokladov mal dovolací súd osvedčené, že dôvodom, pre ktorý si žalobkyňa svoju pohľadávku doposiaľ neprihlásila, nie je tá skutočnosť, že nebola správkyňou písomne upovedomená o vyhlásení konkurzu na majetok žalovanej podľa § 167l ods. 4 ZKR. Pohľadávka žalobkyne voči žalovanej preto nie je pohľadávkou nedotknutou oddlžením v zmysle ustanovenia § 166c ods. 1 písm. a/ ZKR.“
 
+**Náhrada škody z podvodu v úvahe dovolacieho súdu.** Najvyšší súd vychádzal zo zistenia, že povolené oddlženie malo podľa spisu účinky len v cudzine. Až pre prípad účinkov aj na Slovensku poukázal na ochranu pohľadávky zo škody spôsobenej úmyselným konaním podľa odseku 1 písm. d). V tejto modelovej situácii odlíšil povahu pohľadávky od možnosti postihnúť konkrétny majetok dlžníka.
+
+*NS SR, uznesenie zo dňa 4. 11. 2020, [3Tdo/42/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123361), ECLI:SK:NSSR:2020:8316010274.1.*
+
 ### § 166d — Nepostihnuteľná hodnota obydlia dlžníka
 
 > **§ 166d**

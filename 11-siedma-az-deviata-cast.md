@@ -6,6 +6,8 @@
 
 ## Siedma časť — Procesné ustanovenia
 
+<a name="judex-196"></a>
+
 ### § 196 — Použitie Civilného sporového poriadku
 
 > **§ 196**
@@ -24,6 +26,10 @@ Subsidiarita CSP sa uplatňuje na všetky fázy – od podania návrhu na začat
 
 - *NS SR* [4ObdoK/2/2024](https://obcan.justice.sk/content/public/item/60279656-ac1f-48e3-a490-b65405d2704b) — 20. 2. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4ObdoK-2-2024.md)
   > „Konkurzné konanie, reštrukturalizačné konanie, ako aj konanie o oddlžení sú riadnymi súdnymi konaniami, v ktorých sa postupuje podľa pravidiel Civilného sporového poriadku alebo Civilného mimosporového poriadku. Použitie týchto pravidiel nie je však bezvýhradné a mechanické. Pri riešení úpadku dlžníka je základným právnym predpisom upravujúcim postup (vrátane procesného postupu súdov) zákon č. 7/2005 Z. z. o konkurze a reštrukturalizácii“
+
+**Doplnenie uznesenia v konkurze.** V spore o [odmenu správcu po zrušení konkurzu](05-druha-cast-e.md#judex-103) ústavný súd vysvetlil dva kroky. Podľa § 196 sa v konkurznom konaní primerane použije Civilný sporový poriadok. Jeho § 234 ods. 2 umožňuje na uznesenie primerane použiť ustanovenia o rozsudku. Správca tak mohol podľa § 225 ods. 1 Civilného sporového poriadku navrhnúť doplnenie chýbajúceho výroku, hoci krajský súd v odôvodnení uviedol, prečo o odmene nerozhodoval.
+
+*ÚS SR, uznesenie z 27. februára 2025, [III. ÚS 133/2025-10](https://www.ustavnysud.sk/docDownload/94a6726d-c25f-4802-99fa-838558de2990), ECLI:SK:USSR:2025:3.US.133.2025.1, body 5 a 6.*
 
 ### § 196a — Príslušnosť
 
@@ -117,6 +123,24 @@ Kľúčovým pojmom je „autorizácia“ podania (odsek 2) – nahrádza klasic
 
 Odsek 4 predstavuje poistku pre prípad technického zlyhania portálu, ktoré podávajúca osoba nezavinila – lehota sa považuje za zachovanú, ak sa písomnosť doručí najneskôr do troch pracovných dní po jej uplynutí. Táto úprava chráni účastníkov pred stratou práv v dôsledku výpadkov systému, ktoré sú mimo ich kontroly, zároveň však vyžaduje aktívny postup (doručenie náhradným spôsobom) v pomerne krátkej dodatočnej lehote.
 
+<a name="jud-sk-197a-us-18666"></a>
+
+**Oneskorené doručenie pre chybu portálu.** Lehota sa skončila 15. júla 2019. Prihláška sa dostala do schránky správcu až 16. júla. Podľa stanoviska kontaktného centra citovaného v bode 43 by bez chyby pri spracovaní na portáli bola doručená ešte 15. júla. Ústavný súd preto považoval včasné doručenie za preukázané. Vyslovil porušenie práv veriteľky, ale po zrušení reštrukturalizačného konania a vyhlásení konkurzu napadnuté uznesenie nezrušil. Nález posudzoval vtedajšiu úpravu. Odsek 4 v znení účinnom od 1. októbra 2025 výslovne upravuje podmienky zachovania lehoty pri preukázanej nemožnosti doručenia cez špecializovaný portál.
+
+*ÚS SR, nález [IV. ÚS 25/2020](https://www.ustavnysud.sk/docDownload/1a2d7a0c-48ad-4344-94bb-c0306a337d99) zo dňa 1. apríla 2020, ECLI:SK:USSR:2020:4.US.25.2020.2, výroky 1 a 3 a body 38 až 47.* · [Karta rozhodnutia](judikatura/US-SR-IV-US-25-2020.md)
+
+**Elektronické podanie správcovi.** Pri aplikácii odsekov 1 a 4 v znení rozhodnom v roku 2019 Ústavný súd zdôraznil oprávnenie veriteľky využiť elektronické služby portálu. Následky nedostatkov formulára vytvoreného portálom na ňu nebolo možné preniesť. Nález sa zaoberal formou prihlášky a neurčil okamih jej doručenia (body 28 až 34).
+
+*Ústavný súd SR, nález zo dňa 22. 10. 2019, [II. ÚS 100/2019](https://www.ustavnysud.sk/docDownload/c1bbe8f4-3293-4e80-8e9b-73831c173969).*
+
+**Preverenie technickej prekážky.** Odvolací súd si vyžiadal údaje prevádzkovateľa portálu. Výpadok prihlasovania sa skončil o 15:15 a prihláška bola odoslaná až po 16. hodine. Podľa doplnenia prevádzkovateľa výpadok doručenie neovplyvnil. Súd preto vychádzal z doručenia až nasledujúci deň (body 35 až 39).
+
+*Krajský súd v Prešove, rozsudok zo dňa 28. 7. 2022, [6CoKR/6/2022](https://obcan.justice.sk/content/public/item/3e6c1ce3-c8ee-4357-a62a-40461b9d8e97), ECLI:SK:KSPO:2022:8119204757.2.*
+
+**Otázka pre dovolací súd.** Ústavný súd označil za rozhodujúcu otázku, či nezvyčajne dlhé elektronické doručovanie môže byť chybou mimo sféry podávateľa podľa odseku 3. Považoval ju za dosiaľ nevyriešenú dovolacím súdom. Pre nevyužitie dovolania sťažnosť odmietol, takže sám nerozhodol o zachovaní lehoty (body 31 až 38).
+
+*Ústavný súd SR, uznesenie zo dňa 27. 4. 2023, [III. ÚS 688/2022](https://www.ustavnysud.sk/docDownload/e6f18a64-570a-410f-ac09-0953aff31070).*
+
 ### § 198 — Rozhodovanie súdu
 
 > **§ 198**
@@ -143,6 +167,10 @@ Odsek 4 rieši osobitnú situáciu rozhodnutí o hlasovacích a ďalších práv
   > „Nakoľko zákon o konkurze a reštrukturalizácii ako osobitný predpis vylučuje prípustnosť dovolania proti rozhodnutiu vydanému v konkurznom konaní, nemôže sa účastník konkurzného konania, domáhať prípustnosti dovolania podľa ustanovení § 419 a nasl. Civilného sporového poriadku upravujúcich dovolanie (rovnako viď aj uznesenie najvyššieho súdu z 29. marca 2017, sp. zn. 3Obdo/76/2016).“
   >
   > „Pre úplnosť dovolací súd dodáva, že podľa Ústavného súdu SR, je dovolanie prípustné za okolnosti, kedy nebolo konkurzné konanie vyhlásené, čo však nie je tento prejednávaný prípad, kedy k vyhláseniu konkurzu došlo.“
+
+**Incidenčný spor o popretú pohľadávku.** Vylúčenie dovolania proti uzneseniam vydaným v konaní podľa zákona o konkurze a reštrukturalizácii Ústavný súd nevzťahoval na spor o určenie popretej pohľadávky. Úprava popretia aj práva podať žalobu v tomto zákone sama osebe nemenila povahu incidenčného sporu (bod 34).
+
+*Ústavný súd SR, uznesenie zo dňa 27. 4. 2023, [III. ÚS 688/2022](https://www.ustavnysud.sk/docDownload/e6f18a64-570a-410f-ac09-0953aff31070).*
 
 ### § 199 — Doručovanie a zverejňovanie súdnych rozhodnutí a iných písomností
 
@@ -247,6 +275,10 @@ Prvé dva odseky formulujú štandardné pravidlá počítania lehôt zhodné so
 Zásadnú osobitosť prináša odsek 3, ktorý pre insolvenčné konania opúšťa bežné civilnoprocesné pravidlo, podľa ktorého na zachovanie lehoty stačí podanie odovzdať na poštovú prepravu alebo orgánu, ktorý má povinnosť ho doručiť, v posledný deň lehoty. V konaniach podľa KR sa naopak vyžaduje, aby podanie bolo skutočne doručené adresátovi (súdu alebo správcovi) najneskôr v posledný deň lehoty – rozhodujúci je teda okamih doručenia, nie odoslania. Toto prísnejšie pravidlo má logickú súvislosť s elektronickým doručovaním cez špecializovaný portál podľa § 197a, kde je okamih doručenia jednoznačne technicky zaznamenaný.
 
 Zákon z tohto prísnejšieho pravidla vytvára výnimku pre lehotu na podanie odvolania, pri ktorej platí bežný „odosielací“ režim – táto diferenciácia zohľadňuje, že pri odvolaní ide o zásadný opravný prostriedok, pri ktorom by prísne doručovacie pravidlo mohlo neprimerane skracovať reálny priestor na jeho podanie.
+
+**Odoslanie správcovi v posledný deň.** Krajský súd podľa odseku 3 odlíšil lehotu na podanie odvolania od základnej lehoty na prihlásenie pohľadávky. Pri posúdení zabezpečenia vyžadoval doručenie správcovi najneskôr v posledný deň. Samotné odoslanie správy cez portál v tento deň podľa neho nestačilo (body 36, 37 a 39).
+
+*Krajský súd v Prešove, rozsudok zo dňa 28. 7. 2022, [6CoKR/6/2022](https://obcan.justice.sk/content/public/item/3e6c1ce3-c8ee-4357-a62a-40461b9d8e97), ECLI:SK:KSPO:2022:8119204757.2.*
 
 ## Ôsma časť — Insolvenčný register
 
@@ -362,6 +394,10 @@ Odsek 4 definuje rozhodný okamih pre určenie výšky životného minima použ�
 
 - *NS SR* [5Obo/1/2021](https://www.nsud.sk/data/att/857/501686.a86dd8.pdf) — 24. 6. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obo-1-2021.md)
   > „Ako najvyšší súd už uviedol, v danom prípade sa konkurzné konanie spravuje zákonom č. 328/1991 Zb. o konkurze a vyrovnaní v znení účinnom ku dňu podania návrhu na vyhlásenie konkurzu, ktorý bol vyhlásený uznesením konkurzného súdu zo dňa 27.10.2000“
+
+**Starší konkurz a procesný režim sporu so správcom.** V bodoch 39 až 44 najvyšší súd vychádzal z toho, že konkurz bol vyhlásený za účinnosti zákona č. 328/1991 Zb. Pri posudzovaní príslušnosti v spore proti bývalému správcovi zohľadnil popri prechodných pravidlách konkurzného práva aj § 470 Civilného sporového poriadku. Spor prejednal súd, na ktorom prebiehal konkurz.
+
+*NS SR, rozsudok zo dňa 27. 3. 2019, [4Obo/4/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=85074), ECLI:SK:NSSR:2019:6013201783.1.*
 
 ### § 206a
 

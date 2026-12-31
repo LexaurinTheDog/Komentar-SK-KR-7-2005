@@ -200,6 +200,10 @@ Odsek 2 vymedzuje kritériá, podľa ktorých môže správca schváliť právny
   >
   > „Vzhľadom na to nejde o pohľadávku, ktorá sa uplatňuje v reštrukturalizácii prihláškou a nevzťahuje sa na ňu ani účinok začatia reštrukturalizačného konania vyplývajúci z § 114 ods. 1 písm. f/ zákona č. 7/2005 Z. z.“
 
+**Zákaz započítania a rozsah súdneho prieskumu.** Pri nedoplatku z ročného zúčtovania kasačný súd v bode 21 vylúčil použitie ods. 1 písm. f) vzhľadom na čas vzniku povinnosti. V bode 23 oddelil túto otázku od zákonnosti samotného oznámenia o kompenzácii. Reklamáciu proti nemu daňový subjekt podal oneskorene a oznámenie mohlo byť predmetom osobitného súdneho prieskumu.
+
+*NS SR, rozsudok zo dňa 28. 4. 2021, [8Sžfk/50/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=172732), ECLI:SK:NSSR:2021:1014200597.4.*
+
 ### § 115 — Späťvzatie návrhu
 
 > **§ 115**
@@ -339,6 +343,14 @@ Odsek 3 vylučuje z kategórie prednostných pohľadávok regresné nároky ruč
   >
   > „Vychádzajúc z vyššie uvedeného potom považoval najvyšší správny súd za správny záver krajského súdu, ktorý konštatoval, že „Žalovaný teda vec nesprávne právne posúdil, na základe čoho potom nerešpektoval ustanovenie § 120 ods. 1, prvá veta ZKR a napriek tomu, že toto ustanovenie mu bránilo uplatňovať pohľadávku, ktorá vznikla pred začatím reštrukturalizácie a nebola v reštrukturalizačnom konaní uplatnená prihláškou, tak urobil až napadnutým rozhodnutím.“.“
 
+**DPH za mesiac, počas ktorého sa začalo reštrukturalizačné konanie.** Kasačný súd v bodoch 35 až 45 odmietol rozdeliť august 2009 na dve zdaňovacie obdobia. Pre účely reštrukturalizácie posúdil nedoplatok na priznanej a včas nezaplatenej DPH ako pohľadávku vzniknutú 26. septembra 2009. Keďže konanie sa začalo už v auguste, správca dane ju nemusel prihlásiť. Predmetom súdneho prieskumu bol sankčný úrok.
+
+*NS SR, rozsudok zo dňa 25. 8. 2020, [10Sžfk/61/2018](https://obcan.justice.sk/content/public/item/2236b37e-ff04-4d59-8165-6bca0ab8b44b), ECLI:SK:NSSR:2020:1014200598.1.*
+
+**Prihlásenie dosiaľ nevyrubeného úroku.** Veľký senát pri úroku z omeškania s daňou z motorových vozidiel skúmal, či správca dane vedel pohľadávku vyčísliť pred jej vyrubením. Výška dane, deň splatnosti a trvanie omeškania to umožňovali. Predreštrukturalizačnú časť úroku preto mal správca dane prihlásiť aj bez rozhodnutia o vyrubení. Neskoršie vyrubenie samo osebe neposúva vznik pohľadávky.
+
+*NS SR, rozsudok zo dňa 27. 1. 2021, [1Vs/3/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124540), ECLI:SK:NSSR:2021:2018200037.1.*
+
 ### § 121 — Prihlasovanie pohľadávok
 
 > **§ 121**
@@ -357,6 +369,10 @@ Následok nedodržania lehoty alebo predpísanej formy je rovnako prísny ako pr
 
 - *NS SR* [1Sžfk/23/2018](https://obcan.justice.sk/content/public/item/58e9f9ff-1693-43cb-a08e-7551ad6f4d63) — 21. 1. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžfk-23-2018.md)
   > „Vyššie uvedená publicita právne relevantných úkonov počas procesu reštrukturalizácie, resp. reštrukturalizačného konania má aktivizovať veriteľov dlžníka, aby sa zapojili do procesu inventarizácie majetku dlžníka s tým, že v zmysle § 121 zák. č. 7/2005 Z.z. prihlasujú svoje pohľadávky v stanovenej lehote pod hrozbou, že po uplynutí lehoty sa na nich neprihliada.“
+
+**Námietka, že veriteľ o pohľadávke v prihlasovacej lehote nevedel.** Najvyšší súd zrušil rozsudok krajského súdu, pretože súd nevysvetlil, ako sa vyrovnal s tvrdením správcu dane o nevedomosti o pohľadávke v rozhodnom čase. Túto okolnosť považoval za významnú pre posúdenie možnosti včasného prihlásenia. Vec vrátil na ďalšie konanie bez toho, aby uznal výnimku z lehoty.
+
+*NS SR, uznesenie zo dňa 28. 2. 2018, [8Sžf/35/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=139936), ECLI:SK:NSSR:2018:1014200597.1.*
 
 ### § 122 — Náležitosti prihlášky
 
@@ -381,6 +397,12 @@ Odsek 3 dáva správcovi procesný nástroj na riešenie pochybností o prípust
 - *NS SR* [3Obdo/19/2020](https://www.nsud.sk/data/att/9a9/512729.acf993.pdf) — 27. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-19-2020.md)
   > „Avšak v situácii, kedy sa na časť prihlásenej pohľadávky neprihliada (t. j. keď táto časť nepodliehala popieraciemu prejavu správcu), sa veriteľ nemôže incidenčnou žalobou domáhať určenia pohľadávky, prípadne jej časti, na ktorú sa neprihliada podľa ustanovenia § 30 ods. 1 ZKR v prípade konkurzu, resp. podľa § 122 ods. 4 ZKR v prípade reštrukturalizácie, keďže v danom rozsahu správca pohľadávku nepopieral.“
   *Poznámka:* Rozhodnutie odkazuje na § 122 ods. 4 v staršom znení; podľa aktuálneho znenia sa v reštrukturalizácii § 30 použije rovnako (§ 122 ods. 2).
+
+<a name="jud-sk-122-us-18706"></a>
+
+**Formulár poskytnutý portálom.** V reštrukturalizácii v roku 2019 zahraničné veriteľky riadne vyplnili a autorizovali elektronický formulár vytvorený portálom a doručili ho správcovi. Pri primeranom použití vtedajšieho § 29 ods. 1 nestačila odlišnosť vzhľadu formulára od vzoru tlačiva na to, aby súd na prihlášky neprihliadol. Ústavný súd vyslovil porušenie práv veriteliek. Napadnuté výroky nezrušil, keďže reštrukturalizačné konanie už bolo zrušené a na majetok dlžníka bol vyhlásený konkurz.
+
+*ÚS SR, nález [IV. ÚS 141/2019](https://www.ustavnysud.sk/docDownload/13f96c43-622f-4dca-80f9-177a8b64ffa3) zo dňa 16. apríla 2020, ECLI:SK:USSR:2020:4.US.141.2019.1, výroky 1 až 3 a 6 a body 44 až 51.* · [Karta rozhodnutia](judikatura/US-SR-IV-US-141-2019.md)
 
 ### § 123 — Zoznam pohľadávok
 
@@ -430,7 +452,7 @@ Systém ochrany veriteľa popretej pohľadávky spočíva v žalobe o určenie p
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [3Obdo/19/2020](https://www.nsud.sk/data/att/9a9/512729.acf993.pdf) — 27. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-19-2020.md)
+- *NS SR* [3Obdo/19/2020](https://www.nsud.sk/data/att/9a9/512729.acf993.pdf) — 27. 5. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-19-2020.md)
   > „Uvedené tak znamená, že súd v incidenčnom spore nepreskúmava prihlášku v celom rozsahu tak, ako bola prihlásená, ale pre rozsah preskúmavania súdu je určujúci popierací prejav správcu, a len v tomto rozsahu je popretý veriteľ oprávnený domáhať sa určenia popretej pohľadávky. Tomuto konštatovaniu zodpovedá aj znenie ustanovenia § 124 ods. 4 ZKR, a ani záver predmetného ustanovenia v časti za bodkočiarkou - „v žalobe sa veriteľ môže domáhať najviac toho, čo uviedol v prihláške“ - nemožno vykladať tak, že veriteľ sa môže domáhať žalobou určenia pohľadávky v celom rozsahu, ako uviedol v prihláške. Z predmetného ustanovenia vyplýva len to, že sa nemôže domáhať napr. určenia vyššej sumy, ako uviedol v prihláške, prípadne určenia zabezpečovacieho práva, ktoré nebolo v prihláške uplatnené vôbec.“
 
 ### § 125 — Priznanie hlasovacích práv
@@ -749,6 +771,10 @@ Odsek 2 vylučuje z plánu dve kategórie nárokov – pohľadávky z bezodplatn
 
 - *NSS SR* [5Sžfk/44/2020](https://obcan.justice.sk/content/public/item/30a0b489-0913-43f4-8f71-10e9087fc1f8) — 30. 3. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Sžfk-44-2020.md)
   > „K otázke zákonnosti vyrubenia úroku z omeškania za trvanie omeškania po dni začatia reštrukturalizačného konania voči žalobcovi môže veľký senát len poukázať na ustanovenie § 156 ods. 2 piata až siedma veta daňového poriadku, ktoré umožňuje správcovi dane vyrubiť úrok z omeškania voči daňovému dlžníkovi v reštrukturalizácii len za dobu do začatia reštrukturalizačného konania. Za obdobie trvania omeškania so zaplatením predreštrukturalizačných pohľadávok po rozhodujúcom dni už správcovi dane úroky z omeškania nepatria. Tie sa v zmysle § 138 ods. 2 ZKR do reštrukturalizačného plánu nezahŕňajú a po potvrdení plánu súdom sa považujú v celom rozsahu za odpustené.“
+
+**Príslušenstvo za ďalšie trvanie omeškania.** V bode 37 veľký senát rozlíšil úrok, ktorý mal správca dane prihlásiť, a úrok za ďalšie trvanie omeškania s predreštrukturalizačnou pohľadávkou. Pri druhej časti spojil vylúčenie z plánu podľa ods. 2 s obmedzením doby, za ktorú mohol správca dane úrok vyrubiť podľa § 156 ods. 2 daňového poriadku.
+
+*NS SR, rozsudok zo dňa 27. 1. 2021, [1Vs/3/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124540), ECLI:SK:NSSR:2021:2018200037.1.*
 
 ### § 139 — Zmeny pohľadávok v záväznej časti plánu
 

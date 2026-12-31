@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [7/2005 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2005/7/)
 
-Vyťažených bolo 84 judikatúrnych téz z 66 miestnych rozhodnutí.
+Prehľad obsahuje 86 odkazov na 68 rozhodnutí pri 61 ustanoveniach. Jedno rozhodnutie môže byť uvedené pri viacerých ustanoveniach a jeden odkaz môže obsahovať viac citovaných pasáží.
 
 ## Prehľad podľa ustanovení
 
@@ -67,13 +67,18 @@ Vyťažených bolo 84 judikatúrnych téz z 66 miestnych rozhodnutí.
 
 ### [§ 56 — Pracovnoprávne vzťahy](03-druha-cast-c.md)
 
-- *NS SR* [3Obdo/9/2017](judikatura/NS-SR-3Obdo-9-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/71cbb430-72f4-4f03-8746-15d8306c69bd)) — 27. 9. 2017, rozsudok, citovaná pasáž
+- *NS SR* [3Obdo/9/2017](judikatura/NS-SR-3Obdo-9-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/71cbb430-72f4-4f03-8746-15d8306c69bd)) — 27. 9. 2017, uznesenie, citovaná pasáž
   > „Rozhodnutie žalovaného správcu ako zamestnávateľa (§ 56 ZKR) vo vzťahu k zamestnancom úpadcu, že im po vyhlásení konkurzu neprideľuje prácu, predstavuje prekážku v práci na strane zamestnávateľa v zmysle Zákonníka práce, ktorá nemá vplyv na trvanie pracovného pomeru zamestnancov úpadcu a ani na jeho povinnosť platiť poistné na sociálne poistenie za zamestnancov úpadcu. Rovnako nie je možné uvedenú prekážku v práci na strane zamestnávateľa stotožňovať s tým, že nedochádza k prevádzkovaniu podniku počas konkurzu.“
 
 ### [§ 63 — Následky neúčinných právnych úkonov](03-druha-cast-c.md)
 
 - *NS SR* [2Cdo/147/2015](judikatura/NS-SR-2Cdo-147-2015.md) ([plný text](https://www.nsud.sk/data/att/ac5/602708.a62b0d.pdf)) — 31. 3. 2016, uznesenie, citovaná pasáž
   > „Ten kto od dlžníka nadobudne vlastníctvo k veci, právu alebo majetkovej hodnote, nestráca ho ani v prípade, ak veriteľ právnemu úkonu dlžníka úspešne odporoval [viď tiež R (SR) 88/2001].“
+
+### [§ 74a — Zmluvná pokuta za nesplnenie povinnosti podľa § 11 ods. 2](04-druha-cast-d.md#jud-sk-53aa29691fb93811d1)
+
+- *OS BB* [5NcKR/7/2020](judikatura/OS-BB-5NcKR-7-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/30aff6e0-a370-4ad3-bb3c-ee9c860f7c48)) — 18. 1. 2023, rozhodnutie, citovaná pasáž
+  > „K otázke moderácie zmluvnej pokuty, súd uvádza, že napriek životnej situácii žalovaných, najmä ich nepriaznivých majetkových pomeroch vzhľadom na ich vek a výšku ich aktuálnych príjmov, ktoré súd ľudsky chápe, ustanovenie § 74a ods. 4 druhej vete explicitne vylučuje moderačné právo súdu vo vzťahu k výške zmluvnej pokuty a preto súd nemôže vyhovieť návrhu žalovaných na zníženie zmluvnej pokuty.“
 
 ### [§ 76 — Súpis majetku podstát](04-druha-cast-d.md)
 
@@ -164,8 +169,8 @@ Vyťažených bolo 84 judikatúrnych téz z 66 miestnych rozhodnutí.
 
 ### [§ 167e — Súdne konania](09-stvrta-cast-b.md)
 
-- *NS SR* [7Cdo/219/2019](judikatura/NS-SR-7Cdo-219-2019.md) ([plný text](https://www.nsud.sk/data/att/82a/507954.b4b18e.pdf)) — 28. 10. 2020, rozsudok, citovaná pasáž
-  > „Dovolací súd záverom poznamenáva, že ani následné zrušenie konkurzu … nemá vplyv na rozhodnutie konkurzného súdu o oddlžení žalovanej (bod 4), a teda ani na rozhodnutie dovolacieho súdu o zastavení konania. Takýto vplyv by mohlo mať napr. uznesenie konkurzného súdu o zastavení konania z dôvodu, že tu nie sú predpoklady pre vedenie konkurzu, súčasťou ktorého uznesenia je ex lege aj rozhodnutie o zrušení oddlženia (§ 167v ods. 3 ZKR); o takéto rozhodnutie konkurzného súdu v okolnostiach danej veci nešlo.“
+- *NS SR* [7Cdo/219/2019](judikatura/NS-SR-7Cdo-219-2019.md) ([plný text](https://www.nsud.sk/data/att/82a/507954.b4b18e.pdf)) — 28. 10. 2020, uznesenie, citovaná pasáž
+  > „Dovolací súd záverom poznamenáva, že ani následné zrušenie konkurzu - vydané v Obchodnom vestníku č. 201/2018 zo 17. októbra 2018 - nemá vplyv na rozhodnutie konkurzného súdu o oddlžení žalovanej (bod 4), a teda ani na rozhodnutie dovolacieho súdu o zastavení konania. Takýto vplyv by mohlo mať napr. uznesenie konkurzného súdu o zastavení konania z dôvodu, že tu nie sú predpoklady pre vedenie konkurzu, súčasťou ktorého uznesenia je ex lege aj rozhodnutie o zrušení oddlženia (§ 167v ods. 3 ZKR); o takéto rozhodnutie konkurzného súdu v okolnostiach danej veci nešlo.“
 - *NS SR* [3Obdo/35/2022](judikatura/NS-SR-3Obdo-35-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/7e841d2f-8bf7-42f6-837b-894422af21e7)) — 12. 12. 2022, uznesenie, citovaná pasáž
   > „Vzhľadom na to, že zverejnením rozhodnutia o vyhlásení konkurzu v Obchodnom vestníku na majetok žalovanej nastali účinky vyhláseného konkurzu a súčasne účinky rozhodnutia o oddlžení žalovanej, ako aj skutočnosť, že žalobca si v tomto konaní uplatňuje pohľadávku, ktorá môže byť uspokojená iba v konkurze na majetok žalovanej, boli dané zákonné predpoklady na zastavenie predmetného konania ešte pred vydaním napadnutého rozhodnutia odvolacieho súdu s poukazom na ustanovenie § 167e ods. 1 zákona č. 7/2005 Z. z.“
 
@@ -207,7 +212,10 @@ Vyťažených bolo 84 judikatúrnych téz z 66 miestnych rozhodnutí.
 
 ### [§ 32 — Popretie a zistenie pohľadávky](02-druha-cast-b.md)
 
-- *NS SR* [1Obdo/53/2020](judikatura/NS-SR-1Obdo-53-2020.md) ([plný text](https://www.nsud.sk/data/att/7bf/504569.6c1227.pdf)) — 24. 2. 2021, rozsudok, citovaná pasáž
+- *ÚS SR* [II. ÚS 13/2024](judikatura/US-SR-II-US-13-2024.md) — 14. 5. 2024, nález, citovaná pasáž
+  > „Pravidlo vyjadrené v § 203a ods. 2 zákona o konkurze v spojení s § 32 ods. 4 zákona o konkurze je tak potrebné aplikovať tak, že ak posledný deň lehoty pripadne na víkend alebo sviatok, posledným dňom lehoty je najbližší pracovný deň, a zároveň pri základnej lehote na popretie pohľadávok, ako aj pri každom predĺžení takejto lehoty je nevyhnutné stanoviť jej začiatok a koniec, pričom každé predĺženie lehoty na popieranie pohľadávok je nutné počítať odo dňa nasledujúceho po uplynutí pôvodnej lehoty na popieranie pohľadávok.“
+
+- *NS SR* [1Obdo/53/2020](judikatura/NS-SR-1Obdo-53-2020.md) ([plný text](https://www.nsud.sk/data/att/7bf/504569.6c1227.pdf)) — 24. 2. 2021, uznesenie, citovaná pasáž
   > „Obligatórnou povinnosťou správcu je zistiť, či veriteľ podal prihlášku riadne a včas, čo má relevanciu pre to, či veriteľ nadobudol postavenie účastníka konkurzného konania, postavenie prihláseného veriteľa a tomu zodpovedajúce práva (najmä hlasovacie právo a právo byť uspokojený v rámci konkurzu z výťažku získaného speňažením konkurznej podstaty).“
   >
   > „Úlohou incidenčného konania nie je potom opätovne preskúmavanie uplatnenej pohľadávky súdom, pretože to je úlohou správcu. Účelom incidenčného konania je v podstate len rozhodnúť o tom, či popierací prejav správcu obstojí alebo nie, teda či dôvody obsiahnuté v popieracom prejave správcu zodpovedajú skutočnosti a vylučujú pohľadávku z uspokojenia v konkurze tak, ako bola prihlásená (teda úplne alebo v určitej časti alebo v určitom poradí). Z konštrukcie § 32 ZKR je zrejmé, že „rozhodnutie“ (vyjadrenie) správcu o tom, že pohľadávka bude uspokojená v určitom rozsahu alebo v určitom poradí (teda uznanie prihlásenej pohľadávky), je v podstate konečné, keďže proti nemu v rámci konkurzného konania neexistuje žiaden prostriedok nápravy.“
@@ -383,7 +391,7 @@ Vyťažených bolo 84 judikatúrnych téz z 66 miestnych rozhodnutí.
 
 ### [§ 124 — Popretie a zistenie pohľadávky](06-tretia-cast-a.md)
 
-- *NS SR* [3Obdo/19/2020](judikatura/NS-SR-3Obdo-19-2020.md) ([plný text](https://www.nsud.sk/data/att/9a9/512729.acf993.pdf)) — 27. 5. 2020, rozsudok, citovaná pasáž
+- *NS SR* [3Obdo/19/2020](judikatura/NS-SR-3Obdo-19-2020.md) ([plný text](https://www.nsud.sk/data/att/9a9/512729.acf993.pdf)) — 27. 5. 2020, uznesenie, citovaná pasáž
   > „Uvedené tak znamená, že súd v incidenčnom spore nepreskúmava prihlášku v celom rozsahu tak, ako bola prihlásená, ale pre rozsah preskúmavania súdu je určujúci popierací prejav správcu, a len v tomto rozsahu je popretý veriteľ oprávnený domáhať sa určenia popretej pohľadávky. Tomuto konštatovaniu zodpovedá aj znenie ustanovenia § 124 ods. 4 ZKR, a ani záver predmetného ustanovenia v časti za bodkočiarkou - „v žalobe sa veriteľ môže domáhať najviac toho, čo uviedol v prihláške“ - nemožno vykladať tak, že veriteľ sa môže domáhať žalobou určenia pohľadávky v celom rozsahu, ako uviedol v prihláške. Z predmetného ustanovenia vyplýva len to, že sa nemôže domáhať napr. určenia vyššej sumy, ako uviedol v prihláške, prípadne určenia zabezpečovacieho práva, ktoré nebolo v prihláške uplatnené vôbec.“
 
 ### [§ 52 — Zánik jednostranných právnych úkonov](03-druha-cast-c.md)

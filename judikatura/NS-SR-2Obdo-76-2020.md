@@ -18,6 +18,8 @@
 >
 > „Najvyšší súd SR v uvedenom rozhodnutí v bode I. judikoval, že „Účinky zverejnenia reštrukturalizačného plánu v Obchodnom vestníku podľa ustanovenia § 155 ods. 2 zákona č. 7/2005 Z. z. o konkurze a reštrukturalizácii v znení neskorších predpisov v podobe zániku práva vymáhať pohľadávky voči reštrukturalizačnému dlžníkovi a v podobe zániku riadne a včas neprihlásených zabezpečovacích práv viaznucich na majetku reštrukturalizačného dlžníka sa vzťahujú len na tie pohľadávky a zabezpečovacie práva, ktoré je možné prihláškou prihlásiť v reštrukturalizácii.“
 
+**Konkurz po potvrdení plánu.** Veriteľ si pohľadávku v reštrukturalizácii riadne a včas neprihlásil. Neskorší konkurz pred úplným splnením plánu podľa súdu neobnovil jej vymáhateľnosť voči dlžníkovi. Súd odlíšil postavenie účastníkov plánu s dosiaľ nesplnenými nárokmi. Dovolanie žalobcu zamietol po vecnom preskúmaní, dovolanie žalovaného odmietol pre neprípustnosť (body 45 až 49 a 65).
+
 *Poznámka:* Rozhodnutie vychádza zo znenia, podľa ktorého sa uznesenie o potvrdení plánu zverejňovalo v Obchodnom vestníku; aktuálne znenie hovorí len o zverejnení uznesenia.
 
 ## Citované v komentári

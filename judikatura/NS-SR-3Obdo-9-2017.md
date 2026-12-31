@@ -6,7 +6,7 @@
 | Spisová značka | 3Obdo/9/2017 |
 | ECLI | ECLI:SK:NSSR:2017:6114221573.1 |
 | Dátum rozhodnutia | 27. 9. 2017 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [obcan.justice.sk](https://obcan.justice.sk/content/public/item/71cbb430-72f4-4f03-8746-15d8306c69bd) |
 | Znenie predpisu ku dňu rozhodnutia | [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2005/7/20170301.html#paragraf-56) |
 

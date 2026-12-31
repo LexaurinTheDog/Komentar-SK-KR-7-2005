@@ -24,6 +24,8 @@
 
 *Poznámka:* Podľa aktuálneho znenia § 31 ods. 1 vedie správca zoznam pohľadávok v insolvenčnom registri.
 
+**Samostatná dohoda o odplate.** Ak by bez dopĺňajúcej dohody základná zmluva nevznikla, odporovanie celku môže zahŕňať aj túto dohodu. Samostatne možno napadnúť zmenu, ktorá sama spôsobila ukrátenie pri pôvodne platnej zmluve bez takého účinku. V danom spore nebol dostatočne objasnený vzťah zmluvy o postúpení a dohody o odplate. Otázku potreby samostatne odporovať dohode preto dovolací súd ponechal otvorenú. Obe rozhodnutia zrušil pre procesnú vadu podľa § 420 písm. f) CSP (body 54 a 55).
+
 ## Citované v komentári
 
 - § 57 — Právo odporovať právnemu úkonu — [03-druha-cast-c.md](../03-druha-cast-c.md)

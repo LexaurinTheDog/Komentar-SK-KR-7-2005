@@ -32,6 +32,14 @@ Písmeno c) zaraďuje do konkurznej podstaty aj majetok tretích osôb, pokiaľ 
 
 Odsek 2 zavádza kľúčové rozlíšenie medzi všeobecnou podstatou a oddelenými podstatami zabezpečených veriteľov, ktoré je nosnou konštrukciou celej šiestej a siedmej hlavy — od neho sa odvíja, kto je príslušným orgánom (§ 82), z akej podstaty sa hradia náklady a pohľadávky proti podstate (§ 87) a ako prebieha rozvrhnutie výťažku.
 
+**Námietka príslušnosti nehnuteľnosti do podstaty.** Pri žalobe na zaplatenie služieb za užívanie nebytového priestoru krajský súd odmietol odkaz na odsek 1 písm. a). Podľa jeho zistení nehnuteľnosť v čase vyhlásenia konkurzu dotknutej spoločnosti nepatrila. Odberateľ mal plniť zmluvnému poskytovateľovi služieb (body 19 a 25).
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 18. 8. 2016, [43Cob/40/2016](https://obcan.justice.sk/content/public/item/ee4f7de5-0d7d-4097-8478-eea0b5585a6e), ECLI:SK:KSBB:2016:6115200245.1.*
+
+**Presnosť označenia majetku.** Krajský súd rozlíšil príslušnosť majetku do konkurznej podstaty a jeho zaradenie do konkrétnej časti súpisu. Pri presne určených nehnuteľnostiach nepovažoval možné presuny medzi všeobecnou a oddelenou podstatou za prekážku vykonateľnosti výroku o vylúčení (body 40 až 44).
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 18. 12. 2018, [41CoKR/11/2018](https://obcan.justice.sk/content/public/item/005fd4f5-6534-4491-a716-dc0709e422b3), ECLI:SK:KSBB:2018:6111213098.2.*
+
 ### § 68 — Všeobecná podstata
 
 > **§ 68 — Všeobecná podstata**
@@ -166,6 +174,10 @@ Vynucovanie súčinnosti je stupňované: najprv výzva súdu s krátkou sedemd�
 
 Odsek 7 zakladá osobitnú väzbu na povinnosť podľa Obchodného zákonníka (§ 40 ods. 2 až 5, týkajúcu sa povinností štatutárneho orgánu pri úpadku) — jej nesplnenie najneskôr ku dňu vyhlásenia konkurzu zakladá vyvrátiteľnú domnienku, že návrh na vyhlásenie konkurzu nebol podaný včas, s dôsledkom nemožnosti zbaviť sa zmluvnej pokuty podľa § 11 ods. 2. Ide o prepojenie právnej úpravy súčinnosti s právnou úpravou zodpovednosti za oneskorené podanie insolvenčného návrhu, rozvinutou ďalej v § 74a.
 
+**Súčinnosť pri zisťovaní pohľadávok úpadcu.** Okresný súd Skalica v rozsudku 4T/165/2013 z 22. novembra 2017 spojil povinnosť podľa § 74 ods. 1 aj s vysvetleniami požadovanými správkyňou. Skutok prevzatý v uznesení NS zahŕňal chýbajúcu identifikáciu dlžníkov i nevysvetlené zostatky. NS posudzoval trestnoprávne dôsledky celého konania, samostatný výklad rozsahu § 74 nepodal.
+
+*NS SR, uznesenie zo dňa 26. 2. 2020, [6Tdo/10/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127142), ECLI:SK:NSSR:2020:2713010233.1.*
+
 ### § 74a — Zmluvná pokuta za nesplnenie povinnosti podľa § 11 ods. 2
 
 > **§ 74a**
@@ -193,6 +205,19 @@ Ustanovenie (číslované ako § 74a, teda vsunuté novelou medzi § 74 a § 75)
 Konanie o zmluvnej pokute je procesne špecifické — koná ho ten istý samosudca, ktorý vedie konkurznú vec, čo zabezpečuje kontinuitu poznatkov o skutkovom stave, a rozhoduje rozsudkom vo veci samej (na rozdiel od bežných uznesení typických pre konkurzné konanie). Dôkazné bremeno je obrátené: súd povinnosť uloží, pokiaľ žalovaný sám nepreukáže, že mu nevznikla (ods. 4) — ide o výraznú procesnú výhodu pre podstatu, zodpovedajúcu tomu, že relevantné skutočnosti (najmä poznanie o úpadku a včasnosť reakcie naň) sú v dispozičnej sfére žalovaného.
 
 Odsek 5 taxatívne vymenúva tri liberačné dôvody: (i) odborná starostlivosť spojená so zverejnením oznámenia o úpadku v zbierke listín pri kolektívnom štatutárnom orgáne, (ii) sanačný nástup do funkcie počas úpadku s následným včasným podaním návrhu, ak sa sanácia nepodarila, a (iii) včasné poverenie správcu vypracovaním reštrukturalizačného posudku vedúce k povoleniu reštrukturalizácie — teda situácia, keď sa dlžník namiesto konkurzu legitímne pokúsil o sanáciu formou reštrukturalizácie. Právoplatný rozsudok o uložení povinnosti má napokon aj štatusový účinok rozhodnutia o vylúčení, rovnako ako pri pokute podľa § 74 ods. 6.
+
+<a name="jud-sk-53aa29691fb93811d1"></a>
+
+- *OS BB* [5NcKR/7/2020](judikatura/OS-BB-5NcKR-7-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/30aff6e0-a370-4ad3-bb3c-ee9c860f7c48)) — 18. 1. 2023, rozhodnutie
+  > „K otázke moderácie zmluvnej pokuty, súd uvádza, že napriek životnej situácii žalovaných, najmä ich nepriaznivých majetkových pomeroch vzhľadom na ich vek a výšku ich aktuálnych príjmov, ktoré súd ľudsky chápe, ustanovenie § 74a ods. 4 druhej vete explicitne vylučuje moderačné právo súdu vo vzťahu k výške zmluvnej pokuty a preto súd nemôže vyhovieť návrhu žalovaných na zníženie zmluvnej pokuty.“
+
+  **Rozdiel medzi zbavením sa povinnosti a znížením pokuty.** Pri posudzovaní pokuty za nepodanie návrhu na vyhlásenie konkurzu včas vychádzal Okresný súd Banská Bystrica z toho, že konkurzné konanie sa začalo v septembri 2019. S odkazom na § 206j preto použil znenie zákona účinné do 31. decembra 2019.
+
+  Podľa súdu mala správkyňa najprv tvrdiť a preukázať, kedy sa dlžník dostal do predlženia a kedy vznikla povinnosť podať návrh na vyhlásenie konkurzu. Až potom sa dôkazné bremeno obrátilo. Žalovaní nepreukázali, že im nevznikla povinnosť podať návrh na vyhlásenie konkurzu. Neuspeli ani s obranou podľa § 74a ods. 5. Podľa súdu ani jeden z nich nekonal s odbornou starostlivosťou. Poukázal pritom aj na medzery v ukladaní účtovných závierok do registra.
+
+  Obaja žiadali aj zníženie pokuty s odkazom na § 301 Obchodného zákonníka. Súd vysvetlil, že druhá veta § 74a ods. 4 zníženie tejto pokuty výslovne vylučuje. Ani nepriaznivé majetkové pomery žalovaných preto neumožnili jej zníženie. Každému zo žalovaných uložil samostatne zaplatiť 12 500 eur v prospech všeobecnej konkurznej podstaty.
+
+  Ide o rozhodnutie súdu prvej inštancie. Rozbor vychádza z výrokov I a II a z bodov 9, 11, 35 až 37, 42, 52, 58, 60 a 61. Právoplatnosť nebola samostatne overená.
 
 ### § 75 — Súčinnosť tretích osôb
 
@@ -256,6 +281,10 @@ Odsek 2 ukladá 60-dňovú lehotu na vyhotovenie súpisu od vyhlásenia konkurzu
   > „Ustanovenie § 76 ods. 1 zákona č. 7/2005 Z.z. o konkurze a reštrukturalizácii v znení neskorších predpisov, definuje súpis majetku podstát ako listinu oprávňujúcu správcu speňažiť spísaný majetok. Zápisom majetku do súpisu nastávajú právne účinky tak voči správcovi, ako aj voči tretím osobám. Len čo bol majetok zapísaný do súpisu, iná osoba ako správca nesmie majetok previesť, dlhodobo prenajať, zriadiť na ňom právo k cudzej veci alebo inak zmenšiť jeho hodnotu či likviditu. Tieto právne účinky sa týkajú tak majetku úpadcu, ako aj majetku tretích osôb bez ohľadu na to, či bol majetok do súpisu zapísaný oprávnene alebo neoprávnene. Právne účinky zápisu majetku do súpisu však nemožno stotožňovať s vlastníctvom spísaného majetku. Účinky zapísania majetku do podstaty vyplývajú z citovaného ustanovenia § 76 ods. 1 zákona o konkurze a reštrukturalizácii, iné účinky tento zápis nemá. Zahrnutím majetku do konkurznej podstaty sa nikdy nemení skutočný vlastník tohto majetku, nech ním je úpadca alebo iná osoba.“
 - *NS SR* [5ObdoK/5/2025](https://obcan.justice.sk/content/public/item/1f9bdde9-c31a-4eb2-a81c-fb8cec712036) — 17. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5ObdoK-5-2025.md)
   > „Zmyslom vylučovacej žaloby podľa § 78 ZKR je poskytnúť ochranu tomu subjektu, ktorého majetok bol bez právneho dôvodu zahrnutý do súpisu konkurznej podstaty. Ide o procesný nástroj, ktorým sa realizuje ochrana subjektívneho majetkového práva tretej osoby voči účinkom konkurzu, konkrétne voči oprávneniu správcu speňažiť majetok zapísaný do súpisu (§ 76 ods. 1 ZKR), pričom konkurznej podstate podlieha majetok patriaci dlžníkovi ku dňu vyhlásenia konkurzu (§ 67 ods. 1 a 2 ZKR). Podstatou excindačného konania nie je abstraktná kontrola správnosti súpisu, ale rozhodnutie o tom, či konkrétny majetok patrí do podstaty úpadcu, alebo či k nemu svedčí právo inej osobe.“
+
+**Čo sa vylúčením obnovuje.** Podľa krajského súdu mala úspešná žaloba odstrániť obmedzenia spojené so zápisom do súpisu. O vlastníctve sa rozhodovalo v inom konaní. Preto súd pri formulácii výroku o vylúčení nepoužil rovnaké kritériá ako pri listine určenej na zápis vlastníctva do katastra (body 41 až 43).
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 18. 12. 2018, [41CoKR/11/2018](https://obcan.justice.sk/content/public/item/005fd4f5-6534-4491-a716-dc0709e422b3), ECLI:SK:KSBB:2018:6111213098.2.*
 
 ### § 77 — Náležitosti súpisu
 
@@ -328,6 +357,26 @@ Odsek 9 rieši kolíziu súpisov v rôznych (súbežných) konkurzných konaniac
   > „Pripustenie opačného výkladu by viedlo k neprípustnému, zákonodarcom nezamýšľanému rozšíreniu účelu excindačného konania, nad rámec zákona a k narušeniu systematiky procesných prostriedkov upravených zákonom o konkurze a reštrukturalizácii.“
   >
   > „Dovolací súd tak uzatvára, že osoba označená ako dlžník pohľadávky zapísanej do súpisu konkurznej podstaty, ktorá tvrdí, že táto pohľadávka zanikla započítaním ešte pred vyhlásením konkurzu, nie je nositeľom práva vylučujúceho zapísanie majetku do súpisu v zmysle § 78 ZKR a nie je aktívne legitimovaná na podanie vylučovacej žaloby. Tvrdenie o zániku pohľadávky predstavuje hmotnoprávnu obranu proti uplatnenému nároku, ktorú je potrebné uplatniť v konaní o zaplatenie alebo v inom príslušnom spore.“
+
+**Vylúčenie nehnuteľností pre tvrdené vlastníctvo kupujúceho.** Úspech žaloby závisel od toho, či kupujúci nehnuteľnosti nadobudol. Okresný súd preskúmal platnosť kúpnej zmluvy aj po povolení vkladu. Pre absolútnu neplatnosť zmluvy považoval zápis nehnuteľností do súpisu všeobecnej podstaty za dôvodný a žalobu zamietol.
+
+*Okresný súd Nitra, rozsudok zo dňa 15. 6. 2015, [23Cbi/26/2014](https://obcan.justice.sk/content/public/item/1ab0f3b9-fd9b-49d9-be80-398d2d7e9436), ECLI:SK:OSNR:2015:4114215636.5.*
+
+**Predmet vylučovacej žaloby a historická lehota.** Krajský súd vyžadoval zápis konkrétneho majetku do súpisu. Keďže dotknutý majetok v súpise nebol, nepripustil ani vylúčenie požadovanej istiny. Osobitne uznal námietku oneskorenia pri zverejnení súpisu 10. septembra a podaní žaloby 19. októbra 2010. Tridsaťdňová lehota citovaná v bodoch 22 a 30 zodpovedá zneniu ods. 3 v čase podania žaloby. V čase odvolacieho rozsudku mal odsek už iné znenie (body 22 až 25 a 30).
+
+*Krajský súd v Bratislave, rozsudok zo dňa 22. 9. 2016, [2CoKR/15/2015](https://obcan.justice.sk/content/public/item/cf13adbe-1bd3-40f1-b9a6-35ba1d5ecd9c), ECLI:SK:KSBA:2016:1110241945.3.*
+
+**Rozsah významu samostatného vylučovacieho sporu.** V konaní o platbu za služby už súd poznal výsledok vlastníckeho sporu. Nepovažoval za potrebné čakať aj na výsledok žaloby o vylúčenie nehnuteľnosti zo súpisu. O samotnom vylúčení majetku tým nerozhodoval (body 19 a 23 až 25).
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 18. 8. 2016, [43Cob/40/2016](https://obcan.justice.sk/content/public/item/ee4f7de5-0d7d-4097-8478-eea0b5585a6e), ECLI:SK:KSBB:2016:6115200245.1.*
+
+**Chýbajúca poznámka v prospech pôvodného vlastníka.** Podľa krajského súdu mal správca pri odbornej starostlivosti zistiť, že si pôvodný vlastník uplatňuje práva k majetku. Pri zápise bez potrebnej poznámky súd podľa znenia rozhodného pre tento konkurz neuplatnil tridsaťdňovú subjektívnu lehotu. Za hranicu považoval rozvrhnutie výťažku z prípadného speňaženia. Osobitne opísal neskoršiu novelu (body 30 až 34).
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 18. 12. 2018, [41CoKR/11/2018](https://obcan.justice.sk/content/public/item/005fd4f5-6534-4491-a716-dc0709e422b3), ECLI:SK:KSBB:2018:6111213098.2.*
+
+**Ktoré otázky rozhodli o vylúčení.** Pri hodnotení prípustnosti dovolania najvyšší súd označil za rozhodujúce včasnosť žaloby a preukázanie práva vylučujúceho zápis. V tomto prípade išlo o vlastníctvo určené v inom konaní. Dovolateľ otvoril odlišnú otázku vecnoprávnych účinkov odstúpenia a s takto vymedzeným dôvodom neuspel (body 27 a 28).
+
+*Najvyšší súd SR, uznesenie zo dňa 28. 1. 2020, [1Obdo/56/2019](https://obcan.justice.sk/content/public/item/6d21a2a2-f6eb-4d99-bed0-904c91616b32), ECLI:SK:NSSR:2020:6111213098.1.*
 
 ### § 79 — Majetok tretích osôb zabezpečujúci záväzky úpadcu
 
